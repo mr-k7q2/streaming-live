@@ -198,6 +198,12 @@ def is_over(f: dict, today: date) -> bool:
     return b.date() < today
 
 
+def is_listed(f: dict) -> bool:
+    """載せるのは日程が決まった開催だけ（2026-12-04 決定）。日程未発表のものは台帳に候補として残し、画面には出さない。
+    hold はユーザーの判断待ちのあいだ今の表示を保つための一時的な印（理由を書く）。"""
+    return f["status"] != "未発表" or bool(f.get("hold"))
+
+
 def build(ledger: dict, now: datetime) -> dict:
     today = now.astimezone(JST).date()
     seen = set()
@@ -207,14 +213,16 @@ def build(ledger: dict, now: datetime) -> dict:
         if f["id"] in seen:
             raise LedgerError(f"{f['id']}: id が重複")
         seen.add(f["id"])
-        if is_over(f, today):
+        if is_over(f, today) or not is_listed(f):
             continue
         events.append(to_event(f))
     events.sort(key=lambda e: (e["sort"], e["name"]))
     counts = {s: sum(e["status"] == s for e in events) for s in STATUSES}
     for e in events:
         e["ended"] = bool(e.get("jst_end")) and e["jst_end"][:10] < today.isoformat()
+    candidates = sum(not is_listed(f) for f in ledger["festivals"])
     return {
+        "candidates": candidates,
         "generated_at": now.astimezone(JST).isoformat(timespec="seconds"),
         "counts": counts,
         "festivals": len({e["name"] for e in events}),
@@ -232,7 +240,7 @@ def main(argv=None) -> int:
     except LedgerError as e:
         print(f"台帳の誤り: {e}", file=sys.stderr)
         return 1
-    print(f"events={len(out['events'])} festivals={out['festivals']} " +
+    print(f"events={len(out['events'])} festivals={out['festivals']} candidates={out['candidates']} " +
           " ".join(f"{k}={v}" for k, v in out["counts"].items()))
     if not args.check:
         OUT.parent.mkdir(parents=True, exist_ok=True)

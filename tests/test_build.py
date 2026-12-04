@@ -76,12 +76,15 @@ def test_unknown_stream_uses_previous_platforms():
     assert ev["show_platforms"] == ["Twitch"] and ev["platforms_are_previous"] and ev["free"]
 
 
-def test_tbd_goes_last():
+def test_tbd_is_not_listed_but_kept_as_candidate():
     prev = {"year": 2026, "dates": "2026-07-24〜26", "platforms": ["Twitch"], "access": "free",
             "watch": [], "source": "https://example.com/a"}
-    tbd = base(id="t", status="未発表", start=None, end=None, platforms=[], watch=[], sources=[], previous=prev)
-    out = build.build({"festivals": [tbd, base()]}, NOW)["events"]
-    assert [e["id"] for e in out] == ["x-2027", "t"]
+    tbd = base(id="t", status="未発表", start=None, end=None, platforms=[], watch=[], sources=[], modes=[], previous=prev)
+    out = build.build({"festivals": [tbd, base()]}, NOW)
+    assert [e["id"] for e in out["events"]] == ["x-2027"] and out["candidates"] == 1
+    held = dict(tbd, hold="判断待ち")
+    out = build.build({"festivals": [held, base()]}, NOW)
+    assert [e["id"] for e in out["events"]] == ["x-2027", "t"]
 
 
 def test_official_site_allowed_only_for_that_entry():
