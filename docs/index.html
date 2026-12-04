@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>配信フェスまとめ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="YouTube・Twitch・Prime Video でライブ配信される大型音楽フェスを、日本時間の順に並べています。毎朝更新。">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="配信フェス">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap">
+<style>
+/* デザイン方針は DESIGN.md（来日公演まとめと同じモード）。色は5つ＋配信サービスのバッジ3色だけ。 */
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --ink: #0b0b0f;
+  --smoke: #7a7882;
+  --hair: #e2e1e6;
+  --cobalt: #3b3bff;
+  --yt: #e8001c;    /* YouTube */
+  --tw: #8a45f5;    /* Twitch */
+  --pv: #0f79d0;    /* Prime Video */
+  --font: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-weight: 400; font-size: 14px; line-height: 1.6; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* ---- 見出し ---- */
+.head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px; padding-top: calc(env(safe-area-inset-top, 0px) + 28px); padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
+.logo { margin: 0; font-weight: 900; font-size: 20px; line-height: 1.2; letter-spacing: -.02em; }
+.stats { margin: 0; display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 13px; color: var(--smoke); }
+.stats b { color: var(--ink); font-weight: 700; margin-right: 3px; }
+.lead { margin: 14px 0 0; font-size: 13px; color: var(--smoke); max-width: 46em; }
+
+/* ---- 絞り込み ---- */
+.filters { margin-top: 28px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.tab { border: 0; background: none; padding: 4px 0; font-size: 14px; font-weight: 700; color: var(--smoke); cursor: pointer; white-space: nowrap; border-bottom: 2px solid transparent; border-radius: 0; }
+.tab:hover { color: var(--ink); }
+.tab[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--cobalt); }
+.tab .n { font-weight: 400; font-size: 11px; margin-left: 4px; vertical-align: 4px; }
+.tab .dot { display: inline-block; width: 8px; height: 8px; margin-right: 6px; vertical-align: 1px; }
+.months { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; border-bottom: 1px solid var(--hair); }
+.months::-webkit-scrollbar { display: none; }
+.row2 { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 22px; }
+
+.result { margin: 20px 0 0; font-size: 13px; color: var(--smoke); }
+.result:empty { display: none; }
+.result b { color: var(--ink); font-weight: 700; }
+.clear { border: 0; background: none; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: 13px; font-weight: 700; padding: 0 0 0 14px; }
+
+/* ---- 月 ---- */
+#list.swap { animation: swap 140ms ease-out; }
+@keyframes swap { from { opacity: .25; } to { opacity: 1; } }
+.month { margin-top: 18px; }
+.mhead { position: sticky; top: 0; z-index: 2; background: var(--paper); display: flex; align-items: baseline; justify-content: space-between; margin: 0; padding: 18px 0 8px; border-bottom: 2px solid var(--ink); font-size: 14px; font-weight: 700; }
+.mhead .mc { font-size: 13px; font-weight: 400; color: var(--smoke); }
+
+/* ---- 開催の行 ---- */
+.ev { display: grid; grid-template-columns: 112px minmax(0, 1fr) 216px; grid-template-areas: "d body acts"; gap: 0 24px; align-items: start; padding: 20px 0 18px; border-bottom: 1px solid var(--hair); }
+.d { grid-area: d; padding-top: 8px; font-size: 14px; font-weight: 700; line-height: 1.35; }
+.d .to { display: block; }
+.d .wd { margin-left: 5px; font-weight: 400; color: var(--smoke); }
+.d .tm { display: block; font-weight: 400; font-size: 13px; }
+.d .tbd { color: var(--smoke); font-weight: 400; font-size: 13px; }
+.body { grid-area: body; min-width: 0; }
+.st { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: var(--smoke); }
+.st.go { color: var(--ink); }
+.st.go::before { content: ""; display: inline-block; width: 7px; height: 7px; background: var(--cobalt); margin-right: 6px; vertical-align: 1px; }
+.fest { margin: 0; font-weight: 900; font-size: 34px; line-height: 1.05; letter-spacing: -.03em; overflow-wrap: anywhere; }
+.ed { margin: 6px 0 0; font-size: 13px; font-weight: 700; overflow-wrap: anywhere; }
+.where { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 0 16px; font-size: 13px; }
+.where .city { font-weight: 700; }
+.where .local, .where .venue { color: var(--smoke); }
+.acts-l { margin: 8px 0 0; font-size: 13px; color: var(--ink); overflow-wrap: anywhere; }
+.meta { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 2px 18px; font-size: 13px; }
+.meta > span { overflow-wrap: anywhere; }
+.meta .k { color: var(--smoke); margin-right: 6px; }
+.prev { margin: 8px 0 0; font-size: 13px; color: var(--smoke); overflow-wrap: anywhere; }
+.srcs-l { margin: 8px 0 0; font-size: 12px; color: var(--smoke); overflow-wrap: anywhere; }
+.srcs-l a { color: var(--smoke); text-underline-offset: 3px; }
+.srcs-l a:hover { color: var(--ink); }
+
+.acts { grid-area: acts; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding-top: 6px; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.bd { display: inline-block; font-size: 12px; font-weight: 700; line-height: 1; padding: 6px 8px; color: #fff; white-space: nowrap; }
+.bd.yt { background: var(--yt); } .bd.tw { background: var(--tw); } .bd.pv { background: var(--pv); }
+.bd.was { background: transparent; border: 1px solid currentColor; padding: 5px 7px; }
+.bd.was.yt { color: var(--yt); } .bd.was.tw { color: var(--tw); } .bd.was.pv { color: var(--pv); }
+.wl { font-size: 11px; color: var(--smoke); margin-right: 2px; align-self: center; }
+.free { font-size: 12px; font-weight: 700; }
+.watch { display: flex; flex-direction: column; gap: 8px; }
+.tk { display: inline-block; text-decoration: none; background: var(--cobalt); color: #fff; font-weight: 700; font-size: 13px; padding: 9px 16px; border-radius: 0; white-space: nowrap; }
+.tk:hover { background: var(--ink); }
+.of { font-size: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+.of:hover { color: var(--cobalt); }
+
+.empty { padding: 40px 0; border-bottom: 1px solid var(--hair); color: var(--smoke); }
+
+/* ---- 説明 ---- */
+.about { margin-top: 72px; display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 0 24px; padding-top: 18px; border-top: 2px solid var(--ink); font-size: 13px; }
+.about h2 { margin: 0; font-size: 14px; font-weight: 700; line-height: 1.6; }
+.about p { margin: 0 0 10px; color: var(--smoke); max-width: 46em; }
+.about dl { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 16px; }
+.about dt { font-weight: 700; }
+.about dd { margin: 0; color: var(--smoke); }
+footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-size: 12px; color: var(--smoke); }
+
+@media (max-width: 720px) {
+  .head { padding-top: calc(env(safe-area-inset-top, 0px) + 20px); }
+  .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -16px; padding-right: 16px; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .row2 { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .ev { grid-template-columns: minmax(0, 1fr); grid-template-areas: "d" "body" "acts"; padding: 18px 0 16px; }
+  .d { padding-top: 0; margin-bottom: 6px; font-size: 13px; }
+  .d .to, .d .tm { display: inline; margin-left: 4px; }
+  .fest { font-size: 26px; }
+  .acts { padding-top: 12px; }
+  .watch { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+  .about { grid-template-columns: minmax(0, 1fr); }
+  .about h2 { margin-bottom: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <h1 class="logo">配信フェスまとめ</h1>
+    <p class="stats"><span><b class="num" id="nGo">–</b>配信決定</span><span><b class="num" id="nFest">–</b>フェス</span><span class="num" id="updated">読み込み中</span></p>
+  </header>
+  <p class="lead">YouTube・Twitch・Prime Video でライブ配信される大型フェスを、日本時間の順に並べています。配信が未発表の開催は、前回の配信実績を薄いバッジで示しています。</p>
+
+  <section class="filters" aria-label="絞り込み">
+    <div class="row2">
+      <div class="tabs" id="plats" role="group" aria-label="配信サービス"></div>
+      <div class="tabs" id="freeBox" role="group" aria-label="視聴条件"></div>
+    </div>
+    <div class="tabs months" id="months" role="group" aria-label="月"></div>
+  </section>
+
+  <p class="result" id="result" aria-live="polite"></p>
+  <main id="list"></main>
+
+  <section class="about" aria-labelledby="aboutTitle">
+    <h2 id="aboutTitle">見かた</h2>
+    <div>
+      <p>日付は日本時間です。配信時刻が未発表の開催は、現地の昼から夜に配信があるとして日本時間に直した目安です。現地の日付も並べています。</p>
+      <dl>
+        <dt>配信決定</dt><dd>今回の開催の配信が公式に発表済み</dd>
+        <dt>日程のみ判明</dt><dd>日程は発表済み。配信は未発表（前回は配信あり）</dd>
+        <dt>日程未発表</dt><dd>次の日程も未発表（前回は配信あり）</dd>
+      </dl>
+      <p style="margin-top:14px">視聴リンクは配信サービスの公式チャンネルと主催者の公式ページだけです。配信の情報は開催の直前に出ることが多いので、毎朝確かめて更新しています。見る前に必ず公式ページで確かめてください。</p>
+    </div>
+  </section>
+  <footer>配信フェスまとめ　毎朝6時半ごろ更新</footer>
+</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const WD = ["日", "月", "火", "水", "木", "金", "土"];
+  const PLATS = [["YouTube", "yt"], ["Twitch", "tw"], ["Prime Video", "pv"]];
+  const CLS = Object.fromEntries(PLATS);
+  const store = {
+    get(k) { try { return JSON.parse(localStorage.getItem("sl:" + k)); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem("sl:" + k, JSON.stringify(v)); } catch (e) { /* 保存できなくても動く */ } },
+  };
+  const st = Object.assign({ plat: "", month: "", free: false }, store.get("filters") || {});
+  let data = null;
+
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safe = (u) => /^https:\/\//.test(u || "") ? u : null;
+
+  // "2027-04-10T05:00+09:00" → 日本時間の日付（文字列のまま読む）
+  const ymd = (s) => s.slice(0, 10);
+  const wd = (d) => WD[new Date(d + "T00:00:00Z").getUTCDay()];
+  const md = (d) => `${d.slice(5, 7)}.${d.slice(8, 10)}`;
+  const mdj = (d) => `${+d.slice(5, 7)}/${+d.slice(8, 10)}(${wd(d)})`;
+
+  function tab(html, pressed, onClick) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "tab"; b.innerHTML = html;
+    b.setAttribute("aria-pressed", String(pressed));
+    b.addEventListener("click", onClick);
+    return b;
+  }
+
+  function filtered(use = {}) {
+    return data.events.filter((e) =>
+      (use.plat === false || !st.plat || e.show_platforms.includes(st.plat)) &&
+      (use.month === false || !st.month || (st.month === "tbd" ? !e.month : e.month === st.month)) &&
+      (use.free === false || !st.free || e.free));
+  }
+
+  function platTabs() {
+    const base = filtered({ plat: false });
+    const el = $("plats"); el.innerHTML = "";
+    el.appendChild(tab(`すべて<span class="n num">${base.length}</span>`, !st.plat, () => { st.plat = ""; update(); }));
+    PLATS.forEach(([p, c]) => {
+      const n = base.filter((e) => e.show_platforms.includes(p)).length;
+      el.appendChild(tab(`<span class="dot" style="background:var(--${c})"></span>${p}<span class="n num">${n}</span>`, st.plat === p, () => { st.plat = st.plat === p ? "" : p; update(); }));
+    });
+    const fb = $("freeBox"); fb.innerHTML = "";
+    const nf = filtered({ free: false }).filter((e) => e.free).length;
+    fb.appendChild(tab(`無料のみ<span class="n num">${nf}</span>`, st.free, () => { st.free = !st.free; update(); }));
+  }
+
+  function monthTabs() {
+    const base = filtered({ month: false });
+    const counts = {};
+    base.forEach((e) => { const m = e.month || "tbd"; counts[m] = (counts[m] || 0) + 1; });
+    if (st.month && !counts[st.month]) st.month = "";
+    const ms = Object.keys(counts).filter((m) => m !== "tbd").sort();
+    const el = $("months"); el.innerHTML = "";
+    el.appendChild(tab(`すべての月<span class="n num">${base.length}</span>`, !st.month, () => { st.month = ""; update(); }));
+    ms.forEach((m) => el.appendChild(tab(`${m.slice(0, 4)}年${+m.slice(5)}月<span class="n num">${counts[m]}</span>`, st.month === m, () => { st.month = m; update(); })));
+    if (counts.tbd) el.appendChild(tab(`日程未発表<span class="n num">${counts.tbd}</span>`, st.month === "tbd", () => { st.month = "tbd"; update(); }));
+  }
+
+  function dateCell(e) {
+    if (!e.jst_start) {
+      const p = e.previous || {};
+      return `<div class="d"><span class="tbd">日程未発表</span>${p.dates ? `<span class="tm num">前回 ${esc(p.dates.slice(0, 4))}年${+p.dates.slice(5, 7)}月</span>` : ""}</div>`;
+    }
+    const a = ymd(e.jst_start), b = ymd(e.jst_end);
+    const label = `日本時間 ${mdj(a)}${a !== b ? `から${mdj(b)}` : ""}${e.jst_exact ? ` ${e.jst_start.slice(11, 16)}` : "ごろ"}`;
+    return `<div class="d num" aria-label="${label}">${md(a)}<span class="wd">${wd(a)}</span>${a !== b ? `<span class="to">–${md(b)}<span class="wd">${wd(b)}</span></span>` : ""}${e.jst_exact ? `<span class="tm">${e.jst_start.slice(11, 16)}〜</span>` : ""}</div>`;
+  }
+
+  function localLine(e) {
+    if (!e.start) return "";
+    if (e.tz === "Asia/Tokyo") return "";
+    const s = e.start, t = e.end;
+    return `<span class="local num">現地 ${mdj(s)}${s !== t ? `–${mdj(t)}` : ""}${e.time ? ` ${esc(e.time)}` : ""}</span>`;
+  }
+
+  function badges(e) {
+    const was = e.platforms_are_previous;
+    const items = e.show_platforms.map((p) => `<span class="bd ${CLS[p]}${was ? " was" : ""}">${esc(p)}</span>`).join("");
+    return `<div class="badges">${was ? `<span class="wl">前回</span>` : ""}${items}</div>`;
+  }
+
+  function accessText(e) {
+    if (e.status === "配信決定") return e.access_note || ({ free: "無料", prime: "Prime 会員のみ", paid: "有料" }[e.access] || "未確認");
+    const p = e.previous || {};
+    return p.access === "free" ? "前回は無料" : "未発表";
+  }
+
+  function row(e) {
+    const go = e.status === "配信決定";
+    const stLabel = e.status === "未発表" ? "日程未発表" : e.status;
+    const links = (go ? e.watch : (e.previous && e.previous.watch) || []).filter((w) => safe(w.url));
+    const watch = links.map((w, i) => go && i === 0
+      ? `<a class="tk" href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.label)}で見る</a>`
+      : `<a class="of" href="${esc(w.url)}" target="_blank" rel="noopener">${go ? "" : "前回の配信："}${esc(w.label)}</a>`).join("");
+    const p = e.previous;
+    const prevLine = !go && p ? `<p class="prev">前回（${esc(p.year)}年${p.dates ? ` ${esc(p.dates.slice(5).replace("-", "/"))}` : ""}）：${esc(p.note || p.platforms.join("・"))}　<a href="${esc(p.source)}" target="_blank" rel="noopener">出典</a></p>` : "";
+    const srcs = (e.sources || []).filter((s) => safe(s.url)).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("　");
+    const arts = (e.artists || []).length ? `<p class="acts-l">${e.artists.map(esc).join(" / ")}</p>` : "";
+    return `<article class="ev${go ? " is-go" : ""}">
+      ${dateCell(e)}
+      <div class="body">
+        <p class="st${go ? " go" : ""}">${esc(stLabel)}${e.kind !== "フェス" ? `　${esc(e.kind)}` : ""}</p>
+        <h3 class="fest">${esc(e.name)}</h3>
+        ${e.edition ? `<p class="ed">${esc(e.edition)}</p>` : ""}
+        <p class="where"><span class="city">${esc(e.country)}${e.city ? `・${esc(e.city)}` : ""}</span>${e.venue ? `<span class="venue">${esc(e.venue)}</span>` : ""}${localLine(e)}</p>
+        ${arts}
+        <p class="meta"><span><span class="k">視聴</span>${esc(accessText(e))}</span><span><span class="k">タイムテーブル</span>${e.timetable ? "発表済み" : "未発表"}</span><span><span class="k">アーカイブ</span>${esc(e.archive || "未発表")}${e.archive_note ? `（${esc(e.archive_note)}）` : ""}</span></p>
+        ${prevLine}
+        ${srcs ? `<p class="srcs-l">情報源：${srcs}</p>` : ""}
+      </div>
+      <div class="acts">
+        ${badges(e)}
+        ${e.free ? `<span class="free">${go ? "無料" : "前回は無料"}</span>` : ""}
+        ${watch ? `<div class="watch">${watch}</div>` : ""}
+      </div>
+    </article>`;
+  }
+
+  function render(animate) {
+    const list = filtered();
+    const on = st.plat || st.month || st.free;
+    $("result").innerHTML = on ? `<b class="num">${list.length}</b>件が該当<button class="clear" id="clear" type="button">条件をクリア</button>` : "";
+    if (on) $("clear").addEventListener("click", () => { Object.assign(st, { plat: "", month: "", free: false }); update(); });
+    const el = $("list");
+    if (animate) { el.classList.remove("swap"); void el.offsetWidth; el.classList.add("swap"); }
+    if (!list.length) { el.innerHTML = '<div class="empty">この条件の配信はありません。条件をクリアすると見つかるかもしれません。</div>'; return; }
+    const groups = [];
+    list.forEach((e) => {
+      const m = e.month || "tbd";
+      if (!groups.length || groups[groups.length - 1][0] !== m) groups.push([m, []]);
+      groups[groups.length - 1][1].push(e);
+    });
+    el.innerHTML = groups.map(([m, es]) => `<section class="month"><h2 class="mhead"><span class="num">${m === "tbd" ? "日程未発表" : `${m.slice(0, 4)}年${+m.slice(5)}月`}</span><span class="mc num">${es.length}件</span></h2>${es.map(row).join("")}</section>`).join("");
+  }
+
+  function update() { store.set("filters", st); platTabs(); monthTabs(); render(true); }
+
+  fetch("data/events.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
+    data = d;
+    const g = d.generated_at || "";
+    $("updated").textContent = `${+g.slice(5, 7)}/${+g.slice(8, 10)} ${g.slice(11, 16)} 更新`;
+    $("nGo").textContent = d.counts["配信決定"];
+    $("nFest").textContent = d.festivals;
+    platTabs(); monthTabs(); store.set("filters", st); render(false);
+  }).catch(() => {
+    $("list").innerHTML = '<div class="empty">データを読み込めませんでした。通信状態を確かめて、ページを再読み込みしてください。</div>';
+    $("updated").textContent = "読み込み失敗";
+  });
+})();
+</script>
+</body>
+</html>

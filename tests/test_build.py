@@ -1,0 +1,98 @@
+import copy
+import json
+import sys
+from datetime import datetime
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scraper"))
+import build  # noqa: E402
+
+JST = build.JST
+NOW = datetime(2026, 12, 4, 6, 30, tzinfo=JST)
+
+
+def base(**kw):
+    f = {
+        "id": "x-2027", "name": "X Fest", "edition": "2027", "kind": "フェス", "country": "アメリカ",
+        "city": "インディオ", "venue": "", "tz": "America/Los_Angeles", "start": "2027-04-09", "end": "2027-04-11",
+        "status": "配信決定", "platforms": ["YouTube"],
+        "watch": [{"label": "YouTube", "url": "https://www.youtube.com/@x"}],
+        "access": "free", "timetable": False, "archive": "あり", "artists": [],
+        "sources": [{"label": "公式", "url": "https://example.com/news"}],
+    }
+    f.update(kw)
+    return f
+
+
+def test_real_ledger_is_valid():
+    ledger = json.loads(build.LEDGER.read_text(encoding="utf-8"))
+    out = build.build(ledger, NOW)
+    assert len(out["events"]) >= 10
+
+
+def test_us_dates_shift_to_next_day_in_jst():
+    ev = build.build({"festivals": [base()]}, NOW)["events"][0]
+    # 現地 4/9 昼 → 日本 4/10 早朝、現地 4/11 夜 → 日本 4/12 夕方
+    assert ev["jst_start"].startswith("2027-04-10")
+    assert ev["jst_end"].startswith("2027-04-12")
+    assert ev["jst_exact"] is False
+    assert ev["month"] == "2027-04"
+
+
+def test_exact_time_converts():
+    f = base(tz="Asia/Tokyo", start="2026-12-13", end="2026-12-13", time="18:00")
+    ev = build.build({"festivals": [f]}, NOW)["events"][0]
+    assert ev["jst_start"] == "2026-12-13T18:00+09:00" and ev["jst_exact"]
+
+
+def test_past_events_are_dropped():
+    f = base(start="2026-11-14", end="2026-11-15")
+    assert build.build({"festivals": [f]}, NOW)["events"] == []
+
+
+@pytest.mark.parametrize("bad", [
+    {"platforms": ["WOWOW"]},
+    {"platforms": ["Hulu"]},
+    {"watch": [{"label": "転載", "url": "https://www.youtube.example.net/live"}]},
+    {"watch": [{"label": "非公式", "url": "http://www.youtube.com/@x"}]},
+    {"status": "配信決定", "watch": []},
+    {"status": "未発表"},
+    {"status": "日程のみ判明"},
+    {"end": "2027-04-01"},
+    {"sources": []},
+])
+def test_rules_reject(bad):
+    with pytest.raises(build.LedgerError):
+        build.validate(base(**bad))
+
+
+def test_unknown_stream_uses_previous_platforms():
+    prev = {"year": 2026, "platforms": ["Twitch"], "access": "free",
+            "watch": [{"label": "Twitch", "url": "https://www.twitch.tv/amazonmusic"}], "source": "https://example.com/a"}
+    f = base(status="日程のみ判明", platforms=[], watch=[], access="unknown", previous=prev)
+    ev = build.build({"festivals": [f]}, NOW)["events"][0]
+    assert ev["show_platforms"] == ["Twitch"] and ev["platforms_are_previous"] and ev["free"]
+
+
+def test_tbd_goes_last():
+    prev = {"year": 2026, "dates": "2026-07-24〜26", "platforms": ["Twitch"], "access": "free",
+            "watch": [], "source": "https://example.com/a"}
+    tbd = base(id="t", status="未発表", start=None, end=None, platforms=[], watch=[], sources=[], previous=prev)
+    out = build.build({"festivals": [tbd, base()]}, NOW)["events"]
+    assert [e["id"] for e in out] == ["x-2027", "t"]
+
+
+def test_official_site_allowed_only_for_that_entry():
+    prev = {"year": 2026, "platforms": ["YouTube"], "access": "free",
+            "watch": [{"label": "公式", "url": "https://ultra.example.org/"}], "source": "https://example.com/a"}
+    f = base(status="日程のみ判明", platforms=[], watch=[], previous=prev)
+    with pytest.raises(build.LedgerError):
+        build.validate(f)
+    build.validate(dict(f, official_site="https://ultra.example.org/"))
+
+
+def test_duplicate_id():
+    with pytest.raises(build.LedgerError):
+        build.build({"festivals": [base(), copy.deepcopy(base())]}, NOW)

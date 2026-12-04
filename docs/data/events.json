@@ -1,0 +1,1083 @@
+{
+ "generated_at": "2026-12-04T18:11:16+09:00",
+ "counts": {
+  "配信決定": 3,
+  "日程のみ判明": 11,
+  "未発表": 5
+ },
+ "festivals": 16,
+ "events": [
+  {
+   "id": "fujirock-26-limited",
+   "name": "FUJI ROCK FESTIVAL '26 Limited Program",
+   "edition": "振り返り特番（一夜限り）",
+   "kind": "特番",
+   "country": "日本",
+   "city": "配信のみ",
+   "venue": "",
+   "tz": "Asia/Tokyo",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "18:00",
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Prime Video",
+     "url": "https://link.amazon/A029WUCkD"
+    },
+    {
+     "label": "Twitch（Amazon Music Japan）",
+     "url": "https://www.twitch.tv/amazonmusicjp"
+    }
+   ],
+   "access": "free",
+   "access_note": "Twitch は無料。Prime Video で見る条件は配信ページで確認",
+   "timetable": true,
+   "archive": "なし",
+   "archive_note": "一夜限りの配信（5時間超・45組）",
+   "artists": [
+    "フジロック '26 出演の45組"
+   ],
+   "sources": [
+    {
+     "label": "PHILE WEB（Amazon Music 発表）",
+     "url": "https://www.phileweb.com/news/hobby/202611/26/8734.html"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": null,
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": false,
+   "free": true,
+   "jst_start": "2026-12-13T18:00+09:00",
+   "jst_end": "2026-12-13T18:00+09:00",
+   "jst_exact": true,
+   "month": "2026-12",
+   "sort": "2026-12-13T18:00:00+09:00"
+  },
+  {
+   "id": "vive-latino-2027",
+   "name": "Vive Latino",
+   "edition": "2027",
+   "kind": "フェス",
+   "country": "メキシコ",
+   "city": "メキシコシティ",
+   "venue": "Estadio GNP Seguros",
+   "tz": "America/Mexico_City",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [
+    "31 Minutos",
+    "Residente",
+    "Placebo",
+    "Latin Mafia",
+    "Mötley Crüe",
+    "Turnstile",
+    "Kasabian",
+    "Milo J"
+   ],
+   "sources": [
+    {
+     "label": "Publimetro（2027年の日程・出演者）",
+     "url": "https://www.publimetro.com.mx/entretenimiento/2026/11/06/vive-latino-2027-revela-su-cartel-31-minutos-residente-y-latin-mafia-encabezan-el-festival"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "free",
+    "note": "Amazon Music が Prime Video（Prime 会員でなくても可）と Twitch で配信",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music）",
+      "url": "https://www.twitch.tv/amazonmusic"
+     }
+    ],
+    "source": "https://es.digitaltrends.com/entretenimiento/vive-latino-2026-llega-al-mundo-a-traves-del-livestream-de-amazon-music/"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": "2027-03-14T03:00+09:00",
+   "jst_end": "2027-03-15T14:59+09:00",
+   "jst_exact": false,
+   "month": "2027-03",
+   "sort": "2027-03-14T03:00:00+09:00"
+  },
+  {
+   "id": "ultra-miami-2027",
+   "name": "Ultra Music Festival",
+   "edition": "Miami 2027",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "マイアミ",
+   "venue": "Bayfront Park",
+   "tz": "America/New_York",
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [
+    "Armin van Buuren",
+    "Calvin Harris",
+    "Dom Dolla",
+    "Martin Garrix",
+    "Mau P",
+    "Indira Paganotto",
+    "Marshmello b2b Subtronics",
+    "Boris Brejcha b2b Cirez D"
+   ],
+   "sources": [
+    {
+     "label": "Beatportal（2027年の日程・第1弾出演者）",
+     "url": "https://www.beatportal.com/articles/1678845-ultra-miami-unveils-2027-phase-one-lineup-calvin-harris-dom-dolla-indira-paganotto-more"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": "https://ultramusicfestival.com/",
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "YouTube"
+    ],
+    "access": "free",
+    "note": "#ULTRALIVE として YouTube で配信",
+    "watch": [
+     {
+      "label": "Ultra 公式サイト",
+      "url": "https://ultramusicfestival.com/"
+     }
+    ],
+    "source": "https://www.miaminewtimes.com/music/ultra-music-festival-livestream-and-schedule-22754706"
+   },
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": "2027-03-27T01:00+09:00",
+   "jst_end": "2027-03-29T12:59+09:00",
+   "jst_exact": false,
+   "month": "2027-03",
+   "sort": "2027-03-27T01:00:00+09:00"
+  },
+  {
+   "id": "coachella-2027-w1",
+   "name": "Coachella Valley Music and Arts Festival",
+   "edition": "2027 Weekend 1",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "インディオ",
+   "venue": "Empire Polo Club",
+   "tz": "America/Los_Angeles",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "time": null,
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "YouTube 公式チャンネル",
+     "url": "https://www.youtube.com/@coachella"
+    }
+   ],
+   "access": "free",
+   "access_note": "YouTube の公式チャンネルで無料",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "ライブ後にオンデマンド配信",
+   "artists": [
+    "Dua Lipa（金）",
+    "Tame Impala（土）",
+    "SZA（日）",
+    "Daddy Yankee",
+    "Madonna",
+    "Phoebe Bridgers",
+    "Kehlani",
+    "Weezer",
+    "Robyn",
+    "Tiësto",
+    "Martin Garrix",
+    "Four Tet"
+   ],
+   "sources": [
+    {
+     "label": "TheWrap（2027年の出演者発表・YouTube配信）",
+     "url": "https://www.thewrap.com/creative-content/music/coachella-2027-headliners-dua-lipa-tame-impala-sza-daddy-yankee/"
+    },
+    {
+     "label": "YouTube 公式ブログ（独占配信パートナー）",
+     "url": "https://blog.youtube/news-and-events/made-on-youtube-coachella-exclusively-stream-youtube-2030/"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": null,
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": false,
+   "free": true,
+   "jst_start": "2027-04-10T04:00+09:00",
+   "jst_end": "2027-04-12T15:59+09:00",
+   "jst_exact": false,
+   "month": "2027-04",
+   "sort": "2027-04-10T04:00:00+09:00"
+  },
+  {
+   "id": "coachella-2027-w2",
+   "name": "Coachella Valley Music and Arts Festival",
+   "edition": "2027 Weekend 2",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "インディオ",
+   "venue": "Empire Polo Club",
+   "tz": "America/Los_Angeles",
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "time": null,
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "YouTube 公式チャンネル",
+     "url": "https://www.youtube.com/@coachella"
+    }
+   ],
+   "access": "free",
+   "access_note": "YouTube の公式チャンネルで無料",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "ライブ後にオンデマンド配信",
+   "artists": [
+    "Dua Lipa（金）",
+    "Tame Impala（土）",
+    "SZA（日）",
+    "Daddy Yankee",
+    "Madonna",
+    "Phoebe Bridgers",
+    "Kehlani",
+    "Weezer",
+    "Robyn",
+    "Tiësto",
+    "Martin Garrix",
+    "Four Tet"
+   ],
+   "sources": [
+    {
+     "label": "TheWrap（2027年の出演者発表・YouTube配信）",
+     "url": "https://www.thewrap.com/creative-content/music/coachella-2027-headliners-dua-lipa-tame-impala-sza-daddy-yankee/"
+    },
+    {
+     "label": "YouTube 公式ブログ（独占配信パートナー）",
+     "url": "https://blog.youtube/news-and-events/made-on-youtube-coachella-exclusively-stream-youtube-2030/"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": null,
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": false,
+   "free": true,
+   "jst_start": "2027-04-17T04:00+09:00",
+   "jst_end": "2027-04-19T15:59+09:00",
+   "jst_exact": false,
+   "month": "2027-04",
+   "sort": "2027-04-17T04:00:00+09:00"
+  },
+  {
+   "id": "stagecoach-2027",
+   "name": "Stagecoach",
+   "edition": "2027",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "インディオ",
+   "venue": "Empire Polo Club",
+   "tz": "America/Los_Angeles",
+   "start": "2027-04-23",
+   "end": "2027-04-25",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [
+    "Riley Green",
+    "Zach Top",
+    "Garth Brooks",
+    "Journey",
+    "Kelly Clarkson",
+    "Pitbull",
+    "Willie Nelson & Family",
+    "Shaboozey"
+   ],
+   "sources": [
+    {
+     "label": "Stereogum（2027年の日程・出演者）",
+     "url": "https://stereogum.com/2511324/stagecoach-the-country-festival-at-the-coachella-site-has-journey-kelly-clarkson-pitbull-also-country-music-for-2027/news"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "unknown",
+    "note": "Amazon Music が Prime Video・Twitch で配信（無料かどうかは公式に書かれていない）",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music）",
+      "url": "https://www.twitch.tv/amazonmusic"
+     }
+    ],
+    "source": "https://www.aboutamazon.com/news/entertainment/stagecoach-livestream"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": false,
+   "jst_start": "2027-04-24T04:00+09:00",
+   "jst_end": "2027-04-26T15:59+09:00",
+   "jst_exact": false,
+   "month": "2027-04",
+   "sort": "2027-04-24T04:00:00+09:00"
+  },
+  {
+   "id": "rolling-loud-florida-2027",
+   "name": "Rolling Loud",
+   "edition": "Florida 2027",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "オーランド",
+   "venue": "Camping World Stadium",
+   "tz": "America/New_York",
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [
+    {
+     "label": "Complex（2027年の日程）",
+     "url": "https://www.complex.com/music/a/will-lavin/rolling-loud-florida-2027-announced-pre-sale"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "unknown",
+    "note": "Amazon Music が独占配信（Prime Video・Twitch）",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music）",
+      "url": "https://www.twitch.tv/amazonmusic"
+     }
+    ],
+    "source": "https://www.thefader.com/2026/05/08/heres-how-to-stream-rolling-loud-orlando-2026"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": false,
+   "jst_start": "2027-05-08T01:00+09:00",
+   "jst_end": "2027-05-10T12:59+09:00",
+   "jst_exact": false,
+   "month": "2027-05",
+   "sort": "2027-05-08T01:00:00+09:00"
+  },
+  {
+   "id": "edc-las-vegas-2027-dusk",
+   "name": "EDC Las Vegas",
+   "edition": "2027 EDC Dusk",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "ラスベガス",
+   "venue": "Las Vegas Motor Speedway",
+   "tz": "America/Los_Angeles",
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [
+    {
+     "label": "Insomniac 公式（2027年の日程）",
+     "url": "https://press.insomniac.com/blog/edc-las-vegas-introduces-new-dusk-till-dawn-2027-12-day-festival-concept-spanning-two-consecutive-weekends"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "YouTube"
+    ],
+    "access": "free",
+    "note": "Insomniac の YouTube チャンネルで独占配信（1日6本の配信）",
+    "watch": [
+     {
+      "label": "YouTube（Insomniac）",
+      "url": "https://www.youtube.com/insomniac"
+     }
+    ],
+    "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/"
+   },
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": "2027-05-15T04:00+09:00",
+   "jst_end": "2027-05-17T15:59+09:00",
+   "jst_exact": false,
+   "month": "2027-05",
+   "sort": "2027-05-15T04:00:00+09:00"
+  },
+  {
+   "id": "edc-las-vegas-2027-dawn",
+   "name": "EDC Las Vegas",
+   "edition": "2027 EDC Dawn",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "ラスベガス",
+   "venue": "Las Vegas Motor Speedway",
+   "tz": "America/Los_Angeles",
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [
+    {
+     "label": "Insomniac 公式（2027年の日程）",
+     "url": "https://press.insomniac.com/blog/edc-las-vegas-introduces-new-dusk-till-dawn-2027-12-day-festival-concept-spanning-two-consecutive-weekends"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "YouTube"
+    ],
+    "access": "free",
+    "note": "Insomniac の YouTube チャンネルで独占配信（1日6本の配信）",
+    "watch": [
+     {
+      "label": "YouTube（Insomniac）",
+      "url": "https://www.youtube.com/insomniac"
+     }
+    ],
+    "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/"
+   },
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": "2027-05-22T04:00+09:00",
+   "jst_end": "2027-05-24T15:59+09:00",
+   "jst_exact": false,
+   "month": "2027-05",
+   "sort": "2027-05-22T04:00:00+09:00"
+  },
+  {
+   "id": "primavera-sound-2027",
+   "name": "Primavera Sound Barcelona",
+   "edition": "2027（25周年）",
+   "kind": "フェス",
+   "country": "スペイン",
+   "city": "バルセロナ",
+   "venue": "Parc del Fòrum",
+   "tz": "Europe/Madrid",
+   "start": "2027-06-02",
+   "end": "2027-06-06",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [
+    "Massive Attack",
+    "The Chemical Brothers",
+    "FKA twigs",
+    "Robyn",
+    "Turnstile",
+    "Doechii",
+    "Phoebe Bridgers",
+    "Hayley Williams",
+    "Fontaines D.C."
+   ],
+   "sources": [
+    {
+     "label": "DJ Mag（2027年の日程・出演者）",
+     "url": "https://djmag.com/news/primavera-sound-2027-line-announced"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "unknown",
+    "note": "Amazon Music が Prime Video・Twitch で配信",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music）",
+      "url": "https://www.twitch.tv/amazonmusic"
+     }
+    ],
+    "source": "https://www.thefader.com/2026/06/04/primavera-sound-2026-livestream-schedule"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": false,
+   "jst_start": "2027-06-02T19:00+09:00",
+   "jst_end": "2027-06-07T06:59+09:00",
+   "jst_exact": false,
+   "month": "2027-06",
+   "sort": "2027-06-02T19:00:00+09:00"
+  },
+  {
+   "id": "defqon1-2027",
+   "name": "Defqon.1 Weekend Festival",
+   "edition": "2027",
+   "kind": "フェス",
+   "country": "オランダ",
+   "city": "ビディングハウゼン",
+   "venue": "",
+   "tz": "Europe/Amsterdam",
+   "start": "2027-06-24",
+   "end": "2027-06-27",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [
+    {
+     "label": "EDM Identity（2027年の日程）",
+     "url": "https://edmidentity.com/2026/07/08/defqon-1-weekend-festival-2027-dates/"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "YouTube"
+    ],
+    "access": "free",
+    "note": "2026年は猛暑で中止。エンドショーを Q-dance の YouTube で無料公開（以後も視聴可）",
+    "watch": [],
+    "source": "https://www.festivalinfo.nl/news/59115/Na-afgelasting-Defqon-1-zendt-The-Endshow-uit-op-YouTube-en-maakt-dan-gelijk-2027-datum-bekend/"
+   },
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": "2027-06-24T19:00+09:00",
+   "jst_end": "2027-06-28T06:59+09:00",
+   "jst_exact": false,
+   "month": "2027-06",
+   "sort": "2027-06-24T19:00:00+09:00"
+  },
+  {
+   "id": "tomorrowland-2027-w1",
+   "name": "Tomorrowland",
+   "edition": "2027 Weekend 1",
+   "kind": "フェス",
+   "country": "ベルギー",
+   "city": "ボーム",
+   "venue": "De Schorre",
+   "tz": "Europe/Brussels",
+   "start": "2027-07-16",
+   "end": "2027-07-18",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [
+    {
+     "label": "Brussels Times（2027年の日程）",
+     "url": "https://www.brusselstimes.com/2414356/tomorrowland-2027-everything-you-need-to-know-about-ticket-sales-in-belgium"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "YouTube"
+    ],
+    "access": "free",
+    "note": "両週末を YouTube で配信（Mainstage・Freedom Stage・One World Radio）",
+    "watch": [
+     {
+      "label": "YouTube 公式チャンネル",
+      "url": "https://www.youtube.com/@tomorrowland"
+     }
+    ],
+    "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/"
+   },
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": "2027-07-16T19:00+09:00",
+   "jst_end": "2027-07-19T06:59+09:00",
+   "jst_exact": false,
+   "month": "2027-07",
+   "sort": "2027-07-16T19:00:00+09:00"
+  },
+  {
+   "id": "tomorrowland-2027-w2",
+   "name": "Tomorrowland",
+   "edition": "2027 Weekend 2",
+   "kind": "フェス",
+   "country": "ベルギー",
+   "city": "ボーム",
+   "venue": "De Schorre",
+   "tz": "Europe/Brussels",
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [
+    {
+     "label": "Brussels Times（2027年の日程）",
+     "url": "https://www.brusselstimes.com/2414356/tomorrowland-2027-everything-you-need-to-know-about-ticket-sales-in-belgium"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "YouTube"
+    ],
+    "access": "free",
+    "note": "両週末を YouTube で配信（Mainstage・Freedom Stage・One World Radio）",
+    "watch": [
+     {
+      "label": "YouTube 公式チャンネル",
+      "url": "https://www.youtube.com/@tomorrowland"
+     }
+    ],
+    "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/"
+   },
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": "2027-07-23T19:00+09:00",
+   "jst_end": "2027-07-26T06:59+09:00",
+   "jst_exact": false,
+   "month": "2027-07",
+   "sort": "2027-07-23T19:00:00+09:00"
+  },
+  {
+   "id": "warped-tour-long-beach-2027",
+   "name": "Vans Warped Tour",
+   "edition": "Long Beach 2027",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "ロングビーチ",
+   "venue": "Shoreline Waterfront",
+   "tz": "America/Los_Angeles",
+   "start": "2027-07-24",
+   "end": "2027-07-25",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [
+    {
+     "label": "TicketNews（2027年の日程）",
+     "url": "https://www.ticketnews.com/2026/11/vans-warped-tour-2027-dates-presales/"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "unknown",
+    "note": "Amazon Music が Long Beach 公演を独占配信",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music）",
+      "url": "https://www.twitch.tv/amazonmusic"
+     }
+    ],
+    "source": "https://blabbermouth.net/news/vans-warped-tour-2026-to-be-livestreamed-via-amazon-music"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": false,
+   "jst_start": "2027-07-25T04:00+09:00",
+   "jst_end": "2027-07-26T15:59+09:00",
+   "jst_exact": false,
+   "month": "2027-07",
+   "sort": "2027-07-25T04:00:00+09:00"
+  },
+  {
+   "id": "suenos-2027",
+   "name": "Sueños Music Festival",
+   "edition": "2027",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "シカゴ",
+   "venue": "Grant Park",
+   "tz": "America/Chicago",
+   "start": null,
+   "end": null,
+   "time": null,
+   "status": "未発表",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "dates": "2026-05-23〜24",
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "free",
+    "note": "Amazon Music が無料で配信（Twitch は英語・スペイン語の2チャンネル）",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music en Vivo）",
+      "url": "https://www.twitch.tv/amazonmusicenvivo"
+     }
+    ],
+    "source": "https://press.aboutamazon.com/2026/5/amazon-music-returns-to-livestream-suenos-music-festival-worldwide"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": null,
+   "jst_end": null,
+   "jst_exact": false,
+   "month": null,
+   "sort": "9999-05-23"
+  },
+  {
+   "id": "fujirock-27",
+   "name": "FUJI ROCK FESTIVAL",
+   "edition": "'27",
+   "kind": "フェス",
+   "country": "日本",
+   "city": "新潟・湯沢町",
+   "venue": "苗場スキー場",
+   "tz": "Asia/Tokyo",
+   "start": null,
+   "end": null,
+   "time": null,
+   "status": "未発表",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "dates": "2026-07-24〜26",
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "free",
+    "note": "Amazon Music が全世界無料で独占生配信（Prime 会員でなくても可。3チャンネル・50組）",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music Japan）",
+      "url": "https://www.twitch.tv/amazonmusicjp"
+     }
+    ],
+    "source": "https://av.watch.impress.co.jp/docs/news/2127292.html"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": null,
+   "jst_end": null,
+   "jst_exact": false,
+   "month": null,
+   "sort": "9999-07-24"
+  },
+  {
+   "id": "outside-lands-2027",
+   "name": "Outside Lands",
+   "edition": "2027",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "サンフランシスコ",
+   "venue": "Golden Gate Park",
+   "tz": "America/Los_Angeles",
+   "start": null,
+   "end": null,
+   "time": null,
+   "status": "未発表",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "dates": "2026-08-07〜09",
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "unknown",
+    "note": "Amazon Music が2チャンネルで配信",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music）",
+      "url": "https://www.twitch.tv/amazonmusic"
+     }
+    ],
+    "source": "https://www.jambase.com/article/outside-lands-2026-livestream-schedule-amazon-music"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": false,
+   "jst_start": null,
+   "jst_end": null,
+   "jst_exact": false,
+   "month": null,
+   "sort": "9999-08-07"
+  },
+  {
+   "id": "superbloom-2027",
+   "name": "SUPERBLOOM Festival",
+   "edition": "2027",
+   "kind": "フェス",
+   "country": "ドイツ",
+   "city": "ミュンヘン",
+   "venue": "Olympiapark",
+   "tz": "Europe/Berlin",
+   "start": null,
+   "end": null,
+   "time": null,
+   "status": "未発表",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "dates": "2026-08-29〜30",
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "free",
+    "note": "Amazon Music が無料で配信",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music DE）",
+      "url": "https://www.twitch.tv/amazonmusicde"
+     }
+    ],
+    "source": "https://www.netzwelt.de/news/257677-superbloom-festival-heute-kostenlosen-livestream-so-seht-auftritte-muenchen.html"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": null,
+   "jst_end": null,
+   "jst_exact": false,
+   "month": null,
+   "sort": "9999-08-29"
+  },
+  {
+   "id": "camp-flog-gnaw-2027",
+   "name": "Camp Flog Gnaw",
+   "edition": "2027",
+   "kind": "フェス",
+   "country": "アメリカ",
+   "city": "ロサンゼルス",
+   "venue": "Dodger Stadium",
+   "tz": "America/Los_Angeles",
+   "start": null,
+   "end": null,
+   "time": null,
+   "status": "未発表",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "dates": "2026-11-14〜15",
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "free",
+    "note": "Amazon Music が配信（登録不要）",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music）",
+      "url": "https://www.twitch.tv/amazonmusic"
+     }
+    ],
+    "source": "https://www.aboutamazon.com/news/entertainment/camp-flog-gnaw-tyler-the-creator-livestream-amazon-music"
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "free": true,
+   "jst_start": null,
+   "jst_end": null,
+   "jst_exact": false,
+   "month": null,
+   "sort": "9999-11-14"
+  }
+ ]
+}
