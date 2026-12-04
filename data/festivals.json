@@ -807,9 +807,9 @@
       "city": "サンフランシスコ",
       "venue": "Golden Gate Park",
       "tz": "America/Los_Angeles",
-      "start": null,
-      "end": null,
-      "status": "未発表",
+      "start": "2027-08-06",
+      "end": "2027-08-08",
+      "status": "日程のみ判明",
       "platforms": [],
       "watch": [],
       "access": "unknown",
@@ -836,7 +836,12 @@
           "生配信"
         ]
       },
-      "sources": [],
+      "sources": [
+        {
+          "label": "GV Wire（主催者が2027年の日程を発表）",
+          "url": "https://gvwire.com/2026/08/12/already-miss-outside-lands-2027-eager-beaver-presale-starts-next-week/"
+        }
+      ],
       "checked": "2026-12-04",
       "modes": []
     },

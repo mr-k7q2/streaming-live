@@ -1,12 +1,12 @@
 {
- "candidates": 5,
- "generated_at": "2026-12-04T19:55:09+09:00",
+ "candidates": 4,
+ "generated_at": "2026-12-05T06:33:26+09:00",
  "counts": {
   "配信決定": 3,
-  "日程のみ判明": 11,
+  "日程のみ判明": 12,
   "未発表": 0
  },
- "festivals": 11,
+ "festivals": 12,
  "events": [
   {
    "id": "fujirock-26-limited",
@@ -961,6 +961,73 @@
    "jst_exact": false,
    "month": "2027-07",
    "sort": "2027-07-25T04:00:00+09:00",
+   "ended": false
+  },
+  {
+   "id": "outside-lands-2027",
+   "name": "Outside Lands",
+   "edition": "2027",
+   "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
+   "country": "アメリカ",
+   "city": "サンフランシスコ",
+   "venue": "Golden Gate Park",
+   "tz": "America/Los_Angeles",
+   "start": "2027-08-06",
+   "end": "2027-08-08",
+   "time": null,
+   "status": "日程のみ判明",
+   "watch": [],
+   "access": "unknown",
+   "access_note": null,
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": null,
+   "artists": [],
+   "sources": [
+    {
+     "label": "GV Wire（主催者が2027年の日程を発表）",
+     "url": "https://gvwire.com/2026/08/12/already-miss-outside-lands-2027-eager-beaver-presale-starts-next-week/"
+    }
+   ],
+   "checked": "2026-12-04",
+   "official_site": null,
+   "previous": {
+    "year": 2026,
+    "dates": "2026-08-07〜09",
+    "platforms": [
+     "Prime Video",
+     "Twitch"
+    ],
+    "access": "unknown",
+    "note": "Amazon Music が2チャンネルで配信",
+    "watch": [
+     {
+      "label": "Twitch（Amazon Music）",
+      "url": "https://www.twitch.tv/amazonmusic"
+     }
+    ],
+    "source": "https://www.jambase.com/article/outside-lands-2026-livestream-schedule-amazon-music",
+    "modes": [
+     "生配信"
+    ]
+   },
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": true,
+   "show_access": "unknown",
+   "show_modes": [
+    "生配信"
+   ],
+   "free": false,
+   "jst_start": "2027-08-07T04:00+09:00",
+   "jst_end": "2027-08-09T15:59+09:00",
+   "jst_exact": false,
+   "month": "2027-08",
+   "sort": "2027-08-07T04:00:00+09:00",
    "ended": false
   }
  ]
