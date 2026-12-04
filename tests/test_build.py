@@ -82,9 +82,7 @@ def test_tbd_is_not_listed_but_kept_as_candidate():
     tbd = base(id="t", status="未発表", start=None, end=None, platforms=[], watch=[], sources=[], modes=[], previous=prev)
     out = build.build({"festivals": [tbd, base()]}, NOW)
     assert [e["id"] for e in out["events"]] == ["x-2027"] and out["candidates"] == 1
-    held = dict(tbd, hold="判断待ち")
-    out = build.build({"festivals": [held, base()]}, NOW)
-    assert [e["id"] for e in out["events"]] == ["x-2027", "t"]
+
 
 
 def test_official_site_allowed_only_for_that_entry():

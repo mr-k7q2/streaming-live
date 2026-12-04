@@ -1,12 +1,12 @@
 {
- "candidates": 4,
- "generated_at": "2026-12-04T19:49:07+09:00",
+ "candidates": 5,
+ "generated_at": "2026-12-04T19:55:09+09:00",
  "counts": {
   "配信決定": 3,
   "日程のみ判明": 11,
-  "未発表": 1
+  "未発表": 0
  },
- "festivals": 12,
+ "festivals": 11,
  "events": [
   {
    "id": "fujirock-26-limited",
@@ -961,70 +961,6 @@
    "jst_exact": false,
    "month": "2027-07",
    "sort": "2027-07-25T04:00:00+09:00",
-   "ended": false
-  },
-  {
-   "id": "camp-flog-gnaw-2027",
-   "name": "Camp Flog Gnaw",
-   "edition": "2027",
-   "kind": "フェス",
-   "scale": "大規模",
-   "archive_until": null,
-   "country": "アメリカ",
-   "city": "ロサンゼルス",
-   "venue": "Dodger Stadium",
-   "tz": "America/Los_Angeles",
-   "start": null,
-   "end": null,
-   "time": null,
-   "status": "未発表",
-   "watch": [],
-   "access": "unknown",
-   "access_note": null,
-   "timetable": false,
-   "archive": "未発表",
-   "archive_note": null,
-   "artists": [],
-   "sources": [],
-   "checked": "2026-12-04",
-   "official_site": null,
-   "previous": {
-    "year": 2026,
-    "dates": "2026-11-14〜15",
-    "platforms": [
-     "Prime Video",
-     "Twitch"
-    ],
-    "access": "free",
-    "note": "Amazon Music が配信（登録不要）",
-    "watch": [
-     {
-      "label": "Twitch（Amazon Music）",
-      "url": "https://www.twitch.tv/amazonmusic"
-     }
-    ],
-    "source": "https://www.aboutamazon.com/news/entertainment/camp-flog-gnaw-tyler-the-creator-livestream-amazon-music",
-    "modes": [
-     "生配信",
-     "再放送"
-    ]
-   },
-   "show_platforms": [
-    "Prime Video",
-    "Twitch"
-   ],
-   "platforms_are_previous": true,
-   "show_access": "free",
-   "show_modes": [
-    "生配信",
-    "再放送"
-   ],
-   "free": true,
-   "jst_start": null,
-   "jst_end": null,
-   "jst_exact": false,
-   "month": null,
-   "sort": "9999-11-14",
    "ended": false
   }
  ]

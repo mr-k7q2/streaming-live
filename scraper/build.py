@@ -199,9 +199,8 @@ def is_over(f: dict, today: date) -> bool:
 
 
 def is_listed(f: dict) -> bool:
-    """載せるのは日程が決まった開催だけ（2026-12-04 決定）。日程未発表のものは台帳に候補として残し、画面には出さない。
-    hold はユーザーの判断待ちのあいだ今の表示を保つための一時的な印（理由を書く）。"""
-    return f["status"] != "未発表" or bool(f.get("hold"))
+    """載せるのは日程が決まった開催だけ（2026-12-04 決定、例外なし）。日程未発表のものは台帳に候補として残し、画面には出さない。"""
+    return f["status"] != "未発表"
 
 
 def build(ledger: dict, now: datetime) -> dict:
