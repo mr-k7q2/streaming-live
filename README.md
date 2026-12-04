@@ -1,6 +1,6 @@
 # 配信フェスまとめ
 
-YouTube・Twitch・Prime Video でライブ配信される大型音楽フェスを、日本時間の順に並べるページ。
+YouTube・Twitch・Prime Video で配信される音楽フェス（大規模・中規模）を、日本時間の順に並べるページ。
 公開先：https://mr-k7q2.github.io/streaming-live/
 
 ## 構成
@@ -10,7 +10,11 @@ YouTube・Twitch・Prime Video でライブ配信される大型音楽フェス�
 - `tests/` 台帳の決まりと日本時間の換算のテスト、画面のテスト（`python3 -m pytest -q tests`）
 - `update.sh` テスト → 書き出し → 件数チェック（10件未満なら送らない）→ commit → push
 
-## 載せる決まり
+## 載せる決まり（2026-12-04 改定：規模の拡大・無料の定義・配信の種別・自動追加）
+- 規模（`scale`）：1日の来場者がおよそ2万人以上なら `大規模`、それより少ない1万人前後なら `中規模`。数字は公式発表か報道に出たものを使う。5千人に満たないものは載せない
+- 無料（`access`）：`free`＝登録不要の完全無料、`prime`＝Prime Video で Prime 会員なら追加料金なし。どちらも「無料」に数え、画面では言葉で分ける。`paid`（有料配信だけ）は載せない
+- 配信の種別（`modes`）：`生配信`／`再放送`（国際向けの再放送・特番）／`アーカイブ`（期間限定の見逃し配信）。見られる期限が分かれば `archive_until`。開催が終わっても期限までは載せ続ける
+- 追加：配信が公式に発表された開催（`配信決定`）は、毎日の更新でそのまま台帳に足してよい。配信が未発表で前回の実績しかないものは、足さずに候補として報告する
 - 配信が YouTube / Twitch / Prime Video のどれか。配信実績の無いフェス、ほかのサービス（WOWOW・Hulu・ABEMA・Globoplay など）だけのフェスは載せない
 - 視聴リンクは配信サービスの公式ドメインか、その開催の `official_site` だけ（`build.py` が弾く）。非公式の転載は載せない
 - ステータスは3つ
@@ -21,7 +25,7 @@ YouTube・Twitch・Prime Video でライブ配信される大型音楽フェス�
 - 出演者は公式発表・報道に出た名前だけ。推測で足さない
 
 ## 台帳の書き方（1件の例）
-`id, name, edition, kind（フェス/特番/単独公演）, country, city, venue, tz, start, end, time, status, platforms, watch[{label,url}], access（free/prime/paid/unknown）, access_note, timetable, archive（あり/なし/未発表）, archive_note, artists, previous{year, dates, platforms, access, note, watch, source}, sources[{label,url}], checked`
+`id, name, edition, kind（フェス/特番/単独公演）, scale（大規模/中規模）, modes（生配信/再放送/アーカイブ）, archive_until, country, city, venue, tz, start, end, time, status, platforms, watch[{label,url}], access（free=登録不要で無料 / prime=Prime 会員は追加料金なし / unknown）, access_note, timetable, archive（あり/なし/未発表）, archive_note, artists, previous{year, dates, platforms, modes, access, note, watch, source}, sources[{label,url}], checked`
 
 ## 公開と自動更新
 - 公開：GitHub Pages（main ブランチの `/docs`）。GitHub Actions は使わない（データ集めを Actions でしない）

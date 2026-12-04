@@ -15,9 +15,9 @@ NOW = datetime(2026, 12, 4, 6, 30, tzinfo=JST)
 
 def base(**kw):
     f = {
-        "id": "x-2027", "name": "X Fest", "edition": "2027", "kind": "フェス", "country": "アメリカ",
+        "id": "x-2027", "name": "X Fest", "edition": "2027", "kind": "フェス", "scale": "大規模", "country": "アメリカ",
         "city": "インディオ", "venue": "", "tz": "America/Los_Angeles", "start": "2027-04-09", "end": "2027-04-11",
-        "status": "配信決定", "platforms": ["YouTube"],
+        "status": "配信決定", "platforms": ["YouTube"], "modes": ["生配信"],
         "watch": [{"label": "YouTube", "url": "https://www.youtube.com/@x"}],
         "access": "free", "timetable": False, "archive": "あり", "artists": [],
         "sources": [{"label": "公式", "url": "https://example.com/news"}],
@@ -96,3 +96,29 @@ def test_official_site_allowed_only_for_that_entry():
 def test_duplicate_id():
     with pytest.raises(build.LedgerError):
         build.build({"festivals": [base(), copy.deepcopy(base())]}, NOW)
+
+
+def test_prime_member_counts_as_free_but_is_distinct():
+    ev = build.build({"festivals": [base(platforms=["Prime Video"], access="prime",
+                                         watch=[{"label": "PV", "url": "https://www.primevideo.com/x"}])]}, NOW)["events"][0]
+    assert ev["free"] and ev["show_access"] == "prime"
+
+
+def test_archive_keeps_ended_event_until_deadline():
+    f = base(start="2026-11-14", end="2026-11-15", modes=["生配信", "アーカイブ"], archive_until="2026-12-31")
+    ev = build.build({"festivals": [f]}, NOW)["events"][0]
+    assert ev["ended"] is True
+    f2 = dict(f, archive_until="2026-12-01")
+    assert build.build({"festivals": [f2]}, NOW)["events"] == []
+
+
+@pytest.mark.parametrize("bad", [
+    {"scale": "小規模"},
+    {"modes": ["録画"]},
+    {"modes": []},
+    {"access": "paid"},
+    {"archive_until": "2027-01-01"},
+])
+def test_new_rules_reject(bad):
+    with pytest.raises(build.LedgerError):
+        build.validate(base(**bad))

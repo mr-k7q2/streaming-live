@@ -23,7 +23,12 @@ JST = ZoneInfo("Asia/Tokyo")
 PLATFORMS = ("YouTube", "Twitch", "Prime Video")
 STATUSES = ("配信決定", "日程のみ判明", "未発表")
 KINDS = ("フェス", "特番", "単独公演")
+# free＝登録不要の完全無料、prime＝Prime 会員なら追加料金なし（どちらも「無料」に数える）、paid は載せない
 ACCESS = ("free", "prime", "paid", "unknown")
+FREE_ACCESS = ("free", "prime")
+SCALES = ("大規模", "中規模")
+# 配信の種別：生配信／再放送（国際リブロードキャスト・特番）／期間限定アーカイブ
+MODES = ("生配信", "再放送", "アーカイブ")
 ARCHIVE = ("あり", "なし", "未発表")
 # 視聴リンクに使ってよいのは、配信サービスの公式ドメインか、その開催の official_site だけ
 PLATFORM_HOSTS = {
@@ -68,11 +73,26 @@ def check_platforms(ps: list, where: str) -> None:
             raise LedgerError(f"{where}: 対象外のプラットフォーム {p!r}（{', '.join(PLATFORMS)} のみ）")
 
 
+def check_modes(ms: list, where: str) -> None:
+    for m in ms:
+        if m not in MODES:
+            raise LedgerError(f"{where}: modes は {MODES} から選ぶ: {m!r}")
+
+
 def validate(f: dict) -> None:
     w = f.get("id") or "?"
-    for k in ("id", "name", "kind", "country", "city", "tz", "status"):
+    for k in ("id", "name", "kind", "scale", "country", "city", "tz", "status"):
         if not f.get(k):
             raise LedgerError(f"{w}: {k} がない")
+    if f["scale"] not in SCALES:
+        raise LedgerError(f"{w}: scale は {SCALES} のどれか")
+    check_modes(f.get("modes", []), w)
+    if f.get("archive_until"):
+        date.fromisoformat(f["archive_until"])
+        if "アーカイブ" not in f.get("modes", []):
+            raise LedgerError(f"{w}: archive_until があるなら modes に アーカイブ を入れる")
+    if f.get("access") == "paid" or (f.get("previous") or {}).get("access") == "paid":
+        raise LedgerError(f"{w}: 有料配信だけのものは載せない")
     if f["kind"] not in KINDS:
         raise LedgerError(f"{w}: kind は {KINDS} のどれか")
     if f["status"] not in STATUSES:
@@ -102,6 +122,8 @@ def validate(f: dict) -> None:
         if not f.get("sources"):
             raise LedgerError(f"{w}: 日程の情報源 sources がない")
     if f["status"] == "配信決定":
+        if not f.get("modes"):
+            raise LedgerError(f"{w}: 配信決定には modes（生配信・再放送・アーカイブ）が要る")
         if not f.get("platforms") or not f.get("watch"):
             raise LedgerError(f"{w}: 配信決定には platforms と watch（公式の視聴リンク）が要る")
     elif f.get("platforms"):
@@ -111,6 +133,7 @@ def validate(f: dict) -> None:
     prev = f.get("previous")
     if prev:
         check_platforms(prev.get("platforms", []), f"{w}.previous")
+        check_modes(prev.get("modes", []), f"{w}.previous")
         if not prev.get("platforms"):
             raise LedgerError(f"{w}.previous: 前回のプラットフォームがない（配信実績の無いフェスは載せない）")
         check_watch(prev.get("watch", []), f.get("official_site"), f"{w}.previous")
@@ -137,17 +160,18 @@ def jst_range(f: dict) -> tuple[datetime, datetime, bool]:
 
 def to_event(f: dict) -> dict:
     ev = {k: f.get(k) for k in (
-        "id", "name", "edition", "kind", "country", "city", "venue", "tz", "start", "end", "time",
+        "id", "name", "edition", "kind", "scale", "archive_until", "country", "city", "venue", "tz", "start", "end", "time",
         "status", "watch", "access", "access_note", "timetable", "archive", "archive_note",
         "artists", "sources", "checked", "official_site")}
     prev = f.get("previous")
     ev["previous"] = prev
     if f["status"] == "配信決定":
         ev["show_platforms"], ev["platforms_are_previous"] = f["platforms"], False
-        ev["free"] = f.get("access") == "free"
+        ev["show_access"], ev["show_modes"] = f.get("access", "unknown"), f.get("modes", [])
     else:
         ev["show_platforms"], ev["platforms_are_previous"] = prev["platforms"], True
-        ev["free"] = prev.get("access") == "free"
+        ev["show_access"], ev["show_modes"] = prev.get("access", "unknown"), prev.get("modes", [])
+    ev["free"] = ev["show_access"] in FREE_ACCESS
     if f.get("start"):
         a, b, exact = jst_range(f)
         ev["jst_start"] = a.isoformat(timespec="minutes")
@@ -165,6 +189,9 @@ def to_event(f: dict) -> dict:
 
 
 def is_over(f: dict, today: date) -> bool:
+    """終わった開催は外す。ただし期間限定アーカイブが見られるあいだは残す。"""
+    if f.get("archive_until") and date.fromisoformat(f["archive_until"]) >= today:
+        return False
     if not f.get("end"):
         return False
     _, b, _ = jst_range(f)
@@ -185,6 +212,8 @@ def build(ledger: dict, now: datetime) -> dict:
         events.append(to_event(f))
     events.sort(key=lambda e: (e["sort"], e["name"]))
     counts = {s: sum(e["status"] == s for e in events) for s in STATUSES}
+    for e in events:
+        e["ended"] = bool(e.get("jst_end")) and e["jst_end"][:10] < today.isoformat()
     return {
         "generated_at": now.astimezone(JST).isoformat(timespec="seconds"),
         "counts": counts,

@@ -6,6 +6,7 @@
       "name": "Coachella Valley Music and Arts Festival",
       "edition": "2027 Weekend 1",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "インディオ",
       "venue": "Empire Polo Club",
@@ -51,13 +52,18 @@
           "url": "https://blog.youtube/news-and-events/made-on-youtube-coachella-exclusively-stream-youtube-2030/"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": [
+        "生配信",
+        "アーカイブ"
+      ]
     },
     {
       "id": "coachella-2027-w2",
       "name": "Coachella Valley Music and Arts Festival",
       "edition": "2027 Weekend 2",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "インディオ",
       "venue": "Empire Polo Club",
@@ -103,13 +109,18 @@
           "url": "https://blog.youtube/news-and-events/made-on-youtube-coachella-exclusively-stream-youtube-2030/"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": [
+        "生配信",
+        "アーカイブ"
+      ]
     },
     {
       "id": "fujirock-26-limited",
       "name": "FUJI ROCK FESTIVAL '26 Limited Program",
       "edition": "振り返り特番（一夜限り）",
       "kind": "特番",
+      "scale": "大規模",
       "country": "日本",
       "city": "配信のみ",
       "venue": "",
@@ -146,13 +157,17 @@
           "url": "https://www.phileweb.com/news/hobby/202611/26/8734.html"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": [
+        "再放送"
+      ]
     },
     {
       "id": "vive-latino-2027",
       "name": "Vive Latino",
       "edition": "2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "メキシコ",
       "city": "メキシコシティ",
       "venue": "Estadio GNP Seguros",
@@ -189,7 +204,10 @@
             "url": "https://www.twitch.tv/amazonmusic"
           }
         ],
-        "source": "https://es.digitaltrends.com/entretenimiento/vive-latino-2026-llega-al-mundo-a-traves-del-livestream-de-amazon-music/"
+        "source": "https://es.digitaltrends.com/entretenimiento/vive-latino-2026-llega-al-mundo-a-traves-del-livestream-de-amazon-music/",
+        "modes": [
+          "生配信"
+        ]
       },
       "sources": [
         {
@@ -197,13 +215,15 @@
           "url": "https://www.publimetro.com.mx/entretenimiento/2026/11/06/vive-latino-2027-revela-su-cartel-31-minutos-residente-y-latin-mafia-encabezan-el-festival"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "ultra-miami-2027",
       "name": "Ultra Music Festival",
       "edition": "Miami 2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "マイアミ",
       "venue": "Bayfront Park",
@@ -239,7 +259,10 @@
             "url": "https://ultramusicfestival.com/"
           }
         ],
-        "source": "https://www.miaminewtimes.com/music/ultra-music-festival-livestream-and-schedule-22754706"
+        "source": "https://www.miaminewtimes.com/music/ultra-music-festival-livestream-and-schedule-22754706",
+        "modes": [
+          "生配信"
+        ]
       },
       "sources": [
         {
@@ -248,13 +271,15 @@
         }
       ],
       "checked": "2026-12-04",
-      "official_site": "https://ultramusicfestival.com/"
+      "official_site": "https://ultramusicfestival.com/",
+      "modes": []
     },
     {
       "id": "stagecoach-2027",
       "name": "Stagecoach",
       "edition": "2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "インディオ",
       "venue": "Empire Polo Club",
@@ -291,7 +316,11 @@
             "url": "https://www.twitch.tv/amazonmusic"
           }
         ],
-        "source": "https://www.aboutamazon.com/news/entertainment/stagecoach-livestream"
+        "source": "https://www.aboutamazon.com/news/entertainment/stagecoach-livestream",
+        "modes": [
+          "生配信",
+          "再放送"
+        ]
       },
       "sources": [
         {
@@ -299,13 +328,15 @@
           "url": "https://stereogum.com/2511324/stagecoach-the-country-festival-at-the-coachella-site-has-journey-kelly-clarkson-pitbull-also-country-music-for-2027/news"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "rolling-loud-florida-2027",
       "name": "Rolling Loud",
       "edition": "Florida 2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "オーランド",
       "venue": "Camping World Stadium",
@@ -333,7 +364,10 @@
             "url": "https://www.twitch.tv/amazonmusic"
           }
         ],
-        "source": "https://www.thefader.com/2026/05/08/heres-how-to-stream-rolling-loud-orlando-2026"
+        "source": "https://www.thefader.com/2026/05/08/heres-how-to-stream-rolling-loud-orlando-2026",
+        "modes": [
+          "生配信"
+        ]
       },
       "sources": [
         {
@@ -341,13 +375,15 @@
           "url": "https://www.complex.com/music/a/will-lavin/rolling-loud-florida-2027-announced-pre-sale"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "edc-las-vegas-2027-dusk",
       "name": "EDC Las Vegas",
       "edition": "2027 EDC Dusk",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "ラスベガス",
       "venue": "Las Vegas Motor Speedway",
@@ -374,7 +410,11 @@
             "url": "https://www.youtube.com/insomniac"
           }
         ],
-        "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/"
+        "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/",
+        "modes": [
+          "生配信",
+          "アーカイブ"
+        ]
       },
       "sources": [
         {
@@ -382,13 +422,15 @@
           "url": "https://press.insomniac.com/blog/edc-las-vegas-introduces-new-dusk-till-dawn-2027-12-day-festival-concept-spanning-two-consecutive-weekends"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "edc-las-vegas-2027-dawn",
       "name": "EDC Las Vegas",
       "edition": "2027 EDC Dawn",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "ラスベガス",
       "venue": "Las Vegas Motor Speedway",
@@ -415,7 +457,11 @@
             "url": "https://www.youtube.com/insomniac"
           }
         ],
-        "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/"
+        "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/",
+        "modes": [
+          "生配信",
+          "アーカイブ"
+        ]
       },
       "sources": [
         {
@@ -423,13 +469,15 @@
           "url": "https://press.insomniac.com/blog/edc-las-vegas-introduces-new-dusk-till-dawn-2027-12-day-festival-concept-spanning-two-consecutive-weekends"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "suenos-2027",
       "name": "Sueños Music Festival",
       "edition": "2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "シカゴ",
       "venue": "Grant Park",
@@ -458,16 +506,21 @@
             "url": "https://www.twitch.tv/amazonmusicenvivo"
           }
         ],
-        "source": "https://press.aboutamazon.com/2026/5/amazon-music-returns-to-livestream-suenos-music-festival-worldwide"
+        "source": "https://press.aboutamazon.com/2026/5/amazon-music-returns-to-livestream-suenos-music-festival-worldwide",
+        "modes": [
+          "生配信"
+        ]
       },
       "sources": [],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "primavera-sound-2027",
       "name": "Primavera Sound Barcelona",
       "edition": "2027（25周年）",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "スペイン",
       "city": "バルセロナ",
       "venue": "Parc del Fòrum",
@@ -505,7 +558,10 @@
             "url": "https://www.twitch.tv/amazonmusic"
           }
         ],
-        "source": "https://www.thefader.com/2026/06/04/primavera-sound-2026-livestream-schedule"
+        "source": "https://www.thefader.com/2026/06/04/primavera-sound-2026-livestream-schedule",
+        "modes": [
+          "生配信"
+        ]
       },
       "sources": [
         {
@@ -513,13 +569,15 @@
           "url": "https://djmag.com/news/primavera-sound-2027-line-announced"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "defqon1-2027",
       "name": "Defqon.1 Weekend Festival",
       "edition": "2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "オランダ",
       "city": "ビディングハウゼン",
       "venue": "",
@@ -541,7 +599,10 @@
         "access": "free",
         "note": "2026年は猛暑で中止。エンドショーを Q-dance の YouTube で無料公開（以後も視聴可）",
         "watch": [],
-        "source": "https://www.festivalinfo.nl/news/59115/Na-afgelasting-Defqon-1-zendt-The-Endshow-uit-op-YouTube-en-maakt-dan-gelijk-2027-datum-bekend/"
+        "source": "https://www.festivalinfo.nl/news/59115/Na-afgelasting-Defqon-1-zendt-The-Endshow-uit-op-YouTube-en-maakt-dan-gelijk-2027-datum-bekend/",
+        "modes": [
+          "アーカイブ"
+        ]
       },
       "sources": [
         {
@@ -549,13 +610,15 @@
           "url": "https://edmidentity.com/2026/07/08/defqon-1-weekend-festival-2027-dates/"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "tomorrowland-2027-w1",
       "name": "Tomorrowland",
       "edition": "2027 Weekend 1",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "ベルギー",
       "city": "ボーム",
       "venue": "De Schorre",
@@ -582,7 +645,11 @@
             "url": "https://www.youtube.com/@tomorrowland"
           }
         ],
-        "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/"
+        "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/",
+        "modes": [
+          "生配信",
+          "アーカイブ"
+        ]
       },
       "sources": [
         {
@@ -590,13 +657,15 @@
           "url": "https://www.brusselstimes.com/2414356/tomorrowland-2027-everything-you-need-to-know-about-ticket-sales-in-belgium"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "tomorrowland-2027-w2",
       "name": "Tomorrowland",
       "edition": "2027 Weekend 2",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "ベルギー",
       "city": "ボーム",
       "venue": "De Schorre",
@@ -623,7 +692,11 @@
             "url": "https://www.youtube.com/@tomorrowland"
           }
         ],
-        "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/"
+        "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/",
+        "modes": [
+          "生配信",
+          "アーカイブ"
+        ]
       },
       "sources": [
         {
@@ -631,13 +704,15 @@
           "url": "https://www.brusselstimes.com/2414356/tomorrowland-2027-everything-you-need-to-know-about-ticket-sales-in-belgium"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "warped-tour-long-beach-2027",
       "name": "Vans Warped Tour",
       "edition": "Long Beach 2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "ロングビーチ",
       "venue": "Shoreline Waterfront",
@@ -665,7 +740,10 @@
             "url": "https://www.twitch.tv/amazonmusic"
           }
         ],
-        "source": "https://blabbermouth.net/news/vans-warped-tour-2026-to-be-livestreamed-via-amazon-music"
+        "source": "https://blabbermouth.net/news/vans-warped-tour-2026-to-be-livestreamed-via-amazon-music",
+        "modes": [
+          "生配信"
+        ]
       },
       "sources": [
         {
@@ -673,13 +751,15 @@
           "url": "https://www.ticketnews.com/2026/11/vans-warped-tour-2027-dates-presales/"
         }
       ],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "fujirock-27",
       "name": "FUJI ROCK FESTIVAL",
       "edition": "'27",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "日本",
       "city": "新潟・湯沢町",
       "venue": "苗場スキー場",
@@ -708,16 +788,21 @@
             "url": "https://www.twitch.tv/amazonmusicjp"
           }
         ],
-        "source": "https://av.watch.impress.co.jp/docs/news/2127292.html"
+        "source": "https://av.watch.impress.co.jp/docs/news/2127292.html",
+        "modes": [
+          "生配信"
+        ]
       },
       "sources": [],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "outside-lands-2027",
       "name": "Outside Lands",
       "edition": "2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "サンフランシスコ",
       "venue": "Golden Gate Park",
@@ -746,16 +831,21 @@
             "url": "https://www.twitch.tv/amazonmusic"
           }
         ],
-        "source": "https://www.jambase.com/article/outside-lands-2026-livestream-schedule-amazon-music"
+        "source": "https://www.jambase.com/article/outside-lands-2026-livestream-schedule-amazon-music",
+        "modes": [
+          "生配信"
+        ]
       },
       "sources": [],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "superbloom-2027",
       "name": "SUPERBLOOM Festival",
       "edition": "2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "ドイツ",
       "city": "ミュンヘン",
       "venue": "Olympiapark",
@@ -784,16 +874,21 @@
             "url": "https://www.twitch.tv/amazonmusicde"
           }
         ],
-        "source": "https://www.netzwelt.de/news/257677-superbloom-festival-heute-kostenlosen-livestream-so-seht-auftritte-muenchen.html"
+        "source": "https://www.netzwelt.de/news/257677-superbloom-festival-heute-kostenlosen-livestream-so-seht-auftritte-muenchen.html",
+        "modes": [
+          "生配信"
+        ]
       },
       "sources": [],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     },
     {
       "id": "camp-flog-gnaw-2027",
       "name": "Camp Flog Gnaw",
       "edition": "2027",
       "kind": "フェス",
+      "scale": "大規模",
       "country": "アメリカ",
       "city": "ロサンゼルス",
       "venue": "Dodger Stadium",
@@ -822,10 +917,15 @@
             "url": "https://www.twitch.tv/amazonmusic"
           }
         ],
-        "source": "https://www.aboutamazon.com/news/entertainment/camp-flog-gnaw-tyler-the-creator-livestream-amazon-music"
+        "source": "https://www.aboutamazon.com/news/entertainment/camp-flog-gnaw-tyler-the-creator-livestream-amazon-music",
+        "modes": [
+          "生配信",
+          "再放送"
+        ]
       },
       "sources": [],
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "modes": []
     }
   ]
 }

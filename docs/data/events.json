@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:11:16+09:00",
+ "generated_at": "2026-12-04T19:43:31+09:00",
  "counts": {
   "配信決定": 3,
   "日程のみ判明": 11,
@@ -12,6 +12,8 @@
    "name": "FUJI ROCK FESTIVAL '26 Limited Program",
    "edition": "振り返り特番（一夜限り）",
    "kind": "特番",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "日本",
    "city": "配信のみ",
    "venue": "",
@@ -52,18 +54,25 @@
     "Twitch"
    ],
    "platforms_are_previous": false,
+   "show_access": "free",
+   "show_modes": [
+    "再放送"
+   ],
    "free": true,
    "jst_start": "2026-12-13T18:00+09:00",
    "jst_end": "2026-12-13T18:00+09:00",
    "jst_exact": true,
    "month": "2026-12",
-   "sort": "2026-12-13T18:00:00+09:00"
+   "sort": "2026-12-13T18:00:00+09:00",
+   "ended": false
   },
   {
    "id": "vive-latino-2027",
    "name": "Vive Latino",
    "edition": "2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "メキシコ",
    "city": "メキシコシティ",
    "venue": "Estadio GNP Seguros",
@@ -110,25 +119,35 @@
       "url": "https://www.twitch.tv/amazonmusic"
      }
     ],
-    "source": "https://es.digitaltrends.com/entretenimiento/vive-latino-2026-llega-al-mundo-a-traves-del-livestream-de-amazon-music/"
+    "source": "https://es.digitaltrends.com/entretenimiento/vive-latino-2026-llega-al-mundo-a-traves-del-livestream-de-amazon-music/",
+    "modes": [
+     "生配信"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信"
+   ],
    "free": true,
    "jst_start": "2027-03-14T03:00+09:00",
    "jst_end": "2027-03-15T14:59+09:00",
    "jst_exact": false,
    "month": "2027-03",
-   "sort": "2027-03-14T03:00:00+09:00"
+   "sort": "2027-03-14T03:00:00+09:00",
+   "ended": false
   },
   {
    "id": "ultra-miami-2027",
    "name": "Ultra Music Festival",
    "edition": "Miami 2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "マイアミ",
    "venue": "Bayfront Park",
@@ -174,24 +193,34 @@
       "url": "https://ultramusicfestival.com/"
      }
     ],
-    "source": "https://www.miaminewtimes.com/music/ultra-music-festival-livestream-and-schedule-22754706"
+    "source": "https://www.miaminewtimes.com/music/ultra-music-festival-livestream-and-schedule-22754706",
+    "modes": [
+     "生配信"
+    ]
    },
    "show_platforms": [
     "YouTube"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信"
+   ],
    "free": true,
    "jst_start": "2027-03-27T01:00+09:00",
    "jst_end": "2027-03-29T12:59+09:00",
    "jst_exact": false,
    "month": "2027-03",
-   "sort": "2027-03-27T01:00:00+09:00"
+   "sort": "2027-03-27T01:00:00+09:00",
+   "ended": false
   },
   {
    "id": "coachella-2027-w1",
    "name": "Coachella Valley Music and Arts Festival",
    "edition": "2027 Weekend 1",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "インディオ",
    "venue": "Empire Polo Club",
@@ -242,18 +271,26 @@
     "YouTube"
    ],
    "platforms_are_previous": false,
+   "show_access": "free",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
    "free": true,
    "jst_start": "2027-04-10T04:00+09:00",
    "jst_end": "2027-04-12T15:59+09:00",
    "jst_exact": false,
    "month": "2027-04",
-   "sort": "2027-04-10T04:00:00+09:00"
+   "sort": "2027-04-10T04:00:00+09:00",
+   "ended": false
   },
   {
    "id": "coachella-2027-w2",
    "name": "Coachella Valley Music and Arts Festival",
    "edition": "2027 Weekend 2",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "インディオ",
    "venue": "Empire Polo Club",
@@ -304,18 +341,26 @@
     "YouTube"
    ],
    "platforms_are_previous": false,
+   "show_access": "free",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
    "free": true,
    "jst_start": "2027-04-17T04:00+09:00",
    "jst_end": "2027-04-19T15:59+09:00",
    "jst_exact": false,
    "month": "2027-04",
-   "sort": "2027-04-17T04:00:00+09:00"
+   "sort": "2027-04-17T04:00:00+09:00",
+   "ended": false
   },
   {
    "id": "stagecoach-2027",
    "name": "Stagecoach",
    "edition": "2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "インディオ",
    "venue": "Empire Polo Club",
@@ -362,25 +407,37 @@
       "url": "https://www.twitch.tv/amazonmusic"
      }
     ],
-    "source": "https://www.aboutamazon.com/news/entertainment/stagecoach-livestream"
+    "source": "https://www.aboutamazon.com/news/entertainment/stagecoach-livestream",
+    "modes": [
+     "生配信",
+     "再放送"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "unknown",
+   "show_modes": [
+    "生配信",
+    "再放送"
+   ],
    "free": false,
    "jst_start": "2027-04-24T04:00+09:00",
    "jst_end": "2027-04-26T15:59+09:00",
    "jst_exact": false,
    "month": "2027-04",
-   "sort": "2027-04-24T04:00:00+09:00"
+   "sort": "2027-04-24T04:00:00+09:00",
+   "ended": false
   },
   {
    "id": "rolling-loud-florida-2027",
    "name": "Rolling Loud",
    "edition": "Florida 2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "オーランド",
    "venue": "Camping World Stadium",
@@ -418,25 +475,35 @@
       "url": "https://www.twitch.tv/amazonmusic"
      }
     ],
-    "source": "https://www.thefader.com/2026/05/08/heres-how-to-stream-rolling-loud-orlando-2026"
+    "source": "https://www.thefader.com/2026/05/08/heres-how-to-stream-rolling-loud-orlando-2026",
+    "modes": [
+     "生配信"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "unknown",
+   "show_modes": [
+    "生配信"
+   ],
    "free": false,
    "jst_start": "2027-05-08T01:00+09:00",
    "jst_end": "2027-05-10T12:59+09:00",
    "jst_exact": false,
    "month": "2027-05",
-   "sort": "2027-05-08T01:00:00+09:00"
+   "sort": "2027-05-08T01:00:00+09:00",
+   "ended": false
   },
   {
    "id": "edc-las-vegas-2027-dusk",
    "name": "EDC Las Vegas",
    "edition": "2027 EDC Dusk",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "ラスベガス",
    "venue": "Las Vegas Motor Speedway",
@@ -473,24 +540,36 @@
       "url": "https://www.youtube.com/insomniac"
      }
     ],
-    "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/"
+    "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/",
+    "modes": [
+     "生配信",
+     "アーカイブ"
+    ]
    },
    "show_platforms": [
     "YouTube"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
    "free": true,
    "jst_start": "2027-05-15T04:00+09:00",
    "jst_end": "2027-05-17T15:59+09:00",
    "jst_exact": false,
    "month": "2027-05",
-   "sort": "2027-05-15T04:00:00+09:00"
+   "sort": "2027-05-15T04:00:00+09:00",
+   "ended": false
   },
   {
    "id": "edc-las-vegas-2027-dawn",
    "name": "EDC Las Vegas",
    "edition": "2027 EDC Dawn",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "ラスベガス",
    "venue": "Las Vegas Motor Speedway",
@@ -527,24 +606,36 @@
       "url": "https://www.youtube.com/insomniac"
      }
     ],
-    "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/"
+    "source": "https://blog.youtube/news-and-events/edc-2026-las-vegas-youtube-live/",
+    "modes": [
+     "生配信",
+     "アーカイブ"
+    ]
    },
    "show_platforms": [
     "YouTube"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
    "free": true,
    "jst_start": "2027-05-22T04:00+09:00",
    "jst_end": "2027-05-24T15:59+09:00",
    "jst_exact": false,
    "month": "2027-05",
-   "sort": "2027-05-22T04:00:00+09:00"
+   "sort": "2027-05-22T04:00:00+09:00",
+   "ended": false
   },
   {
    "id": "primavera-sound-2027",
    "name": "Primavera Sound Barcelona",
    "edition": "2027（25周年）",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "スペイン",
    "city": "バルセロナ",
    "venue": "Parc del Fòrum",
@@ -592,25 +683,35 @@
       "url": "https://www.twitch.tv/amazonmusic"
      }
     ],
-    "source": "https://www.thefader.com/2026/06/04/primavera-sound-2026-livestream-schedule"
+    "source": "https://www.thefader.com/2026/06/04/primavera-sound-2026-livestream-schedule",
+    "modes": [
+     "生配信"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "unknown",
+   "show_modes": [
+    "生配信"
+   ],
    "free": false,
    "jst_start": "2027-06-02T19:00+09:00",
    "jst_end": "2027-06-07T06:59+09:00",
    "jst_exact": false,
    "month": "2027-06",
-   "sort": "2027-06-02T19:00:00+09:00"
+   "sort": "2027-06-02T19:00:00+09:00",
+   "ended": false
   },
   {
    "id": "defqon1-2027",
    "name": "Defqon.1 Weekend Festival",
    "edition": "2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "オランダ",
    "city": "ビディングハウゼン",
    "venue": "",
@@ -642,24 +743,34 @@
     "access": "free",
     "note": "2026年は猛暑で中止。エンドショーを Q-dance の YouTube で無料公開（以後も視聴可）",
     "watch": [],
-    "source": "https://www.festivalinfo.nl/news/59115/Na-afgelasting-Defqon-1-zendt-The-Endshow-uit-op-YouTube-en-maakt-dan-gelijk-2027-datum-bekend/"
+    "source": "https://www.festivalinfo.nl/news/59115/Na-afgelasting-Defqon-1-zendt-The-Endshow-uit-op-YouTube-en-maakt-dan-gelijk-2027-datum-bekend/",
+    "modes": [
+     "アーカイブ"
+    ]
    },
    "show_platforms": [
     "YouTube"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "アーカイブ"
+   ],
    "free": true,
    "jst_start": "2027-06-24T19:00+09:00",
    "jst_end": "2027-06-28T06:59+09:00",
    "jst_exact": false,
    "month": "2027-06",
-   "sort": "2027-06-24T19:00:00+09:00"
+   "sort": "2027-06-24T19:00:00+09:00",
+   "ended": false
   },
   {
    "id": "tomorrowland-2027-w1",
    "name": "Tomorrowland",
    "edition": "2027 Weekend 1",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "ベルギー",
    "city": "ボーム",
    "venue": "De Schorre",
@@ -696,24 +807,36 @@
       "url": "https://www.youtube.com/@tomorrowland"
      }
     ],
-    "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/"
+    "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/",
+    "modes": [
+     "生配信",
+     "アーカイブ"
+    ]
    },
    "show_platforms": [
     "YouTube"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
    "free": true,
    "jst_start": "2027-07-16T19:00+09:00",
    "jst_end": "2027-07-19T06:59+09:00",
    "jst_exact": false,
    "month": "2027-07",
-   "sort": "2027-07-16T19:00:00+09:00"
+   "sort": "2027-07-16T19:00:00+09:00",
+   "ended": false
   },
   {
    "id": "tomorrowland-2027-w2",
    "name": "Tomorrowland",
    "edition": "2027 Weekend 2",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "ベルギー",
    "city": "ボーム",
    "venue": "De Schorre",
@@ -750,24 +873,36 @@
       "url": "https://www.youtube.com/@tomorrowland"
      }
     ],
-    "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/"
+    "source": "https://edmidentity.com/2026/07/16/tomorrowland-belgium-2026-livestream/",
+    "modes": [
+     "生配信",
+     "アーカイブ"
+    ]
    },
    "show_platforms": [
     "YouTube"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
    "free": true,
    "jst_start": "2027-07-23T19:00+09:00",
    "jst_end": "2027-07-26T06:59+09:00",
    "jst_exact": false,
    "month": "2027-07",
-   "sort": "2027-07-23T19:00:00+09:00"
+   "sort": "2027-07-23T19:00:00+09:00",
+   "ended": false
   },
   {
    "id": "warped-tour-long-beach-2027",
    "name": "Vans Warped Tour",
    "edition": "Long Beach 2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "ロングビーチ",
    "venue": "Shoreline Waterfront",
@@ -805,25 +940,35 @@
       "url": "https://www.twitch.tv/amazonmusic"
      }
     ],
-    "source": "https://blabbermouth.net/news/vans-warped-tour-2026-to-be-livestreamed-via-amazon-music"
+    "source": "https://blabbermouth.net/news/vans-warped-tour-2026-to-be-livestreamed-via-amazon-music",
+    "modes": [
+     "生配信"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "unknown",
+   "show_modes": [
+    "生配信"
+   ],
    "free": false,
    "jst_start": "2027-07-25T04:00+09:00",
    "jst_end": "2027-07-26T15:59+09:00",
    "jst_exact": false,
    "month": "2027-07",
-   "sort": "2027-07-25T04:00:00+09:00"
+   "sort": "2027-07-25T04:00:00+09:00",
+   "ended": false
   },
   {
    "id": "suenos-2027",
    "name": "Sueños Music Festival",
    "edition": "2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "シカゴ",
    "venue": "Grant Park",
@@ -857,25 +1002,35 @@
       "url": "https://www.twitch.tv/amazonmusicenvivo"
      }
     ],
-    "source": "https://press.aboutamazon.com/2026/5/amazon-music-returns-to-livestream-suenos-music-festival-worldwide"
+    "source": "https://press.aboutamazon.com/2026/5/amazon-music-returns-to-livestream-suenos-music-festival-worldwide",
+    "modes": [
+     "生配信"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信"
+   ],
    "free": true,
    "jst_start": null,
    "jst_end": null,
    "jst_exact": false,
    "month": null,
-   "sort": "9999-05-23"
+   "sort": "9999-05-23",
+   "ended": false
   },
   {
    "id": "fujirock-27",
    "name": "FUJI ROCK FESTIVAL",
    "edition": "'27",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "日本",
    "city": "新潟・湯沢町",
    "venue": "苗場スキー場",
@@ -909,25 +1064,35 @@
       "url": "https://www.twitch.tv/amazonmusicjp"
      }
     ],
-    "source": "https://av.watch.impress.co.jp/docs/news/2127292.html"
+    "source": "https://av.watch.impress.co.jp/docs/news/2127292.html",
+    "modes": [
+     "生配信"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信"
+   ],
    "free": true,
    "jst_start": null,
    "jst_end": null,
    "jst_exact": false,
    "month": null,
-   "sort": "9999-07-24"
+   "sort": "9999-07-24",
+   "ended": false
   },
   {
    "id": "outside-lands-2027",
    "name": "Outside Lands",
    "edition": "2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "サンフランシスコ",
    "venue": "Golden Gate Park",
@@ -961,25 +1126,35 @@
       "url": "https://www.twitch.tv/amazonmusic"
      }
     ],
-    "source": "https://www.jambase.com/article/outside-lands-2026-livestream-schedule-amazon-music"
+    "source": "https://www.jambase.com/article/outside-lands-2026-livestream-schedule-amazon-music",
+    "modes": [
+     "生配信"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "unknown",
+   "show_modes": [
+    "生配信"
+   ],
    "free": false,
    "jst_start": null,
    "jst_end": null,
    "jst_exact": false,
    "month": null,
-   "sort": "9999-08-07"
+   "sort": "9999-08-07",
+   "ended": false
   },
   {
    "id": "superbloom-2027",
    "name": "SUPERBLOOM Festival",
    "edition": "2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "ドイツ",
    "city": "ミュンヘン",
    "venue": "Olympiapark",
@@ -1013,25 +1188,35 @@
       "url": "https://www.twitch.tv/amazonmusicde"
      }
     ],
-    "source": "https://www.netzwelt.de/news/257677-superbloom-festival-heute-kostenlosen-livestream-so-seht-auftritte-muenchen.html"
+    "source": "https://www.netzwelt.de/news/257677-superbloom-festival-heute-kostenlosen-livestream-so-seht-auftritte-muenchen.html",
+    "modes": [
+     "生配信"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信"
+   ],
    "free": true,
    "jst_start": null,
    "jst_end": null,
    "jst_exact": false,
    "month": null,
-   "sort": "9999-08-29"
+   "sort": "9999-08-29",
+   "ended": false
   },
   {
    "id": "camp-flog-gnaw-2027",
    "name": "Camp Flog Gnaw",
    "edition": "2027",
    "kind": "フェス",
+   "scale": "大規模",
+   "archive_until": null,
    "country": "アメリカ",
    "city": "ロサンゼルス",
    "venue": "Dodger Stadium",
@@ -1065,19 +1250,29 @@
       "url": "https://www.twitch.tv/amazonmusic"
      }
     ],
-    "source": "https://www.aboutamazon.com/news/entertainment/camp-flog-gnaw-tyler-the-creator-livestream-amazon-music"
+    "source": "https://www.aboutamazon.com/news/entertainment/camp-flog-gnaw-tyler-the-creator-livestream-amazon-music",
+    "modes": [
+     "生配信",
+     "再放送"
+    ]
    },
    "show_platforms": [
     "Prime Video",
     "Twitch"
    ],
    "platforms_are_previous": true,
+   "show_access": "free",
+   "show_modes": [
+    "生配信",
+    "再放送"
+   ],
    "free": true,
    "jst_start": null,
    "jst_end": null,
    "jst_exact": false,
    "month": null,
-   "sort": "9999-11-14"
+   "sort": "9999-11-14",
+   "ended": false
   }
  ]
 }

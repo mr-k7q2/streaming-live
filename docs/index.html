@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>配信フェスまとめ</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="YouTube・Twitch・Prime Video でライブ配信される大型音楽フェスを、日本時間の順に並べています。毎朝更新。">
+<meta name="description" content="YouTube・Twitch・Prime Video で配信される音楽フェスを、日本時間の順に並べています。毎朝更新。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
@@ -102,6 +102,11 @@ button { font: inherit; color: inherit; }
 .bd.was.yt { color: var(--yt); } .bd.was.tw { color: var(--tw); } .bd.was.pv { color: var(--pv); }
 .wl { font-size: 11px; color: var(--smoke); margin-right: 2px; align-self: center; }
 .free { font-size: 12px; font-weight: 700; }
+.free.pm { font-weight: 400; }
+.modes { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 12px; font-weight: 700; }
+.modes .m { border-bottom: 1px solid var(--ink); }
+.modes.was .m { color: var(--smoke); border-bottom-color: var(--hair); font-weight: 400; }
+.arch { font-size: 12px; font-weight: 700; color: var(--ink); }
 .watch { display: flex; flex-direction: column; gap: 8px; }
 .tk { display: inline-block; text-decoration: none; background: var(--cobalt); color: #fff; font-weight: 700; font-size: 13px; padding: 9px 16px; border-radius: 0; white-space: nowrap; }
 .tk:hover { background: var(--ink); }
@@ -142,13 +147,14 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     <h1 class="logo">配信フェスまとめ</h1>
     <p class="stats"><span><b class="num" id="nGo">–</b>配信決定</span><span><b class="num" id="nFest">–</b>フェス</span><span class="num" id="updated">読み込み中</span></p>
   </header>
-  <p class="lead">YouTube・Twitch・Prime Video でライブ配信される大型フェスを、日本時間の順に並べています。配信が未発表の開催は、前回の配信実績を薄いバッジで示しています。</p>
+  <p class="lead">YouTube・Twitch・Prime Video で配信される音楽フェスを、日本時間の順に並べています。配信が未発表の開催は、前回の配信実績を薄いバッジで示しています。</p>
 
   <section class="filters" aria-label="絞り込み">
     <div class="row2">
       <div class="tabs" id="plats" role="group" aria-label="配信サービス"></div>
       <div class="tabs" id="freeBox" role="group" aria-label="視聴条件"></div>
     </div>
+    <div class="tabs" id="scales" role="group" aria-label="規模"></div>
     <div class="tabs months" id="months" role="group" aria-label="月"></div>
   </section>
 
@@ -163,6 +169,9 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
         <dt>配信決定</dt><dd>今回の開催の配信が公式に発表済み</dd>
         <dt>日程のみ判明</dt><dd>日程は発表済み。配信は未発表（前回は配信あり）</dd>
         <dt>日程未発表</dt><dd>次の日程も未発表（前回は配信あり）</dd>
+        <dt>生配信・再放送・アーカイブ</dt><dd>開催中の生配信、あとからの再放送（国際向けの再放送や特番）、期間限定の見逃し配信</dd>
+        <dt>無料</dt><dd>「登録不要で無料」と「Prime 会員は追加料金なし」の両方を含みます</dd>
+        <dt>大規模・中規模</dt><dd>1日の来場者がおよそ2万人以上なら大規模、それより少ない（1万人前後）なら中規模</dd>
       </dl>
       <p style="margin-top:14px">視聴リンクは配信サービスの公式チャンネルと主催者の公式ページだけです。配信の情報は開催の直前に出ることが多いので、毎朝確かめて更新しています。見る前に必ず公式ページで確かめてください。</p>
     </div>
@@ -180,7 +189,9 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     get(k) { try { return JSON.parse(localStorage.getItem("sl:" + k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem("sl:" + k, JSON.stringify(v)); } catch (e) { /* 保存できなくても動く */ } },
   };
-  const st = Object.assign({ plat: "", month: "", free: false }, store.get("filters") || {});
+  const SCALES = ["大規模", "中規模"];
+  const MODE_ORDER = ["生配信", "再放送", "アーカイブ"];
+  const st = Object.assign({ plat: "", month: "", free: false, scale: "" }, store.get("filters") || {});
   let data = null;
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -204,7 +215,8 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     return data.events.filter((e) =>
       (use.plat === false || !st.plat || e.show_platforms.includes(st.plat)) &&
       (use.month === false || !st.month || (st.month === "tbd" ? !e.month : e.month === st.month)) &&
-      (use.free === false || !st.free || e.free));
+      (use.free === false || !st.free || e.free) &&
+      (use.scale === false || !st.scale || e.scale === st.scale));
   }
 
   function platTabs() {
@@ -218,6 +230,13 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     const fb = $("freeBox"); fb.innerHTML = "";
     const nf = filtered({ free: false }).filter((e) => e.free).length;
     fb.appendChild(tab(`無料のみ<span class="n num">${nf}</span>`, st.free, () => { st.free = !st.free; update(); }));
+    const sb = filtered({ scale: false });
+    const se = $("scales"); se.innerHTML = "";
+    se.appendChild(tab(`すべての規模<span class="n num">${sb.length}</span>`, !st.scale, () => { st.scale = ""; update(); }));
+    SCALES.forEach((c) => {
+      const n = sb.filter((e) => e.scale === c).length;
+      se.appendChild(tab(`${c}<span class="n num">${n}</span>`, st.scale === c, () => { st.scale = st.scale === c ? "" : c; update(); }));
+    });
   }
 
   function monthTabs() {
@@ -255,10 +274,17 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     return `<div class="badges">${was ? `<span class="wl">前回</span>` : ""}${items}</div>`;
   }
 
+  const ACCESS_LABEL = { free: "登録不要で無料", prime: "Prime 会員は追加料金なし" };
   function accessText(e) {
-    if (e.status === "配信決定") return e.access_note || ({ free: "無料", prime: "Prime 会員のみ", paid: "有料" }[e.access] || "未確認");
-    const p = e.previous || {};
-    return p.access === "free" ? "前回は無料" : "未発表";
+    if (e.status === "配信決定") return e.access_note || ACCESS_LABEL[e.access] || "未確認";
+    const a = ACCESS_LABEL[e.show_access];
+    return a ? `前回は${a}` : "未発表";
+  }
+
+  function modesCell(e) {
+    const ms = MODE_ORDER.filter((m) => (e.show_modes || []).includes(m));
+    if (!ms.length) return "";
+    return `<div class="modes${e.platforms_are_previous ? " was" : ""}">${ms.map((m) => `<span class="m">${m}</span>`).join("")}</div>`;
   }
 
   function row(e) {
@@ -275,7 +301,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     return `<article class="ev${go ? " is-go" : ""}">
       ${dateCell(e)}
       <div class="body">
-        <p class="st${go ? " go" : ""}">${esc(stLabel)}${e.kind !== "フェス" ? `　${esc(e.kind)}` : ""}</p>
+        <p class="st${go ? " go" : ""}">${esc(stLabel)}　${esc(e.scale)}${e.kind !== "フェス" ? `　${esc(e.kind)}` : ""}</p>
         <h3 class="fest">${esc(e.name)}</h3>
         ${e.edition ? `<p class="ed">${esc(e.edition)}</p>` : ""}
         <p class="where"><span class="city">${esc(e.country)}${e.city ? `・${esc(e.city)}` : ""}</span>${e.venue ? `<span class="venue">${esc(e.venue)}</span>` : ""}${localLine(e)}</p>
@@ -286,7 +312,9 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
       </div>
       <div class="acts">
         ${badges(e)}
-        ${e.free ? `<span class="free">${go ? "無料" : "前回は無料"}</span>` : ""}
+        ${modesCell(e)}
+        ${e.free ? `<span class="free${e.show_access === "prime" ? " pm" : ""}">${go ? "" : "前回は"}${ACCESS_LABEL[e.show_access]}</span>` : ""}
+        ${e.ended && e.archive_until ? `<span class="arch">アーカイブ公開中（${mdj(e.archive_until)}まで）</span>` : ""}
         ${watch ? `<div class="watch">${watch}</div>` : ""}
       </div>
     </article>`;
@@ -294,9 +322,9 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
 
   function render(animate) {
     const list = filtered();
-    const on = st.plat || st.month || st.free;
+    const on = st.plat || st.month || st.free || st.scale;
     $("result").innerHTML = on ? `<b class="num">${list.length}</b>件が該当<button class="clear" id="clear" type="button">条件をクリア</button>` : "";
-    if (on) $("clear").addEventListener("click", () => { Object.assign(st, { plat: "", month: "", free: false }); update(); });
+    if (on) $("clear").addEventListener("click", () => { Object.assign(st, { plat: "", month: "", free: false, scale: "" }); update(); });
     const el = $("list");
     if (animate) { el.classList.remove("swap"); void el.offsetWidth; el.classList.add("swap"); }
     if (!list.length) { el.innerHTML = '<div class="empty">この条件の配信はありません。条件をクリアすると見つかるかもしれません。</div>'; return; }
