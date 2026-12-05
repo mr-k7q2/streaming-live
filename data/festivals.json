@@ -884,8 +884,13 @@
           "生配信"
         ]
       },
-      "sources": [],
-      "checked": "2026-12-04",
+      "sources": [
+        {
+          "label": "muenchen.de（主催者が終了を発表、2027年の予定なし）",
+          "url": "https://www.muenchen.de/veranstaltungen/freizeit/feste-festivals/aus-fuer-das-superbloom-muenchen"
+        }
+      ],
+      "checked": "2026-12-05",
       "modes": []
     },
     {
