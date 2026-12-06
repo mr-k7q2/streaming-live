@@ -1010,8 +1010,8 @@
           "url": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026"
         }
       ],
-      "access": "unknown",
-      "access_note": "Prime Video で世界独占配信。見放題かどうかは発表に書かれていない",
+      "access": "prime",
+      "access_note": "Prime 会員特典（追加料金なし）。Amazon の発表で12月のプライム会員特典対象作品として案内",
       "timetable": false,
       "archive": "あり",
       "archive_note": "ライブ映像の特別編集版を配信。配信開始後は期限の発表なく見られる",
@@ -1020,7 +1020,7 @@
       ],
       "sources": [
         {
-          "label": "About Amazon Japan（Prime Video 12月の配信作品）",
+          "label": "About Amazon Japan（12月のプライム会員特典対象作品）",
           "url": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026"
         },
         {
@@ -1068,7 +1068,7 @@
       ],
       "sources": [
         {
-          "label": "About Amazon Japan（Prime Video 12月の配信作品）",
+          "label": "About Amazon Japan（12月のプライム会員特典対象作品）",
           "url": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026"
         },
         {
@@ -1105,8 +1105,8 @@
       ],
       "watch": [
         {
-          "label": "Amazon Music Live シーズン5",
-          "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+          "label": "Amazon Music Live（Noah Kahan）",
+          "url": "https://music.amazon.com/live/events/L4GOEXIT17"
         }
       ],
       "access": "prime",
@@ -1124,8 +1124,8 @@
           "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
         },
         {
-          "label": "JustWatch（Prime Video にシーズン5・4話）",
-          "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+          "label": "JustWatch 日本（Prime Video にシーズン5・4話）",
+          "url": "https://www.justwatch.com/jp/%E3%83%86%E3%83%AC%E3%83%93%E7%95%AA%E7%B5%84/amazon-music-live"
         }
       ],
       "checked": "2026-12-06",
@@ -1152,8 +1152,8 @@
       ],
       "watch": [
         {
-          "label": "Amazon Music Live シーズン5",
-          "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+          "label": "Amazon Music Live（Don Toliver）",
+          "url": "https://music.amazon.com/live/events/L4F3LWVZ4V"
         }
       ],
       "access": "prime",
@@ -1171,8 +1171,8 @@
           "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
         },
         {
-          "label": "JustWatch（Prime Video にシーズン5・4話）",
-          "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+          "label": "JustWatch 日本（Prime Video にシーズン5・4話）",
+          "url": "https://www.justwatch.com/jp/%E3%83%86%E3%83%AC%E3%83%93%E7%95%AA%E7%B5%84/amazon-music-live"
         }
       ],
       "checked": "2026-12-06",
@@ -1199,8 +1199,8 @@
       ],
       "watch": [
         {
-          "label": "Amazon Music Live シーズン5",
-          "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+          "label": "Amazon Music Live（Lainey Wilson）",
+          "url": "https://music.amazon.com/live/events/LH9309D62X"
         }
       ],
       "access": "prime",
@@ -1218,8 +1218,8 @@
           "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
         },
         {
-          "label": "JustWatch（Prime Video にシーズン5・4話）",
-          "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+          "label": "JustWatch 日本（Prime Video にシーズン5・4話）",
+          "url": "https://www.justwatch.com/jp/%E3%83%86%E3%83%AC%E3%83%93%E7%95%AA%E7%B5%84/amazon-music-live"
         }
       ],
       "checked": "2026-12-06",
@@ -1246,8 +1246,8 @@
       ],
       "watch": [
         {
-          "label": "Amazon Music Live シーズン5",
-          "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+          "label": "Amazon Music Live（Doja Cat）",
+          "url": "https://music.amazon.com/live/events/LQB82E7LMG"
         }
       ],
       "access": "prime",
@@ -1265,8 +1265,8 @@
           "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
         },
         {
-          "label": "JustWatch（Prime Video にシーズン5・4話）",
-          "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+          "label": "JustWatch 日本（Prime Video にシーズン5・4話）",
+          "url": "https://www.justwatch.com/jp/%E3%83%86%E3%83%AC%E3%83%93%E7%95%AA%E7%B5%84/amazon-music-live"
         }
       ],
       "checked": "2026-12-06",
