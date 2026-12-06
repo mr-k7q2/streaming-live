@@ -27,6 +27,9 @@ KINDS = ("フェス", "特番", "単独公演")
 ACCESS = ("free", "prime", "paid", "unknown")
 FREE_ACCESS = ("free", "prime")
 SCALES = ("大規模", "中規模")
+# 単独公演（フェーズ2, 2026-12-06）：アリーナ級／スタジアム級（ドームを含む）だけ載せる
+SOLO = "単独公演"
+SOLO_SCALES = ("スタジアム", "アリーナ")
 # 配信の種別：生配信／再放送（国際リブロードキャスト・特番）／期間限定アーカイブ
 MODES = ("生配信", "再放送", "アーカイブ")
 ARCHIVE = ("あり", "なし", "未発表")
@@ -84,7 +87,10 @@ def validate(f: dict) -> None:
     for k in ("id", "name", "kind", "scale", "country", "city", "tz", "status"):
         if not f.get(k):
             raise LedgerError(f"{w}: {k} がない")
-    if f["scale"] not in SCALES:
+    solo = f["kind"] == SOLO
+    if solo and f["scale"] not in SOLO_SCALES:
+        raise LedgerError(f"{w}: 単独公演の scale は {SOLO_SCALES} のどれか（アリーナ級未満は載せない）")
+    if not solo and f["scale"] not in SCALES:
         raise LedgerError(f"{w}: scale は {SCALES} のどれか")
     check_modes(f.get("modes", []), w)
     if f.get("archive_until"):
@@ -109,7 +115,7 @@ def validate(f: dict) -> None:
     if f["status"] == "未発表":
         if f.get("start") or f.get("end"):
             raise LedgerError(f"{w}: 未発表なのに日程がある（日程が出たら 日程のみ判明 に）")
-        if not f.get("previous"):
+        if not f.get("previous") and not solo:
             raise LedgerError(f"{w}: 未発表の開催には前回の配信実績 previous が要る")
     else:
         if not (f.get("start") and f.get("end")):
@@ -140,7 +146,8 @@ def validate(f: dict) -> None:
         check_url(prev.get("source"), f"{w}.previous.source")
         if prev.get("access", "unknown") not in ACCESS:
             raise LedgerError(f"{w}.previous: access は {ACCESS} のどれか")
-    elif f["status"] != "配信決定":
+    elif f["status"] != "配信決定" and not solo:
+        # 単独公演は前回の実績で載せない（配信決定だけ載せる）ので previous は要らない
         raise LedgerError(f"{w}: 配信が未発表の開催には前回の配信実績 previous が要る")
 
 
@@ -165,6 +172,7 @@ def to_event(f: dict) -> dict:
         "artists", "sources", "checked", "official_site")}
     prev = f.get("previous")
     ev["previous"] = prev
+    ev["section"] = section(f)
     if f["status"] == "配信決定":
         ev["show_platforms"], ev["platforms_are_previous"] = f["platforms"], False
         ev["show_access"], ev["show_modes"] = f.get("access", "unknown"), f.get("modes", [])
@@ -199,8 +207,16 @@ def is_over(f: dict, today: date) -> bool:
 
 
 def is_listed(f: dict) -> bool:
-    """載せるのは日程が決まった開催だけ（2026-12-04 決定、例外なし）。日程未発表のものは台帳に候補として残し、画面には出さない。"""
+    """載せるのは日程が決まった開催だけ（2026-12-04 決定、例外なし）。日程未発表のものは台帳に候補として残し、画面には出さない。
+    単独公演は配信が公式発表されたもの（配信決定）だけ載せる。それ以外は台帳の候補。"""
+    if f["kind"] == SOLO:
+        return f["status"] == "配信決定"
     return f["status"] != "未発表"
+
+
+def section(f: dict) -> str:
+    """画面の区分：単独公演は solo、フェスと特番は fest。"""
+    return "solo" if f["kind"] == SOLO else "fest"
 
 
 def build(ledger: dict, now: datetime) -> dict:
@@ -220,11 +236,17 @@ def build(ledger: dict, now: datetime) -> dict:
     for e in events:
         e["ended"] = bool(e.get("jst_end")) and e["jst_end"][:10] < today.isoformat()
     candidates = sum(not is_listed(f) for f in ledger["festivals"])
+    sections = {}
+    for sec in ("fest", "solo"):
+        es = [e for e in events if e["section"] == sec]
+        sections[sec] = {"events": len(es), "go": sum(e["status"] == "配信決定" for e in es),
+                         "names": len({e["name"] for e in es})}
     return {
         "candidates": candidates,
+        "sections": sections,
         "generated_at": now.astimezone(JST).isoformat(timespec="seconds"),
         "counts": counts,
-        "festivals": len({e["name"] for e in events}),
+        "festivals": sections["fest"]["names"],
         "events": events,
     }
 
@@ -239,7 +261,8 @@ def main(argv=None) -> int:
     except LedgerError as e:
         print(f"台帳の誤り: {e}", file=sys.stderr)
         return 1
-    print(f"events={len(out['events'])} festivals={out['festivals']} candidates={out['candidates']} " +
+    print(f"events={len(out['events'])} festivals={out['festivals']} candidates={out['candidates']} "
+          f"fest={out['sections']['fest']['events']} solo={out['sections']['solo']['events']} " +
           " ".join(f"{k}={v}" for k, v in out["counts"].items()))
     if not args.check:
         OUT.parent.mkdir(parents=True, exist_ok=True)

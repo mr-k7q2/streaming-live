@@ -123,3 +123,39 @@ def test_archive_keeps_ended_event_until_deadline():
 def test_new_rules_reject(bad):
     with pytest.raises(build.LedgerError):
         build.validate(base(**bad))
+
+
+# ---- 単独公演（フェーズ2, 2026-12-06） ----
+def solo(**kw):
+    f = base(id="s-2026", name="Artist Live", kind="単独公演", scale="スタジアム", start="2026-12-12", end="2026-12-12")
+    f.update(kw)
+    return f
+
+
+def test_solo_is_listed_in_its_own_section():
+    out = build.build({"festivals": [base(), solo()]}, NOW)
+    secs = {e["id"]: e["section"] for e in out["events"]}
+    assert secs == {"x-2027": "fest", "s-2026": "solo"}
+    assert out["sections"]["solo"] == {"events": 1, "go": 1, "names": 1}
+    assert out["festivals"] == 1  # 見出しの「フェス」数に単独は数えない
+
+
+def test_solo_without_announced_stream_is_candidate_only():
+    s = solo(status="日程のみ判明", platforms=[], watch=[], access="unknown", modes=[])
+    out = build.build({"festivals": [base(), s]}, NOW)
+    assert [e["id"] for e in out["events"]] == ["x-2027"] and out["candidates"] == 1
+
+
+def test_solo_follows_festival_rules():
+    for bad in ({"scale": "大規模"}, {"scale": "ホール"}, {"platforms": ["WOWOW"]}, {"access": "paid"},
+                {"watch": [{"label": "転載", "url": "https://example.net/live"}]}, {"sources": []}, {"modes": []}):
+        with pytest.raises(build.LedgerError):
+            build.validate(solo(**bad))
+    with pytest.raises(build.LedgerError):
+        build.validate(base(scale="アリーナ"))  # フェスにアリーナ級は使わない
+
+
+def test_solo_tbd_is_never_listed():
+    s = solo(status="未発表", start=None, end=None, platforms=[], watch=[], modes=[])
+    out = build.build({"festivals": [base(), s]}, NOW)
+    assert [e["id"] for e in out["events"]] == ["x-2027"]

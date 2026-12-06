@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>配信フェスまとめ</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="YouTube・Twitch・Prime Video で配信される音楽フェスを、日本時間の順に並べています。毎朝更新。">
+<meta name="description" content="YouTube・Twitch・Prime Video で配信される音楽フェスと大規模な単独公演を、日本時間の順に並べています。毎朝更新。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
@@ -53,6 +53,9 @@ button { font: inherit; color: inherit; }
 .tab[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--cobalt); }
 .tab .n { font-weight: 400; font-size: 11px; margin-left: 4px; vertical-align: 4px; }
 .tab .dot { display: inline-block; width: 8px; height: 8px; margin-right: 6px; vertical-align: 1px; }
+.sects { gap: 4px 28px; border-bottom: 1px solid var(--hair); }
+.sects .tab { font-size: 20px; font-weight: 900; padding: 2px 0 6px; letter-spacing: -.02em; margin-bottom: -1px; }
+.sects .tab .n { font-size: 12px; vertical-align: 8px; }
 .months { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; border-bottom: 1px solid var(--hair); }
 .months::-webkit-scrollbar { display: none; }
 .row2 { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 22px; }
@@ -108,7 +111,7 @@ button { font: inherit; color: inherit; }
 .modes.was .m { color: var(--smoke); border-bottom-color: var(--hair); font-weight: 400; }
 .arch { font-size: 12px; font-weight: 700; color: var(--ink); }
 .watch { display: flex; flex-direction: column; gap: 8px; }
-.tk { display: inline-block; text-decoration: none; background: var(--cobalt); color: #fff; font-weight: 700; font-size: 13px; padding: 9px 16px; border-radius: 0; white-space: nowrap; }
+.tk { display: inline-block; text-decoration: none; background: var(--cobalt); color: #fff; font-weight: 700; font-size: 13px; padding: 9px 16px; border-radius: 0; max-width: 100%; overflow-wrap: anywhere; }
 .tk:hover { background: var(--ink); }
 .of { font-size: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
 .of:hover { color: var(--cobalt); }
@@ -145,11 +148,12 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
 <div class="wrap">
   <header class="head">
     <h1 class="logo">配信フェスまとめ</h1>
-    <p class="stats"><span><b class="num" id="nGo">–</b>配信決定</span><span><b class="num" id="nFest">–</b>フェス</span><span class="num" id="updated">読み込み中</span></p>
+    <p class="stats"><span><b class="num" id="nGo">–</b>配信決定</span><span><b class="num" id="nFest">–</b>フェス</span><span><b class="num" id="nSolo">–</b>単独公演</span><span class="num" id="updated">読み込み中</span></p>
   </header>
-  <p class="lead">YouTube・Twitch・Prime Video で配信される音楽フェスを、日本時間の順に並べています。日程が決まった開催だけを載せ、配信が未発表のものは前回の配信実績を枠線のバッジで示しています。</p>
+  <p class="lead">YouTube・Twitch・Prime Video で配信される音楽フェスと、アリーナ・スタジアム級の単独公演を、日本時間の順に並べています。日程が決まったものだけを載せています。フェスで配信が未発表のものは前回の配信実績を枠線のバッジで、単独公演は配信が公式に発表されたものだけを載せています。</p>
 
   <section class="filters" aria-label="絞り込み">
+    <div class="tabs sects" id="sects" role="group" aria-label="フェスと単独公演"></div>
     <div class="row2">
       <div class="tabs" id="plats" role="group" aria-label="配信サービス"></div>
       <div class="tabs" id="freeBox" role="group" aria-label="視聴条件"></div>
@@ -168,14 +172,16 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
       <dl>
         <dt>配信決定</dt><dd>今回の開催の配信が公式に発表済み</dd>
         <dt>日程のみ判明</dt><dd>日程は発表済み。配信は未発表（前回は配信あり）</dd>
-        <dt>生配信・再放送・アーカイブ</dt><dd>開催中の生配信、あとからの再放送（国際向けの再放送や特番）、期間限定の見逃し配信</dd>
+        <dt>生配信・再放送・アーカイブ</dt><dd>開催中の生配信、あとからの再放送（国際向けの再放送や特番、公演のライブ映像の配信。日付は配信の始まる日）、期間限定の見逃し配信</dd>
         <dt>無料</dt><dd>「登録不要で無料」と「Prime 会員は追加料金なし」の両方を含みます</dd>
-        <dt>大規模・中規模</dt><dd>1日の来場者がおよそ2万人以上なら大規模、それより少ない（1万人前後）なら中規模</dd>
+        <dt>フェス・単独</dt><dd>上のタブで切り替えます。単独公演は1組のアーティストの公演で、配信が公式に発表されたものだけを載せています</dd>
+        <dt>大規模・中規模</dt><dd>フェスの規模。1日の来場者がおよそ2万人以上なら大規模、それより少ない（1万人前後）なら中規模</dd>
+        <dt>スタジアム級・アリーナ級</dt><dd>単独公演の規模。スタジアム・ドームで開く公演と、アリーナ・日本武道館クラスで開く公演。それより小さい会場の公演は載せていません</dd>
       </dl>
       <p style="margin-top:14px">視聴リンクは配信サービスの公式チャンネルと主催者の公式ページだけです。配信の情報は開催の直前に出ることが多いので、毎朝確かめて更新しています。見る前に必ず公式ページで確かめてください。</p>
     </div>
   </section>
-  <footer>配信フェスまとめ　毎朝6時半ごろ更新</footer>
+  <footer>配信フェスまとめ（フェス・単独公演）　毎朝6時半ごろ更新</footer>
 </div>
 
 <script>
@@ -188,9 +194,12 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     get(k) { try { return JSON.parse(localStorage.getItem("sl:" + k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem("sl:" + k, JSON.stringify(v)); } catch (e) { /* 保存できなくても動く */ } },
   };
-  const SCALES = ["大規模", "中規模"];
+  const SECTS = [["fest", "フェス"], ["solo", "単独"]];
+  const SCALES = { fest: ["大規模", "中規模"], solo: ["スタジアム", "アリーナ"] };
+  const scaleLabel = (e) => e.section === "solo" ? `${e.scale}級` : e.scale;
   const MODE_ORDER = ["生配信", "再放送", "アーカイブ"];
-  const st = Object.assign({ plat: "", month: "", free: false, scale: "" }, store.get("filters") || {});
+  const st = Object.assign({ section: "fest", plat: "", month: "", free: false, scale: "" }, store.get("filters") || {});
+  if (!SCALES[st.section]) st.section = "fest";
   let data = null;
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -212,13 +221,27 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
 
   function filtered(use = {}) {
     return data.events.filter((e) =>
+      (use.section === false || e.section === st.section) &&
       (use.plat === false || !st.plat || e.show_platforms.includes(st.plat)) &&
       (use.month === false || !st.month || (st.month === "tbd" ? !e.month : e.month === st.month)) &&
       (use.free === false || !st.free || e.free) &&
       (use.scale === false || !st.scale || e.scale === st.scale));
   }
 
+  function sectTabs() {
+    const base = filtered({ section: false, plat: false, month: false, free: false, scale: false });
+    const el = $("sects"); el.innerHTML = "";
+    SECTS.forEach(([k, label]) => {
+      const n = base.filter((e) => e.section === k).length;
+      el.appendChild(tab(`${label}<span class="n num">${n}</span>`, st.section === k, () => {
+        if (st.section === k) return;
+        Object.assign(st, { section: k, plat: "", month: "", free: false, scale: "" }); update();
+      }));
+    });
+  }
+
   function platTabs() {
+    if (st.scale && !SCALES[st.section].includes(st.scale)) st.scale = "";
     const base = filtered({ plat: false });
     const el = $("plats"); el.innerHTML = "";
     el.appendChild(tab(`すべて<span class="n num">${base.length}</span>`, !st.plat, () => { st.plat = ""; update(); }));
@@ -232,9 +255,9 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     const sb = filtered({ scale: false });
     const se = $("scales"); se.innerHTML = "";
     se.appendChild(tab(`すべての規模<span class="n num">${sb.length}</span>`, !st.scale, () => { st.scale = ""; update(); }));
-    SCALES.forEach((c) => {
+    SCALES[st.section].forEach((c) => {
       const n = sb.filter((e) => e.scale === c).length;
-      se.appendChild(tab(`${c}<span class="n num">${n}</span>`, st.scale === c, () => { st.scale = st.scale === c ? "" : c; update(); }));
+      se.appendChild(tab(`${st.section === "solo" ? `${c}級` : c}<span class="n num">${n}</span>`, st.scale === c, () => { st.scale = st.scale === c ? "" : c; update(); }));
     });
   }
 
@@ -300,7 +323,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     return `<article class="ev${go ? " is-go" : ""}">
       ${dateCell(e)}
       <div class="body">
-        <p class="st${go ? " go" : ""}">${esc(stLabel)}　${esc(e.scale)}${e.kind !== "フェス" ? `　${esc(e.kind)}` : ""}</p>
+        <p class="st${go ? " go" : ""}">${esc(stLabel)}　${esc(scaleLabel(e))}${e.kind !== "フェス" ? `　${esc(e.kind)}` : ""}</p>
         <h3 class="fest">${esc(e.name)}</h3>
         ${e.edition ? `<p class="ed">${esc(e.edition)}</p>` : ""}
         <p class="where"><span class="city">${esc(e.country)}${e.city ? `・${esc(e.city)}` : ""}</span>${e.venue ? `<span class="venue">${esc(e.venue)}</span>` : ""}${localLine(e)}</p>
@@ -336,7 +359,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     el.innerHTML = groups.map(([m, es]) => `<section class="month"><h2 class="mhead"><span class="num">${m === "tbd" ? "日程未発表" : `${m.slice(0, 4)}年${+m.slice(5)}月`}</span><span class="mc num">${es.length}件</span></h2>${es.map(row).join("")}</section>`).join("");
   }
 
-  function update() { store.set("filters", st); platTabs(); monthTabs(); render(true); }
+  function update() { store.set("filters", st); sectTabs(); platTabs(); monthTabs(); render(true); }
 
   fetch("data/events.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
     data = d;
@@ -344,7 +367,8 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     $("updated").textContent = `${+g.slice(5, 7)}/${+g.slice(8, 10)} ${g.slice(11, 16)} 更新`;
     $("nGo").textContent = d.counts["配信決定"];
     $("nFest").textContent = d.festivals;
-    platTabs(); monthTabs(); store.set("filters", st); render(false);
+    $("nSolo").textContent = (d.sections && d.sections.solo) ? d.sections.solo.events : 0;
+    sectTabs(); platTabs(); monthTabs(); store.set("filters", st); render(false);
   }).catch(() => {
     $("list").innerHTML = '<div class="empty">データを読み込めませんでした。通信状態を確かめて、ページを再読み込みしてください。</div>';
     $("updated").textContent = "読み込み失敗";

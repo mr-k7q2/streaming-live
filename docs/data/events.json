@@ -1,13 +1,87 @@
 {
  "candidates": 4,
- "generated_at": "2026-12-06T06:39:21+09:00",
+ "sections": {
+  "fest": {
+   "events": 15,
+   "go": 3,
+   "names": 12
+  },
+  "solo": {
+   "events": 3,
+   "go": 3,
+   "names": 3
+  }
+ },
+ "generated_at": "2026-12-06T21:57:14+09:00",
  "counts": {
-  "配信決定": 3,
+  "配信決定": 6,
   "日程のみ判明": 12,
   "未発表": 0
  },
  "festivals": 12,
  "events": [
+  {
+   "id": "jcole-johannesburg-2026",
+   "name": "J. Cole Live from Johannesburg",
+   "edition": "The Fall-Off World Tour 最終公演",
+   "kind": "単独公演",
+   "scale": "スタジアム",
+   "archive_until": null,
+   "country": "南アフリカ",
+   "city": "ヨハネスブルグ",
+   "venue": "FNB Stadium",
+   "tz": "Africa/Johannesburg",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "20:30",
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Twitch（Amazon Music）",
+     "url": "https://www.twitch.tv/amazonmusic"
+    }
+   ],
+   "access": "unknown",
+   "access_note": "Amazon Music・Prime Video・Twitch で配信。料金の案内はまだない",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "24時間の再放送のあと、オンデマンド配信",
+   "artists": [
+    "J. Cole"
+   ],
+   "sources": [
+    {
+     "label": "HITS Daily Double（Amazon Music が配信）",
+     "url": "https://www.hitsdailydouble.com/news/live/amazon-music-j-cole-stadium-show-livestream-2026"
+    },
+    {
+     "label": "Complex（配信時刻と配信先）",
+     "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/j-cole-amazon-music-livestream-johannesburg"
+    }
+   ],
+   "checked": "2026-12-06",
+   "official_site": null,
+   "previous": null,
+   "section": "solo",
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "unknown",
+   "show_modes": [
+    "生配信",
+    "再放送",
+    "アーカイブ"
+   ],
+   "free": false,
+   "jst_start": "2026-12-13T03:30+09:00",
+   "jst_end": "2026-12-13T03:30+09:00",
+   "jst_exact": true,
+   "month": "2026-12",
+   "sort": "2026-12-13T03:30:00+09:00",
+   "ended": false
+  },
   {
    "id": "fujirock-26-limited",
    "name": "FUJI ROCK FESTIVAL '26 Limited Program",
@@ -50,6 +124,7 @@
    "checked": "2026-12-04",
    "official_site": null,
    "previous": null,
+   "section": "fest",
    "show_platforms": [
     "Prime Video",
     "Twitch"
@@ -65,6 +140,128 @@
    "jst_exact": true,
    "month": "2026-12",
    "sort": "2026-12-13T18:00:00+09:00",
+   "ended": false
+  },
+  {
+   "id": "arashi-we-are-arashi-prime-2026",
+   "name": "ARASHI LIVE TOUR 2026「We are ARASHI」",
+   "edition": "Prime Video Edition（2026年5月31日 東京ドームのツアー最終公演）",
+   "kind": "単独公演",
+   "scale": "スタジアム",
+   "archive_until": null,
+   "country": "日本",
+   "city": "東京",
+   "venue": "東京ドーム",
+   "tz": "Asia/Tokyo",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "time": null,
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Prime Video の配信案内",
+     "url": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026"
+    }
+   ],
+   "access": "unknown",
+   "access_note": "Prime Video で世界独占配信。見放題かどうかは発表に書かれていない",
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": "ライブ映像の特別編集版を配信",
+   "artists": [
+    "嵐"
+   ],
+   "sources": [
+    {
+     "label": "About Amazon Japan（Prime Video 12月の配信作品）",
+     "url": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026"
+    },
+    {
+     "label": "AV Watch（12月21日から世界独占配信）",
+     "url": "https://av.watch.impress.co.jp/docs/news/2159582.html"
+    }
+   ],
+   "checked": "2026-12-06",
+   "official_site": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026",
+   "previous": null,
+   "section": "solo",
+   "show_platforms": [
+    "Prime Video"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "unknown",
+   "show_modes": [
+    "再放送"
+   ],
+   "free": false,
+   "jst_start": "2026-12-21T12:00+09:00",
+   "jst_end": "2026-12-21T23:59+09:00",
+   "jst_exact": false,
+   "month": "2026-12",
+   "sort": "2026-12-21T12:00:00+09:00",
+   "ended": false
+  },
+  {
+   "id": "hana-born-to-bloom-budokan-prime-2026",
+   "name": "HANA 1st TOUR 2026 “Born to Bloom”",
+   "edition": "日本武道館 FINAL",
+   "kind": "単独公演",
+   "scale": "アリーナ",
+   "archive_until": null,
+   "country": "日本",
+   "city": "東京",
+   "venue": "日本武道館",
+   "tz": "Asia/Tokyo",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "time": null,
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Prime Video の配信案内",
+     "url": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026"
+    }
+   ],
+   "access": "prime",
+   "access_note": "Prime 会員は見放題（追加料金なし）",
+   "timetable": false,
+   "archive": "未発表",
+   "archive_note": "武道館の最終公演のライブ映像を配信",
+   "artists": [
+    "HANA"
+   ],
+   "sources": [
+    {
+     "label": "About Amazon Japan（Prime Video 12月の配信作品）",
+     "url": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026"
+    },
+    {
+     "label": "ケータイ Watch（12月25日から独占配信）",
+     "url": "https://k-tai.watch.impress.co.jp/docs/news/2160050.html"
+    },
+    {
+     "label": "ライブあつめ（Prime 会員特典として見放題）",
+     "url": "https://stream-calendar.com/events/24361"
+    }
+   ],
+   "checked": "2026-12-06",
+   "official_site": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026",
+   "previous": null,
+   "section": "solo",
+   "show_platforms": [
+    "Prime Video"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "prime",
+   "show_modes": [
+    "再放送"
+   ],
+   "free": true,
+   "jst_start": "2026-12-25T12:00+09:00",
+   "jst_end": "2026-12-25T23:59+09:00",
+   "jst_exact": false,
+   "month": "2026-12",
+   "sort": "2026-12-25T12:00:00+09:00",
    "ended": false
   },
   {
@@ -125,6 +322,7 @@
      "生配信"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "Prime Video",
     "Twitch"
@@ -199,6 +397,7 @@
      "生配信"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "YouTube"
    ],
@@ -268,6 +467,7 @@
    "checked": "2026-12-04",
    "official_site": null,
    "previous": null,
+   "section": "fest",
    "show_platforms": [
     "YouTube"
    ],
@@ -338,6 +538,7 @@
    "checked": "2026-12-04",
    "official_site": null,
    "previous": null,
+   "section": "fest",
    "show_platforms": [
     "YouTube"
    ],
@@ -414,6 +615,7 @@
      "再放送"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "Prime Video",
     "Twitch"
@@ -481,6 +683,7 @@
      "生配信"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "Prime Video",
     "Twitch"
@@ -547,6 +750,7 @@
      "アーカイブ"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "YouTube"
    ],
@@ -613,6 +817,7 @@
      "アーカイブ"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "YouTube"
    ],
@@ -689,6 +894,7 @@
      "生配信"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "Prime Video",
     "Twitch"
@@ -749,6 +955,7 @@
      "アーカイブ"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "YouTube"
    ],
@@ -814,6 +1021,7 @@
      "アーカイブ"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "YouTube"
    ],
@@ -880,6 +1088,7 @@
      "アーカイブ"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "YouTube"
    ],
@@ -946,6 +1155,7 @@
      "生配信"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "Prime Video",
     "Twitch"
@@ -1013,6 +1223,7 @@
      "生配信"
     ]
    },
+   "section": "fest",
    "show_platforms": [
     "Prime Video",
     "Twitch"

@@ -51,3 +51,24 @@ def test_filters(url):
         p.click("#plats .tab:has-text('YouTube')")
         assert all("YouTube" in t for t in p.locator(".ev .badges").all_inner_texts())
         b.close()
+
+
+def test_sections_switch(url):
+    with sync_api.sync_playwright() as pw:
+        try:
+            b = pw.chromium.launch()
+        except Exception as e:
+            pytest.skip(str(e))
+        p = b.new_page()
+        p.route("**/fonts.*/**", lambda r: r.abort())
+        p.goto(url)
+        p.wait_for_selector(".ev")
+        assert "単独公演" not in " ".join(p.locator(".ev .st").all_inner_texts())
+        p.click("#sects .tab:has-text('単独')")
+        p.wait_for_timeout(100)
+        sts = p.locator(".ev .st").all_inner_texts()
+        assert sts and all("単独公演" in t for t in sts)
+        assert any("級" in t for t in p.locator("#scales .tab").all_inner_texts())
+        p.click("#sects .tab:has-text('フェス')")
+        assert "単独公演" not in " ".join(p.locator(".ev .st").all_inner_texts())
+        b.close()
