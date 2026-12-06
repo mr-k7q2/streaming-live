@@ -150,7 +150,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     <h1 class="logo">配信フェスまとめ</h1>
     <p class="stats"><span><b class="num" id="nGo">–</b>配信決定</span><span><b class="num" id="nFest">–</b>フェス</span><span><b class="num" id="nSolo">–</b>単独公演</span><span class="num" id="updated">読み込み中</span></p>
   </header>
-  <p class="lead">YouTube・Twitch・Prime Video で配信される音楽フェスと、アリーナ・スタジアム級の単独公演を、日本時間の順に並べています。日程が決まったものだけを載せています。フェスで配信が未発表のものは前回の配信実績を枠線のバッジで、単独公演は配信が公式に発表されたものだけを載せています。</p>
+  <p class="lead">YouTube・Twitch・Prime Video で配信される音楽フェスと、アリーナ・スタジアム級の単独公演を、日本時間の順に並べています。日程が決まったものだけを載せ、終わった開催で今も見られるものは「アーカイブ」タブにまとめています。フェスで配信が未発表のものは前回の配信実績を枠線のバッジで、単独公演は配信が公式に発表されたものだけを載せています。</p>
 
   <section class="filters" aria-label="絞り込み">
     <div class="tabs sects" id="sects" role="group" aria-label="フェスと単独公演"></div>
@@ -174,7 +174,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
         <dt>日程のみ判明</dt><dd>日程は発表済み。配信は未発表（前回は配信あり）</dd>
         <dt>生配信・再放送・アーカイブ</dt><dd>開催中の生配信、あとからの再放送（国際向けの再放送や特番、公演のライブ映像の配信。日付は配信の始まる日）、期間限定の見逃し配信</dd>
         <dt>無料</dt><dd>「登録不要で無料」と「Prime 会員は追加料金なし」の両方を含みます</dd>
-        <dt>フェス・単独</dt><dd>上のタブで切り替えます。単独公演は1組のアーティストの公演で、配信が公式に発表されたものだけを載せています</dd>
+        <dt>フェス・単独・アーカイブ</dt><dd>上のタブで切り替えます。単独公演は1組のアーティストの公演で、配信が公式に発表されたものだけを載せています。アーカイブは、終わった開催のうち今も公式に見られるもの（期限つきの見逃し配信と、期限の発表がないまま公開されている映像。後者は開催から1年まで）を新しい順に並べています</dd>
         <dt>大規模・中規模</dt><dd>フェスの規模。1日の来場者がおよそ2万人以上なら大規模、それより少ない（1万人前後）なら中規模</dd>
         <dt>スタジアム級・アリーナ級</dt><dd>単独公演の規模。スタジアム・ドームで開く公演と、アリーナ・日本武道館クラスで開く公演。それより小さい会場の公演は載せていません</dd>
       </dl>
@@ -194,9 +194,11 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     get(k) { try { return JSON.parse(localStorage.getItem("sl:" + k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem("sl:" + k, JSON.stringify(v)); } catch (e) { /* 保存できなくても動く */ } },
   };
-  const SECTS = [["fest", "フェス"], ["solo", "単独"]];
-  const SCALES = { fest: ["大規模", "中規模"], solo: ["スタジアム", "アリーナ"] };
-  const scaleLabel = (e) => e.section === "solo" ? `${e.scale}級` : e.scale;
+  const SECTS = [["fest", "フェス"], ["solo", "単独"], ["archive", "アーカイブ"]];
+  const SCALES = { fest: ["大規模", "中規模"], solo: ["スタジアム", "アリーナ"], archive: ["フェス", "単独公演"] };
+  const scaleLabel = (e) => ["スタジアム", "アリーナ"].includes(e.scale) ? `${e.scale}級` : e.scale;
+  // アーカイブタブでは規模の代わりにフェス／単独公演で絞る（特番はフェス側）
+  const scaleKey = (e) => st.section === "archive" ? (e.kind === "単独公演" ? "単独公演" : "フェス") : e.scale;
   const MODE_ORDER = ["生配信", "再放送", "アーカイブ"];
   const st = Object.assign({ section: "fest", plat: "", month: "", free: false, scale: "" }, store.get("filters") || {});
   if (!SCALES[st.section]) st.section = "fest";
@@ -225,7 +227,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
       (use.plat === false || !st.plat || e.show_platforms.includes(st.plat)) &&
       (use.month === false || !st.month || (st.month === "tbd" ? !e.month : e.month === st.month)) &&
       (use.free === false || !st.free || e.free) &&
-      (use.scale === false || !st.scale || e.scale === st.scale));
+      (use.scale === false || !st.scale || scaleKey(e) === st.scale));
   }
 
   function sectTabs() {
@@ -254,9 +256,9 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
     fb.appendChild(tab(`無料のみ<span class="n num">${nf}</span>`, st.free, () => { st.free = !st.free; update(); }));
     const sb = filtered({ scale: false });
     const se = $("scales"); se.innerHTML = "";
-    se.appendChild(tab(`すべての規模<span class="n num">${sb.length}</span>`, !st.scale, () => { st.scale = ""; update(); }));
+    se.appendChild(tab(`${st.section === "archive" ? "フェスと単独" : "すべての規模"}<span class="n num">${sb.length}</span>`, !st.scale, () => { st.scale = ""; update(); }));
     SCALES[st.section].forEach((c) => {
-      const n = sb.filter((e) => e.scale === c).length;
+      const n = sb.filter((e) => scaleKey(e) === c).length;
       se.appendChild(tab(`${st.section === "solo" ? `${c}級` : c}<span class="n num">${n}</span>`, st.scale === c, () => { st.scale = st.scale === c ? "" : c; update(); }));
     });
   }
@@ -311,7 +313,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
 
   function row(e) {
     const go = e.status === "配信決定";
-    const stLabel = e.status === "未発表" ? "日程未発表" : e.status;
+    const stLabel = e.section === "archive" ? "アーカイブ公開中" : e.status === "未発表" ? "日程未発表" : e.status;
     const links = (go ? e.watch : (e.previous && e.previous.watch) || []).filter((w) => safe(w.url));
     const watch = links.map((w, i) => go && i === 0
       ? `<a class="tk" href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.label)}で見る</a>`
@@ -337,6 +339,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
         ${modesCell(e)}
         ${e.free ? `<span class="free${e.show_access === "prime" ? " pm" : ""}">${go ? "" : "前回は"}${ACCESS_LABEL[e.show_access]}</span>` : ""}
         ${e.ended && e.archive_until ? `<span class="arch">アーカイブ公開中（${mdj(e.archive_until)}まで）</span>` : ""}
+        ${e.ended && !e.archive_until && e.archive_open ? `<span class="arch">アーカイブ公開中（期限未発表）</span>` : ""}
         ${watch ? `<div class="watch">${watch}</div>` : ""}
       </div>
     </article>`;
@@ -344,6 +347,7 @@ footer { padding: 40px 0 calc(env(safe-area-inset-bottom, 0px) + 32px); font-siz
 
   function render(animate) {
     const list = filtered();
+    if (st.section === "archive") list.reverse();
     const on = st.plat || st.month || st.free || st.scale;
     $("result").innerHTML = on ? `<b class="num">${list.length}</b>件が該当<button class="clear" id="clear" type="button">条件をクリア</button>` : "";
     if (on) $("clear").addEventListener("click", () => { Object.assign(st, { plat: "", month: "", free: false, scale: "" }); update(); });

@@ -42,6 +42,9 @@ PLATFORM_HOSTS = {
 }
 # 時刻が未発表のとき、現地のこの時間帯に配信があるとみなして日本時間の日付を出す（目安）
 DEFAULT_LOCAL_FROM = time(12, 0)
+# アーカイブタブ（2026-12-06）：終わった開催で、見逃し配信の期限が未発表のまま公式に見られるもの（archive_open）は、
+# 開催から1年まで「アーカイブ」タブに残す。毎朝の更新で見られなくなったら archive_open を外す。
+ARCHIVE_OPEN_DAYS = 365
 DEFAULT_LOCAL_TO = time(23, 59)
 
 
@@ -93,6 +96,12 @@ def validate(f: dict) -> None:
     if not solo and f["scale"] not in SCALES:
         raise LedgerError(f"{w}: scale は {SCALES} のどれか")
     check_modes(f.get("modes", []), w)
+    if f.get("archive_open") not in (None, True, False):
+        raise LedgerError(f"{w}: archive_open は true か false")
+    if f.get("archive_open") and "アーカイブ" not in f.get("modes", []):
+        raise LedgerError(f"{w}: archive_open なら modes に アーカイブ を入れる")
+    if f.get("archive_open") and f.get("archive_until"):
+        raise LedgerError(f"{w}: 期限が分かっているなら archive_until だけ書く（archive_open は期限未発表のとき）")
     if f.get("archive_until"):
         date.fromisoformat(f["archive_until"])
         if "アーカイブ" not in f.get("modes", []):
@@ -167,7 +176,7 @@ def jst_range(f: dict) -> tuple[datetime, datetime, bool]:
 
 def to_event(f: dict) -> dict:
     ev = {k: f.get(k) for k in (
-        "id", "name", "edition", "kind", "scale", "archive_until", "country", "city", "venue", "tz", "start", "end", "time",
+        "id", "name", "edition", "kind", "scale", "archive_until", "archive_open", "country", "city", "venue", "tz", "start", "end", "time",
         "status", "watch", "access", "access_note", "timetable", "archive", "archive_note",
         "artists", "sources", "checked", "official_site")}
     prev = f.get("previous")
@@ -203,6 +212,8 @@ def is_over(f: dict, today: date) -> bool:
     if not f.get("end"):
         return False
     _, b, _ = jst_range(f)
+    if f.get("archive_open") and b.date() + timedelta(days=ARCHIVE_OPEN_DAYS) >= today:
+        return False
     return b.date() < today
 
 
@@ -235,9 +246,12 @@ def build(ledger: dict, now: datetime) -> dict:
     counts = {s: sum(e["status"] == s for e in events) for s in STATUSES}
     for e in events:
         e["ended"] = bool(e.get("jst_end")) and e["jst_end"][:10] < today.isoformat()
+        # 終わっていて見逃し配信が見られるものは「アーカイブ」タブへ
+        if e["ended"] and (e.get("archive_until") or e.get("archive_open")):
+            e["section"] = "archive"
     candidates = sum(not is_listed(f) for f in ledger["festivals"])
     sections = {}
-    for sec in ("fest", "solo"):
+    for sec in ("fest", "solo", "archive"):
         es = [e for e in events if e["section"] == sec]
         sections[sec] = {"events": len(es), "go": sum(e["status"] == "配信決定" for e in es),
                          "names": len({e["name"] for e in es})}
@@ -262,7 +276,7 @@ def main(argv=None) -> int:
         print(f"台帳の誤り: {e}", file=sys.stderr)
         return 1
     print(f"events={len(out['events'])} festivals={out['festivals']} candidates={out['candidates']} "
-          f"fest={out['sections']['fest']['events']} solo={out['sections']['solo']['events']} " +
+          f"fest={out['sections']['fest']['events']} solo={out['sections']['solo']['events']} archive={out['sections']['archive']['events']} " +
           " ".join(f"{k}={v}" for k, v in out["counts"].items()))
     if not args.check:
         OUT.parent.mkdir(parents=True, exist_ok=True)

@@ -984,7 +984,8 @@
         "生配信",
         "再放送",
         "アーカイブ"
-      ]
+      ],
+      "archive_open": true
     },
     {
       "id": "arashi-we-are-arashi-prime-2026",
@@ -1012,8 +1013,8 @@
       "access": "unknown",
       "access_note": "Prime Video で世界独占配信。見放題かどうかは発表に書かれていない",
       "timetable": false,
-      "archive": "未発表",
-      "archive_note": "ライブ映像の特別編集版を配信",
+      "archive": "あり",
+      "archive_note": "ライブ映像の特別編集版を配信。配信開始後は期限の発表なく見られる",
       "artists": [
         "嵐"
       ],
@@ -1029,8 +1030,10 @@
       ],
       "checked": "2026-12-06",
       "modes": [
-        "再放送"
-      ]
+        "再放送",
+        "アーカイブ"
+      ],
+      "archive_open": true
     },
     {
       "id": "hana-born-to-bloom-budokan-prime-2026",
@@ -1058,8 +1061,8 @@
       "access": "prime",
       "access_note": "Prime 会員は見放題（追加料金なし）",
       "timetable": false,
-      "archive": "未発表",
-      "archive_note": "武道館の最終公演のライブ映像を配信",
+      "archive": "あり",
+      "archive_note": "武道館の最終公演のライブ映像を配信。配信開始後は期限の発表なく見られる",
       "artists": [
         "HANA"
       ],
@@ -1079,7 +1082,197 @@
       ],
       "checked": "2026-12-06",
       "modes": [
-        "再放送"
+        "再放送",
+        "アーカイブ"
+      ],
+      "archive_open": true
+    },
+    {
+      "id": "aml-s5-noah-kahan-2026",
+      "name": "Amazon Music Live: Noah Kahan",
+      "edition": "シーズン5・Great Divide World Tour 米国最終公演",
+      "kind": "単独公演",
+      "scale": "スタジアム",
+      "country": "アメリカ",
+      "city": "シアトル",
+      "venue": "T-Mobile Park",
+      "tz": "America/Los_Angeles",
+      "start": "2026-09-24",
+      "end": "2026-09-24",
+      "status": "配信決定",
+      "platforms": [
+        "Prime Video"
+      ],
+      "watch": [
+        {
+          "label": "Amazon Music Live シーズン5",
+          "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+        }
+      ],
+      "access": "prime",
+      "access_note": "Prime Video で見られる（放送時は Twitch でも配信）",
+      "timetable": false,
+      "archive": "あり",
+      "archive_note": "Prime Video に Amazon Music Live シーズン5として残っている（期限未発表）",
+      "archive_open": true,
+      "artists": [
+        "Noah Kahan"
+      ],
+      "sources": [
+        {
+          "label": "Amazon 公式発表（シーズン5の日程と会場）",
+          "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
+        },
+        {
+          "label": "JustWatch（Prime Video にシーズン5・4話）",
+          "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+        }
+      ],
+      "checked": "2026-12-06",
+      "modes": [
+        "生配信",
+        "アーカイブ"
+      ]
+    },
+    {
+      "id": "aml-s5-don-toliver-2026",
+      "name": "Amazon Music Live: Don Toliver",
+      "edition": "シーズン5・OCTANE Tour 第2レグ最終公演",
+      "kind": "単独公演",
+      "scale": "アリーナ",
+      "country": "アメリカ",
+      "city": "ニューヨーク（ブルックリン）",
+      "venue": "Barclays Center",
+      "tz": "America/New_York",
+      "start": "2026-10-01",
+      "end": "2026-10-01",
+      "status": "配信決定",
+      "platforms": [
+        "Prime Video"
+      ],
+      "watch": [
+        {
+          "label": "Amazon Music Live シーズン5",
+          "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+        }
+      ],
+      "access": "prime",
+      "access_note": "Prime Video で見られる（放送時は Twitch でも配信）",
+      "timetable": false,
+      "archive": "あり",
+      "archive_note": "Prime Video に Amazon Music Live シーズン5として残っている（期限未発表）",
+      "archive_open": true,
+      "artists": [
+        "Don Toliver"
+      ],
+      "sources": [
+        {
+          "label": "Amazon 公式発表（シーズン5の日程と会場）",
+          "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
+        },
+        {
+          "label": "JustWatch（Prime Video にシーズン5・4話）",
+          "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+        }
+      ],
+      "checked": "2026-12-06",
+      "modes": [
+        "生配信",
+        "アーカイブ"
+      ]
+    },
+    {
+      "id": "aml-s5-lainey-wilson-2026",
+      "name": "Amazon Music Live: Lainey Wilson",
+      "edition": "シーズン5・初のアリーナ公演",
+      "kind": "単独公演",
+      "scale": "アリーナ",
+      "country": "アメリカ",
+      "city": "アンキャスヴィル",
+      "venue": "Mohegan Sun Arena",
+      "tz": "America/New_York",
+      "start": "2026-10-15",
+      "end": "2026-10-15",
+      "status": "配信決定",
+      "platforms": [
+        "Prime Video"
+      ],
+      "watch": [
+        {
+          "label": "Amazon Music Live シーズン5",
+          "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+        }
+      ],
+      "access": "prime",
+      "access_note": "Prime Video で見られる（放送時は Twitch でも配信）",
+      "timetable": false,
+      "archive": "あり",
+      "archive_note": "Prime Video に Amazon Music Live シーズン5として残っている（期限未発表）",
+      "archive_open": true,
+      "artists": [
+        "Lainey Wilson"
+      ],
+      "sources": [
+        {
+          "label": "Amazon 公式発表（シーズン5の日程と会場）",
+          "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
+        },
+        {
+          "label": "JustWatch（Prime Video にシーズン5・4話）",
+          "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+        }
+      ],
+      "checked": "2026-12-06",
+      "modes": [
+        "生配信",
+        "アーカイブ"
+      ]
+    },
+    {
+      "id": "aml-s5-doja-cat-2026",
+      "name": "Amazon Music Live: Doja Cat",
+      "edition": "シーズン5・誕生日公演",
+      "kind": "単独公演",
+      "scale": "アリーナ",
+      "country": "アメリカ",
+      "city": "ロサンゼルス（イングルウッド）",
+      "venue": "Kia Forum",
+      "tz": "America/Los_Angeles",
+      "start": "2026-10-29",
+      "end": "2026-10-29",
+      "status": "配信決定",
+      "platforms": [
+        "Prime Video"
+      ],
+      "watch": [
+        {
+          "label": "Amazon Music Live シーズン5",
+          "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+        }
+      ],
+      "access": "prime",
+      "access_note": "Prime Video で見られる（放送時は Twitch でも配信）",
+      "timetable": false,
+      "archive": "あり",
+      "archive_note": "Prime Video に Amazon Music Live シーズン5として残っている（期限未発表）",
+      "archive_open": true,
+      "artists": [
+        "Doja Cat"
+      ],
+      "sources": [
+        {
+          "label": "Amazon 公式発表（シーズン5の日程と会場）",
+          "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
+        },
+        {
+          "label": "JustWatch（Prime Video にシーズン5・4話）",
+          "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+        }
+      ],
+      "checked": "2026-12-06",
+      "modes": [
+        "生配信",
+        "アーカイブ"
       ]
     }
   ]

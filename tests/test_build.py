@@ -159,3 +159,35 @@ def test_solo_tbd_is_never_listed():
     s = solo(status="未発表", start=None, end=None, platforms=[], watch=[], modes=[])
     out = build.build({"festivals": [base(), s]}, NOW)
     assert [e["id"] for e in out["events"]] == ["x-2027"]
+
+
+# ---- アーカイブタブ（2026-12-06） ----
+def test_ended_with_open_archive_goes_to_archive_tab_for_a_year():
+    f = solo(start="2026-10-29", end="2026-10-29", modes=["生配信", "アーカイブ"], archive_open=True, access="prime",
+             platforms=["Prime Video"], watch=[{"label": "PV", "url": "https://www.primevideo.com/x"}])
+    out = build.build({"festivals": [f, base()]}, NOW)
+    ev = {e["id"]: e for e in out["events"]}["s-2026"]
+    assert ev["section"] == "archive" and ev["ended"]
+    assert out["sections"]["archive"]["events"] == 1
+    later = datetime(2027, 11, 1, 6, 30, tzinfo=JST)  # 開催から1年を過ぎたら外す
+    assert "s-2026" not in [e["id"] for e in build.build({"festivals": [f]}, later)["events"]]
+
+
+def test_upcoming_event_with_archive_stays_in_its_section():
+    f = solo(modes=["生配信", "アーカイブ"], archive_open=True)
+    assert build.build({"festivals": [f]}, NOW)["events"][0]["section"] == "solo"
+
+
+def test_ended_festival_archive_moves_to_archive_tab():
+    f = base(start="2026-11-14", end="2026-11-15", modes=["生配信", "アーカイブ"], archive_until="2026-12-31")
+    assert build.build({"festivals": [f]}, NOW)["events"][0]["section"] == "archive"
+
+
+@pytest.mark.parametrize("bad", [
+    {"archive_open": True},  # modes に アーカイブ がない
+    {"archive_open": "yes", "modes": ["アーカイブ"]},
+    {"archive_open": True, "modes": ["アーカイブ"], "archive_until": "2027-01-01"},
+])
+def test_archive_open_rules(bad):
+    with pytest.raises(build.LedgerError):
+        build.validate(solo(**bad))

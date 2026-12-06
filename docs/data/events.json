@@ -10,16 +10,265 @@
    "events": 3,
    "go": 3,
    "names": 3
+  },
+  "archive": {
+   "events": 4,
+   "go": 4,
+   "names": 4
   }
  },
- "generated_at": "2026-12-06T21:57:14+09:00",
+ "generated_at": "2026-12-06T22:12:06+09:00",
  "counts": {
-  "配信決定": 6,
+  "配信決定": 10,
   "日程のみ判明": 12,
   "未発表": 0
  },
  "festivals": 12,
  "events": [
+  {
+   "id": "aml-s5-noah-kahan-2026",
+   "name": "Amazon Music Live: Noah Kahan",
+   "edition": "シーズン5・Great Divide World Tour 米国最終公演",
+   "kind": "単独公演",
+   "scale": "スタジアム",
+   "archive_until": null,
+   "archive_open": true,
+   "country": "アメリカ",
+   "city": "シアトル",
+   "venue": "T-Mobile Park",
+   "tz": "America/Los_Angeles",
+   "start": "2026-09-24",
+   "end": "2026-09-24",
+   "time": null,
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Amazon Music Live シーズン5",
+     "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+    }
+   ],
+   "access": "prime",
+   "access_note": "Prime Video で見られる（放送時は Twitch でも配信）",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "Prime Video に Amazon Music Live シーズン5として残っている（期限未発表）",
+   "artists": [
+    "Noah Kahan"
+   ],
+   "sources": [
+    {
+     "label": "Amazon 公式発表（シーズン5の日程と会場）",
+     "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
+    },
+    {
+     "label": "JustWatch（Prime Video にシーズン5・4話）",
+     "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+    }
+   ],
+   "checked": "2026-12-06",
+   "official_site": null,
+   "previous": null,
+   "section": "archive",
+   "show_platforms": [
+    "Prime Video"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "prime",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
+   "free": true,
+   "jst_start": "2026-09-25T04:00+09:00",
+   "jst_end": "2026-09-25T15:59+09:00",
+   "jst_exact": false,
+   "month": "2026-09",
+   "sort": "2026-09-25T04:00:00+09:00",
+   "ended": true
+  },
+  {
+   "id": "aml-s5-don-toliver-2026",
+   "name": "Amazon Music Live: Don Toliver",
+   "edition": "シーズン5・OCTANE Tour 第2レグ最終公演",
+   "kind": "単独公演",
+   "scale": "アリーナ",
+   "archive_until": null,
+   "archive_open": true,
+   "country": "アメリカ",
+   "city": "ニューヨーク（ブルックリン）",
+   "venue": "Barclays Center",
+   "tz": "America/New_York",
+   "start": "2026-10-01",
+   "end": "2026-10-01",
+   "time": null,
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Amazon Music Live シーズン5",
+     "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+    }
+   ],
+   "access": "prime",
+   "access_note": "Prime Video で見られる（放送時は Twitch でも配信）",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "Prime Video に Amazon Music Live シーズン5として残っている（期限未発表）",
+   "artists": [
+    "Don Toliver"
+   ],
+   "sources": [
+    {
+     "label": "Amazon 公式発表（シーズン5の日程と会場）",
+     "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
+    },
+    {
+     "label": "JustWatch（Prime Video にシーズン5・4話）",
+     "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+    }
+   ],
+   "checked": "2026-12-06",
+   "official_site": null,
+   "previous": null,
+   "section": "archive",
+   "show_platforms": [
+    "Prime Video"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "prime",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
+   "free": true,
+   "jst_start": "2026-10-02T01:00+09:00",
+   "jst_end": "2026-10-02T12:59+09:00",
+   "jst_exact": false,
+   "month": "2026-10",
+   "sort": "2026-10-02T01:00:00+09:00",
+   "ended": true
+  },
+  {
+   "id": "aml-s5-lainey-wilson-2026",
+   "name": "Amazon Music Live: Lainey Wilson",
+   "edition": "シーズン5・初のアリーナ公演",
+   "kind": "単独公演",
+   "scale": "アリーナ",
+   "archive_until": null,
+   "archive_open": true,
+   "country": "アメリカ",
+   "city": "アンキャスヴィル",
+   "venue": "Mohegan Sun Arena",
+   "tz": "America/New_York",
+   "start": "2026-10-15",
+   "end": "2026-10-15",
+   "time": null,
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Amazon Music Live シーズン5",
+     "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+    }
+   ],
+   "access": "prime",
+   "access_note": "Prime Video で見られる（放送時は Twitch でも配信）",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "Prime Video に Amazon Music Live シーズン5として残っている（期限未発表）",
+   "artists": [
+    "Lainey Wilson"
+   ],
+   "sources": [
+    {
+     "label": "Amazon 公式発表（シーズン5の日程と会場）",
+     "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
+    },
+    {
+     "label": "JustWatch（Prime Video にシーズン5・4話）",
+     "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+    }
+   ],
+   "checked": "2026-12-06",
+   "official_site": null,
+   "previous": null,
+   "section": "archive",
+   "show_platforms": [
+    "Prime Video"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "prime",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
+   "free": true,
+   "jst_start": "2026-10-16T01:00+09:00",
+   "jst_end": "2026-10-16T12:59+09:00",
+   "jst_exact": false,
+   "month": "2026-10",
+   "sort": "2026-10-16T01:00:00+09:00",
+   "ended": true
+  },
+  {
+   "id": "aml-s5-doja-cat-2026",
+   "name": "Amazon Music Live: Doja Cat",
+   "edition": "シーズン5・誕生日公演",
+   "kind": "単独公演",
+   "scale": "アリーナ",
+   "archive_until": null,
+   "archive_open": true,
+   "country": "アメリカ",
+   "city": "ロサンゼルス（イングルウッド）",
+   "venue": "Kia Forum",
+   "tz": "America/Los_Angeles",
+   "start": "2026-10-29",
+   "end": "2026-10-29",
+   "time": null,
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Amazon Music Live シーズン5",
+     "url": "https://music.amazon.com/live/events/LCE1PILZRO"
+    }
+   ],
+   "access": "prime",
+   "access_note": "Prime Video で見られる（放送時は Twitch でも配信）",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "Prime Video に Amazon Music Live シーズン5として残っている（期限未発表）",
+   "artists": [
+    "Doja Cat"
+   ],
+   "sources": [
+    {
+     "label": "Amazon 公式発表（シーズン5の日程と会場）",
+     "url": "https://press.aboutamazon.com/amazon-music/2026/9/amazon-music-live-returns-september-24-with-a-star-studded-season-five"
+    },
+    {
+     "label": "JustWatch（Prime Video にシーズン5・4話）",
+     "url": "https://www.justwatch.com/ph/tv-show/amazon-music-live"
+    }
+   ],
+   "checked": "2026-12-06",
+   "official_site": null,
+   "previous": null,
+   "section": "archive",
+   "show_platforms": [
+    "Prime Video"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "prime",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
+   "free": true,
+   "jst_start": "2026-10-30T04:00+09:00",
+   "jst_end": "2026-10-30T15:59+09:00",
+   "jst_exact": false,
+   "month": "2026-10",
+   "sort": "2026-10-30T04:00:00+09:00",
+   "ended": true
+  },
   {
    "id": "jcole-johannesburg-2026",
    "name": "J. Cole Live from Johannesburg",
@@ -27,6 +276,7 @@
    "kind": "単独公演",
    "scale": "スタジアム",
    "archive_until": null,
+   "archive_open": true,
    "country": "南アフリカ",
    "city": "ヨハネスブルグ",
    "venue": "FNB Stadium",
@@ -89,6 +339,7 @@
    "kind": "特番",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "日本",
    "city": "配信のみ",
    "venue": "",
@@ -149,6 +400,7 @@
    "kind": "単独公演",
    "scale": "スタジアム",
    "archive_until": null,
+   "archive_open": true,
    "country": "日本",
    "city": "東京",
    "venue": "東京ドーム",
@@ -166,8 +418,8 @@
    "access": "unknown",
    "access_note": "Prime Video で世界独占配信。見放題かどうかは発表に書かれていない",
    "timetable": false,
-   "archive": "未発表",
-   "archive_note": "ライブ映像の特別編集版を配信",
+   "archive": "あり",
+   "archive_note": "ライブ映像の特別編集版を配信。配信開始後は期限の発表なく見られる",
    "artists": [
     "嵐"
    ],
@@ -191,7 +443,8 @@
    "platforms_are_previous": false,
    "show_access": "unknown",
    "show_modes": [
-    "再放送"
+    "再放送",
+    "アーカイブ"
    ],
    "free": false,
    "jst_start": "2026-12-21T12:00+09:00",
@@ -208,6 +461,7 @@
    "kind": "単独公演",
    "scale": "アリーナ",
    "archive_until": null,
+   "archive_open": true,
    "country": "日本",
    "city": "東京",
    "venue": "日本武道館",
@@ -225,8 +479,8 @@
    "access": "prime",
    "access_note": "Prime 会員は見放題（追加料金なし）",
    "timetable": false,
-   "archive": "未発表",
-   "archive_note": "武道館の最終公演のライブ映像を配信",
+   "archive": "あり",
+   "archive_note": "武道館の最終公演のライブ映像を配信。配信開始後は期限の発表なく見られる",
    "artists": [
     "HANA"
    ],
@@ -254,7 +508,8 @@
    "platforms_are_previous": false,
    "show_access": "prime",
    "show_modes": [
-    "再放送"
+    "再放送",
+    "アーカイブ"
    ],
    "free": true,
    "jst_start": "2026-12-25T12:00+09:00",
@@ -271,6 +526,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "メキシコ",
    "city": "メキシコシティ",
    "venue": "Estadio GNP Seguros",
@@ -347,6 +603,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "アメリカ",
    "city": "マイアミ",
    "venue": "Bayfront Park",
@@ -421,6 +678,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "アメリカ",
    "city": "インディオ",
    "venue": "Empire Polo Club",
@@ -492,6 +750,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "アメリカ",
    "city": "インディオ",
    "venue": "Empire Polo Club",
@@ -563,6 +822,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "アメリカ",
    "city": "インディオ",
    "venue": "Empire Polo Club",
@@ -641,6 +901,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "アメリカ",
    "city": "オーランド",
    "venue": "Camping World Stadium",
@@ -708,6 +969,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "アメリカ",
    "city": "ラスベガス",
    "venue": "Las Vegas Motor Speedway",
@@ -775,6 +1037,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "アメリカ",
    "city": "ラスベガス",
    "venue": "Las Vegas Motor Speedway",
@@ -842,6 +1105,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "スペイン",
    "city": "バルセロナ",
    "venue": "Parc del Fòrum",
@@ -919,6 +1183,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "オランダ",
    "city": "ビディングハウゼン",
    "venue": "",
@@ -979,6 +1244,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "ベルギー",
    "city": "ボーム",
    "venue": "De Schorre",
@@ -1046,6 +1312,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "ベルギー",
    "city": "ボーム",
    "venue": "De Schorre",
@@ -1113,6 +1380,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "アメリカ",
    "city": "ロングビーチ",
    "venue": "Shoreline Waterfront",
@@ -1180,6 +1448,7 @@
    "kind": "フェス",
    "scale": "大規模",
    "archive_until": null,
+   "archive_open": null,
    "country": "アメリカ",
    "city": "サンフランシスコ",
    "venue": "Golden Gate Park",
