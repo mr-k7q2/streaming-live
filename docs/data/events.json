@@ -1,5 +1,5 @@
 {
- "candidates": 4,
+ "candidates": 3,
  "sections": {
   "fest": {
    "events": 15,
@@ -17,7 +17,7 @@
    "names": 4
   }
  },
- "generated_at": "2026-12-07T21:32:03+09:00",
+ "generated_at": "2026-12-07T21:33:28+09:00",
  "counts": {
   "配信決定": 10,
   "日程のみ判明": 12,

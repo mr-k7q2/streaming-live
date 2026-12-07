@@ -846,54 +846,6 @@
       "modes": []
     },
     {
-      "id": "superbloom-2027",
-      "name": "SUPERBLOOM Festival",
-      "edition": "2027",
-      "kind": "フェス",
-      "scale": "大規模",
-      "country": "ドイツ",
-      "city": "ミュンヘン",
-      "venue": "Olympiapark",
-      "tz": "Europe/Berlin",
-      "start": null,
-      "end": null,
-      "status": "未発表",
-      "platforms": [],
-      "watch": [],
-      "access": "unknown",
-      "timetable": false,
-      "archive": "未発表",
-      "artists": [],
-      "previous": {
-        "year": 2026,
-        "dates": "2026-08-29〜30",
-        "platforms": [
-          "Prime Video",
-          "Twitch"
-        ],
-        "access": "free",
-        "note": "Amazon Music が無料で配信",
-        "watch": [
-          {
-            "label": "Twitch（Amazon Music DE）",
-            "url": "https://www.twitch.tv/amazonmusicde"
-          }
-        ],
-        "source": "https://www.netzwelt.de/news/257677-superbloom-festival-heute-kostenlosen-livestream-so-seht-auftritte-muenchen.html",
-        "modes": [
-          "生配信"
-        ]
-      },
-      "sources": [
-        {
-          "label": "muenchen.de（主催者が終了を発表、2027年の予定なし）",
-          "url": "https://www.muenchen.de/veranstaltungen/freizeit/feste-festivals/aus-fuer-das-superbloom-muenchen"
-        }
-      ],
-      "checked": "2026-12-05",
-      "modes": []
-    },
-    {
       "id": "camp-flog-gnaw-2027",
       "name": "Camp Flog Gnaw",
       "edition": "2027",
