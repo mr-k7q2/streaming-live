@@ -2,28 +2,28 @@
  "candidates": 3,
  "sections": {
   "fest": {
-   "events": 15,
-   "go": 3,
-   "names": 12
+   "events": 14,
+   "go": 2,
+   "names": 11
   },
   "solo": {
-   "events": 3,
-   "go": 3,
-   "names": 3
+   "events": 2,
+   "go": 2,
+   "names": 2
   },
   "archive": {
-   "events": 4,
-   "go": 4,
-   "names": 4
+   "events": 5,
+   "go": 5,
+   "names": 5
   }
  },
- "generated_at": "2026-12-13T06:33:29+09:00",
+ "generated_at": "2026-12-14T06:33:56+09:00",
  "counts": {
-  "配信決定": 10,
+  "配信決定": 9,
   "日程のみ判明": 12,
   "未発表": 0
  },
- "festivals": 12,
+ "festivals": 11,
  "events": [
   {
    "id": "aml-s5-noah-kahan-2026",
@@ -287,6 +287,10 @@
    "status": "配信決定",
    "watch": [
     {
+     "label": "Prime Video",
+     "url": "https://www.primevideo.com/detail/0KT5WIR1PIIO8F4S69Z7UY8N2O"
+    },
+    {
      "label": "Twitch（Amazon Music）",
      "url": "https://www.twitch.tv/amazonmusic"
     }
@@ -307,12 +311,20 @@
     {
      "label": "Complex（配信時刻と配信先）",
      "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/j-cole-amazon-music-livestream-johannesburg"
+    },
+    {
+     "label": "Ratings Game Music（Prime Video の配信ページ）",
+     "url": "https://ratingsgamemusic.com/2026/12/10/j-cole-johannesburg-tour-finale-amazon-music-amc/"
+    },
+    {
+     "label": "Time Out Johannesburg（24時間の再放送のあとオンデマンド）",
+     "url": "https://www.timeout.com/johannesburg/news/where-to-stream-j-coles-sold-out-johannesburg-tour-120926"
     }
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-14",
    "official_site": null,
    "previous": null,
-   "section": "solo",
+   "section": "archive",
    "show_platforms": [
     "Prime Video",
     "Twitch"
@@ -330,68 +342,7 @@
    "jst_exact": true,
    "month": "2026-12",
    "sort": "2026-12-13T03:30:00+09:00",
-   "ended": false
-  },
-  {
-   "id": "fujirock-26-limited",
-   "name": "FUJI ROCK FESTIVAL '26 Limited Program",
-   "edition": "振り返り特番（一夜限り）",
-   "kind": "特番",
-   "scale": "大規模",
-   "archive_until": null,
-   "archive_open": null,
-   "country": "日本",
-   "city": "配信のみ",
-   "venue": "",
-   "tz": "Asia/Tokyo",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "18:00",
-   "status": "配信決定",
-   "watch": [
-    {
-     "label": "Prime Video",
-     "url": "https://link.amazon/A029WUCkD"
-    },
-    {
-     "label": "Twitch（Amazon Music Japan）",
-     "url": "https://www.twitch.tv/amazonmusicjp"
-    }
-   ],
-   "access": "free",
-   "access_note": "Twitch は無料。Prime Video で見る条件は配信ページで確認",
-   "timetable": true,
-   "archive": "なし",
-   "archive_note": "一夜限りの配信（5時間超・45組）",
-   "artists": [
-    "フジロック '26 出演の45組"
-   ],
-   "sources": [
-    {
-     "label": "PHILE WEB（Amazon Music 発表）",
-     "url": "https://www.phileweb.com/news/hobby/202611/26/8734.html"
-    }
-   ],
-   "checked": "2026-12-04",
-   "official_site": null,
-   "previous": null,
-   "section": "fest",
-   "show_platforms": [
-    "Prime Video",
-    "Twitch"
-   ],
-   "platforms_are_previous": false,
-   "show_access": "free",
-   "show_modes": [
-    "再放送"
-   ],
-   "free": true,
-   "jst_start": "2026-12-13T18:00+09:00",
-   "jst_end": "2026-12-13T18:00+09:00",
-   "jst_exact": true,
-   "month": "2026-12",
-   "sort": "2026-12-13T18:00:00+09:00",
-   "ended": false
+   "ended": true
   },
   {
    "id": "arashi-we-are-arashi-prime-2026",

@@ -909,6 +909,10 @@
       ],
       "watch": [
         {
+          "label": "Prime Video",
+          "url": "https://www.primevideo.com/detail/0KT5WIR1PIIO8F4S69Z7UY8N2O"
+        },
+        {
           "label": "Twitch（Amazon Music）",
           "url": "https://www.twitch.tv/amazonmusic"
         }
@@ -929,9 +933,17 @@
         {
           "label": "Complex（配信時刻と配信先）",
           "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/j-cole-amazon-music-livestream-johannesburg"
+        },
+        {
+          "label": "Ratings Game Music（Prime Video の配信ページ）",
+          "url": "https://ratingsgamemusic.com/2026/12/10/j-cole-johannesburg-tour-finale-amazon-music-amc/"
+        },
+        {
+          "label": "Time Out Johannesburg（24時間の再放送のあとオンデマンド）",
+          "url": "https://www.timeout.com/johannesburg/news/where-to-stream-j-coles-sold-out-johannesburg-tour-120926"
         }
       ],
-      "checked": "2026-12-06",
+      "checked": "2026-12-14",
       "modes": [
         "生配信",
         "再放送",
