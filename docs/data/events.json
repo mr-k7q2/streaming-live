@@ -7,9 +7,9 @@
    "names": 11
   },
   "solo": {
-   "events": 2,
-   "go": 2,
-   "names": 2
+   "events": 3,
+   "go": 3,
+   "names": 3
   },
   "archive": {
    "events": 5,
@@ -17,9 +17,9 @@
    "names": 5
   }
  },
- "generated_at": "2026-12-16T06:33:27+09:00",
+ "generated_at": "2026-12-17T06:34:16+09:00",
  "counts": {
-  "配信決定": 9,
+  "配信決定": 10,
   "日程のみ判明": 12,
   "未発表": 0
  },
@@ -65,7 +65,7 @@
      "url": "https://www.justwatch.com/jp/%E3%83%86%E3%83%AC%E3%83%93%E7%95%AA%E7%B5%84/amazon-music-live"
     }
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-17",
    "official_site": null,
    "previous": null,
    "section": "archive",
@@ -126,7 +126,7 @@
      "url": "https://www.justwatch.com/jp/%E3%83%86%E3%83%AC%E3%83%93%E7%95%AA%E7%B5%84/amazon-music-live"
     }
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-17",
    "official_site": null,
    "previous": null,
    "section": "archive",
@@ -187,7 +187,7 @@
      "url": "https://www.justwatch.com/jp/%E3%83%86%E3%83%AC%E3%83%93%E7%95%AA%E7%B5%84/amazon-music-live"
     }
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-17",
    "official_site": null,
    "previous": null,
    "section": "archive",
@@ -248,7 +248,7 @@
      "url": "https://www.justwatch.com/jp/%E3%83%86%E3%83%AC%E3%83%93%E7%95%AA%E7%B5%84/amazon-music-live"
     }
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-17",
    "official_site": null,
    "previous": null,
    "section": "archive",
@@ -468,6 +468,72 @@
    "jst_exact": false,
    "month": "2026-12",
    "sort": "2026-12-25T12:00:00+09:00",
+   "ended": false
+  },
+  {
+   "id": "rosalia-lux-tour-miami-prime-2026",
+   "name": "Amazon Music presents: ROSALÍA - The LUX TOUR - Live from Miami",
+   "edition": "LUX TOUR マイアミ公演（2026年9月16日 Kaseya Center）のコンサート映像",
+   "kind": "単独公演",
+   "scale": "アリーナ",
+   "archive_until": null,
+   "archive_open": true,
+   "country": "アメリカ",
+   "city": "マイアミ",
+   "venue": "Kaseya Center",
+   "tz": "America/Los_Angeles",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "time": "21:00",
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Twitch（Amazon Music）",
+     "url": "https://www.twitch.tv/amazonmusic"
+    },
+    {
+     "label": "Amazon の配信案内",
+     "url": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video"
+    }
+   ],
+   "access": "unknown",
+   "access_note": "12月24日 21:00（太平洋時間）から Amazon Music・Prime Video で世界にオンデマンド配信、同時に Twitch でも配信。料金の案内はない",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "配信開始後は Amazon Music・Prime Video でオンデマンド（期限の発表なし）",
+   "artists": [
+    "ROSALÍA"
+   ],
+   "sources": [
+    {
+     "label": "About Amazon（配信日時・配信先・会場）",
+     "url": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video"
+    },
+    {
+     "label": "inMusic Blog（12月24日 21:00 PST 世界配信）",
+     "url": "https://inmusicblog.com/news/rosalia-lux-tour-concert-film-how-to-watch/"
+    }
+   ],
+   "checked": "2026-12-17",
+   "official_site": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video",
+   "previous": null,
+   "section": "solo",
+   "show_platforms": [
+    "Prime Video",
+    "Twitch"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "unknown",
+   "show_modes": [
+    "再放送",
+    "アーカイブ"
+   ],
+   "free": false,
+   "jst_start": "2026-12-25T14:00+09:00",
+   "jst_end": "2026-12-25T14:00+09:00",
+   "jst_exact": true,
+   "month": "2026-12",
+   "sort": "2026-12-25T14:00:00+09:00",
    "ended": false
   },
   {
