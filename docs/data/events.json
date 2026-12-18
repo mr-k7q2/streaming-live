@@ -17,7 +17,7 @@
    "names": 5
   }
  },
- "generated_at": "2026-12-18T06:33:13+09:00",
+ "generated_at": "2026-12-19T06:33:37+09:00",
  "counts": {
   "配信決定": 10,
   "日程のみ判明": 12,
@@ -643,15 +643,23 @@
     "Mau P",
     "Indira Paganotto",
     "Marshmello b2b Subtronics",
-    "Boris Brejcha b2b Cirez D"
+    "Boris Brejcha b2b Cirez D",
+    "Kaskade",
+    "Pretty Lights",
+    "Romy",
+    "2manydjs"
    ],
    "sources": [
     {
      "label": "Beatportal（2027年の日程・第1弾出演者）",
      "url": "https://www.beatportal.com/articles/1678845-ultra-miami-unveils-2027-phase-one-lineup-calvin-harris-dom-dolla-indira-paganotto-more"
+    },
+    {
+     "label": "EDM.com：Ultra Miami 2027 第2弾ラインナップ（2026-12-16）",
+     "url": "https://edm.com/events/ultra-phase-2-lineup-2027/"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-19",
    "official_site": "https://ultramusicfestival.com/",
    "previous": {
     "year": 2026,
