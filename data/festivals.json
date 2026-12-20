@@ -1300,6 +1300,57 @@
         "生配信",
         "アーカイブ"
       ]
+    },
+    {
+      "id": "rauw-alejandro-red-bull-chapters-2026",
+      "name": "Red Bull Chapters: Rauw Alejandro",
+      "edition": "Forest Hills Stadium 公演（全編映像）",
+      "kind": "単独公演",
+      "scale": "アリーナ",
+      "country": "アメリカ",
+      "city": "ニューヨーク（クイーンズ）",
+      "venue": "Forest Hills Stadium",
+      "tz": "America/New_York",
+      "start": "2026-09-05",
+      "end": "2026-09-06",
+      "status": "配信決定",
+      "platforms": [
+        "YouTube"
+      ],
+      "official_site": "https://www.redbull.com/us-en/rauw-alejandro-red-bull-chapters-event-recap",
+      "watch": [
+        {
+          "label": "YouTube（Rauw Alejandro 公式チャンネル）",
+          "url": "https://www.youtube.com/watch?v=hEyTeh3Y6Es"
+        },
+        {
+          "label": "Red Bull の公演ページ",
+          "url": "https://www.redbull.com/us-en/rauw-alejandro-red-bull-chapters-event-recap"
+        }
+      ],
+      "access": "free",
+      "access_note": "アーティストの YouTube 公式チャンネルで無料公開",
+      "timetable": false,
+      "archive": "あり",
+      "archive_note": "9月5・6日の2公演（初日は1万3千人）の全編映像「Red Bull Chapters (Full Performance)」を公式チャンネルで公開中（期限の発表なし）",
+      "archive_open": true,
+      "artists": [
+        "Rauw Alejandro"
+      ],
+      "sources": [
+        {
+          "label": "Red Bull（公演の日程・会場・1万3千人・全編映像）",
+          "url": "https://www.redbull.com/us-en/rauw-alejandro-red-bull-chapters-event-recap"
+        },
+        {
+          "label": "The Music Universe（全編映像を YouTube で公開、2026-12-15）",
+          "url": "https://themusicuniverse.com/rauw-alejandro-closes-2026-with-red-bull-chapters-concert/"
+        }
+      ],
+      "checked": "2026-12-21",
+      "modes": [
+        "アーカイブ"
+      ]
     }
   ]
 }

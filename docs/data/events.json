@@ -12,19 +12,83 @@
    "names": 3
   },
   "archive": {
-   "events": 5,
-   "go": 5,
-   "names": 5
+   "events": 6,
+   "go": 6,
+   "names": 6
   }
  },
- "generated_at": "2026-12-20T06:33:23+09:00",
+ "generated_at": "2026-12-21T06:34:12+09:00",
  "counts": {
-  "配信決定": 10,
+  "配信決定": 11,
   "日程のみ判明": 12,
   "未発表": 0
  },
  "festivals": 11,
  "events": [
+  {
+   "id": "rauw-alejandro-red-bull-chapters-2026",
+   "name": "Red Bull Chapters: Rauw Alejandro",
+   "edition": "Forest Hills Stadium 公演（全編映像）",
+   "kind": "単独公演",
+   "scale": "アリーナ",
+   "archive_until": null,
+   "archive_open": true,
+   "country": "アメリカ",
+   "city": "ニューヨーク（クイーンズ）",
+   "venue": "Forest Hills Stadium",
+   "tz": "America/New_York",
+   "start": "2026-09-05",
+   "end": "2026-09-06",
+   "time": null,
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "YouTube（Rauw Alejandro 公式チャンネル）",
+     "url": "https://www.youtube.com/watch?v=hEyTeh3Y6Es"
+    },
+    {
+     "label": "Red Bull の公演ページ",
+     "url": "https://www.redbull.com/us-en/rauw-alejandro-red-bull-chapters-event-recap"
+    }
+   ],
+   "access": "free",
+   "access_note": "アーティストの YouTube 公式チャンネルで無料公開",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "9月5・6日の2公演（初日は1万3千人）の全編映像「Red Bull Chapters (Full Performance)」を公式チャンネルで公開中（期限の発表なし）",
+   "artists": [
+    "Rauw Alejandro"
+   ],
+   "sources": [
+    {
+     "label": "Red Bull（公演の日程・会場・1万3千人・全編映像）",
+     "url": "https://www.redbull.com/us-en/rauw-alejandro-red-bull-chapters-event-recap"
+    },
+    {
+     "label": "The Music Universe（全編映像を YouTube で公開、2026-12-15）",
+     "url": "https://themusicuniverse.com/rauw-alejandro-closes-2026-with-red-bull-chapters-concert/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "official_site": "https://www.redbull.com/us-en/rauw-alejandro-red-bull-chapters-event-recap",
+   "previous": null,
+   "section": "archive",
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "free",
+   "show_modes": [
+    "アーカイブ"
+   ],
+   "free": true,
+   "jst_start": "2026-09-06T01:00+09:00",
+   "jst_end": "2026-09-07T12:59+09:00",
+   "jst_exact": false,
+   "month": "2026-09",
+   "sort": "2026-09-06T01:00:00+09:00",
+   "ended": true
+  },
   {
    "id": "aml-s5-noah-kahan-2026",
    "name": "Amazon Music Live: Noah Kahan",
