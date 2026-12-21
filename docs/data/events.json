@@ -7,24 +7,96 @@
    "names": 11
   },
   "solo": {
-   "events": 3,
-   "go": 3,
-   "names": 3
+   "events": 2,
+   "go": 2,
+   "names": 2
   },
   "archive": {
-   "events": 6,
-   "go": 6,
-   "names": 6
+   "events": 8,
+   "go": 8,
+   "names": 8
   }
  },
- "generated_at": "2026-12-21T06:34:12+09:00",
+ "generated_at": "2026-12-22T06:34:52+09:00",
  "counts": {
-  "配信決定": 11,
+  "配信決定": 12,
   "日程のみ判明": 12,
   "未発表": 0
  },
  "festivals": 11,
  "events": [
+  {
+   "id": "springsteen-philadelphia-freedom-cut-2026",
+   "name": "Bruce Springsteen & The E Street Band: Land of Hope and Dreams American Tour",
+   "edition": "フィラデルフィア最終公演（Philadelphia Freedom Cut・全4部）",
+   "kind": "単独公演",
+   "scale": "アリーナ",
+   "archive_until": null,
+   "archive_open": true,
+   "country": "アメリカ",
+   "city": "フィラデルフィア",
+   "venue": "Xfinity Mobile Arena",
+   "tz": "America/New_York",
+   "start": "2026-05-30",
+   "end": "2026-05-30",
+   "time": "",
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "YouTube 第1部（公式 VEVO）",
+     "url": "https://www.youtube.com/watch?v=Ph7SZcdIK0E"
+    },
+    {
+     "label": "YouTube 第2部（公式 VEVO）",
+     "url": "https://www.youtube.com/watch?v=7OU91NR559A"
+    },
+    {
+     "label": "YouTube 第3部（公式 VEVO）",
+     "url": "https://www.youtube.com/watch?v=f-NGGoCCQBA"
+    },
+    {
+     "label": "YouTube 第4部（公式 VEVO）",
+     "url": "https://www.youtube.com/watch?v=LjAJzcHZSq0"
+    }
+   ],
+   "access": "free",
+   "access_note": "YouTube の公式 VEVO チャンネルで無料公開",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "5月30日のツアー最終公演の全27曲を4部に分けて公開中（9〜10月に順次公開。期限の発表なし）",
+   "artists": [
+    "Bruce Springsteen & The E Street Band"
+   ],
+   "sources": [
+    {
+     "label": "JamBase（会場・公演日・第1部）",
+     "url": "https://www.jambase.com/article/bruce-springsteen-philadelphia-freedom-cut-concert-film"
+    },
+    {
+     "label": "The Music Universe（全27曲の公開完了）",
+     "url": "https://themusicuniverse.com/bruce-springsteen-releases-final-land-of-hope-and-dreams-american-tour-ep/"
+    }
+   ],
+   "checked": "2026-12-22",
+   "official_site": null,
+   "previous": null,
+   "section": "archive",
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "free",
+   "show_modes": [
+    "アーカイブ"
+   ],
+   "free": true,
+   "jst_start": "2026-05-31T01:00+09:00",
+   "jst_end": "2026-05-31T12:59+09:00",
+   "jst_exact": false,
+   "month": "2026-05",
+   "sort": "2026-05-31T01:00:00+09:00",
+   "ended": true
+  },
   {
    "id": "rauw-alejandro-red-bull-chapters-2026",
    "name": "Red Bull Chapters: Rauw Alejandro",
@@ -69,7 +141,7 @@
      "url": "https://themusicuniverse.com/rauw-alejandro-closes-2026-with-red-bull-chapters-concert/"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "official_site": "https://www.redbull.com/us-en/rauw-alejandro-red-bull-chapters-event-recap",
    "previous": null,
    "section": "archive",
@@ -451,7 +523,7 @@
    "checked": "2026-12-06",
    "official_site": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026",
    "previous": null,
-   "section": "solo",
+   "section": "archive",
    "show_platforms": [
     "Prime Video"
    ],
@@ -467,7 +539,7 @@
    "jst_exact": false,
    "month": "2026-12",
    "sort": "2026-12-21T12:00:00+09:00",
-   "ended": false
+   "ended": true
   },
   {
    "id": "hana-born-to-bloom-budokan-prime-2026",
@@ -560,8 +632,8 @@
      "url": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video"
     }
    ],
-   "access": "unknown",
-   "access_note": "12月24日 21:00（太平洋時間）から Amazon Music・Prime Video で世界にオンデマンド配信、同時に Twitch でも配信。料金の案内はない",
+   "access": "free",
+   "access_note": "Twitch は無料（Amazon のアカウントも不要）。12月24日 21:00（太平洋時間）から Twitch で配信、同時に Amazon Music・Prime Video でオンデマンド配信。Prime Video で見る条件の案内はない",
    "timetable": false,
    "archive": "あり",
    "archive_note": "配信開始後は Amazon Music・Prime Video でオンデマンド（期限の発表なし）",
@@ -576,9 +648,13 @@
     {
      "label": "inMusic Blog（12月24日 21:00 PST 世界配信）",
      "url": "https://inmusicblog.com/news/rosalia-lux-tour-concert-film-how-to-watch/"
+    },
+    {
+     "label": "Music Times（Twitch はアカウント不要）",
+     "url": "https://www.musictimes.com/articles/113566/20261215/rosalias-miami-concert-film-arrives-christmas-eve-west-coast.htm"
     }
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-22",
    "official_site": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video",
    "previous": null,
    "section": "solo",
@@ -587,12 +663,12 @@
     "Twitch"
    ],
    "platforms_are_previous": false,
-   "show_access": "unknown",
+   "show_access": "free",
    "show_modes": [
     "再放送",
     "アーカイブ"
    ],
-   "free": false,
+   "free": true,
    "jst_start": "2026-12-25T14:00+09:00",
    "jst_end": "2026-12-25T14:00+09:00",
    "jst_exact": true,
@@ -1224,9 +1300,13 @@
     {
      "label": "DJ Mag（2027年の日程・出演者）",
      "url": "https://djmag.com/news/primavera-sound-2027-line-announced"
+    },
+    {
+     "label": "Time Out Barcelona（2026年の配信は無料）",
+     "url": "https://www.timeout.es/barcelona/es/noticias/el-primavera-sound-se-retransmitira-gratis-en-streaming-global-de-doja-cat-a-the-cure-y-venderan-merchandising-exclusivo-060326"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-22",
    "official_site": null,
    "previous": {
     "year": 2026,
@@ -1234,8 +1314,8 @@
      "Prime Video",
      "Twitch"
     ],
-    "access": "unknown",
-    "note": "Amazon Music が Prime Video・Twitch で配信",
+    "access": "free",
+    "note": "Amazon Music が Prime Video・Twitch で無料配信",
     "watch": [
      {
       "label": "Twitch（Amazon Music）",
@@ -1253,11 +1333,11 @@
     "Twitch"
    ],
    "platforms_are_previous": true,
-   "show_access": "unknown",
+   "show_access": "free",
    "show_modes": [
     "生配信"
    ],
-   "free": false,
+   "free": true,
    "jst_start": "2027-06-02T19:00+09:00",
    "jst_end": "2027-06-07T06:59+09:00",
    "jst_exact": false,
