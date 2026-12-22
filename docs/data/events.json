@@ -12,14 +12,14 @@
    "names": 2
   },
   "archive": {
-   "events": 8,
-   "go": 8,
-   "names": 8
+   "events": 9,
+   "go": 9,
+   "names": 9
   }
  },
- "generated_at": "2026-12-22T06:34:52+09:00",
+ "generated_at": "2026-12-23T06:34:30+09:00",
  "counts": {
-  "配信決定": 12,
+  "配信決定": 13,
   "日程のみ判明": 12,
   "未発表": 0
  },
@@ -95,6 +95,71 @@
    "jst_exact": false,
    "month": "2026-05",
    "sort": "2026-05-31T01:00:00+09:00",
+   "ended": true
+  },
+  {
+   "id": "lewis-capaldi-bst-hyde-park-2026",
+   "name": "Lewis Capaldi: Live at American Express presents BST Hyde Park",
+   "edition": "ハイド・パーク公演 初日（全編）",
+   "kind": "単独公演",
+   "scale": "スタジアム",
+   "archive_until": null,
+   "archive_open": true,
+   "country": "イギリス",
+   "city": "ロンドン",
+   "venue": "Hyde Park",
+   "tz": "Europe/London",
+   "start": "2026-07-11",
+   "end": "2026-07-11",
+   "time": "20:45",
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "YouTube（Lewis Capaldi 公式チャンネル）",
+     "url": "https://www.youtube.com/watch?v=UVfiagjy5vg"
+    }
+   ],
+   "access": "free",
+   "access_note": "アーティストの YouTube 公式チャンネルで無料公開",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "7月11日の公演（6万5千人以上）を生配信した全編を、公式チャンネルで公開中（配信後も残すと発表）",
+   "artists": [
+    "Lewis Capaldi"
+   ],
+   "sources": [
+    {
+     "label": "Music Week（YouTube で無料生配信、終了後も公開を続ける）",
+     "url": "https://www.musicweek.com/live/read/lewis-capaldi-s-landmark-bst-hyde-park-concert-to-be-livestreamed-on-youtube/094433"
+    },
+    {
+     "label": "uDiscover Music（配信日時と公式の配信リンク）",
+     "url": "https://www.udiscovermusic.com/news/lewis-capaldi-live-at-american-express-presents-bst-hyde-park/"
+    },
+    {
+     "label": "The Concert Chronicles（6万5千人以上・公式チャンネルで公開中）",
+     "url": "https://theconcertchronicles.com/2026/07/23/bst-hyde-park-lewis-capaldi-performs-to-over-65000-at-his-biggest-ever-headline-show/"
+    }
+   ],
+   "checked": "2026-12-23",
+   "official_site": null,
+   "previous": null,
+   "section": "archive",
+   "show_platforms": [
+    "YouTube"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "free",
+   "show_modes": [
+    "生配信",
+    "アーカイブ"
+   ],
+   "free": true,
+   "jst_start": "2026-07-12T04:45+09:00",
+   "jst_end": "2026-07-12T04:45+09:00",
+   "jst_exact": true,
+   "month": "2026-07",
+   "sort": "2026-07-12T04:45:00+09:00",
    "ended": true
   },
   {
