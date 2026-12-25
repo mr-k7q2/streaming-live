@@ -982,6 +982,10 @@
       "official_site": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026",
       "watch": [
         {
+          "label": "Prime Video",
+          "url": "https://www.amazon.co.jp/gp/video/detail/B0HRB1WCKG"
+        },
+        {
           "label": "Prime Video の配信案内",
           "url": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026"
         }
@@ -990,7 +994,7 @@
       "access_note": "Prime 会員特典（追加料金なし）。Amazon の発表で12月のプライム会員特典対象作品として案内",
       "timetable": false,
       "archive": "あり",
-      "archive_note": "ライブ映像の特別編集版を配信。配信開始後は期限の発表なく見られる",
+      "archive_note": "ライブ映像の特別編集版を12月21日から配信中（期限の発表なし）",
       "artists": [
         "嵐"
       ],
@@ -1002,9 +1006,13 @@
         {
           "label": "AV Watch（12月21日から世界独占配信）",
           "url": "https://av.watch.impress.co.jp/docs/news/2159582.html"
+        },
+        {
+          "label": "AV Watch（12月21日に配信開始・作品ページ）",
+          "url": "https://av.watch.impress.co.jp/docs/news/2166451.html"
         }
       ],
-      "checked": "2026-12-06",
+      "checked": "2026-12-26",
       "modes": [
         "再放送",
         "アーカイブ"
@@ -1084,16 +1092,16 @@
       "official_site": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video",
       "watch": [
         {
-          "label": "Twitch（Amazon Music）",
-          "url": "https://www.twitch.tv/amazonmusic"
-        },
-        {
           "label": "Amazon の配信案内",
           "url": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video"
+        },
+        {
+          "label": "Twitch（Amazon Music）",
+          "url": "https://www.twitch.tv/amazonmusic"
         }
       ],
-      "access": "free",
-      "access_note": "Twitch は無料（Amazon のアカウントも不要）。12月24日 21:00（太平洋時間）から Twitch で配信、同時に Amazon Music・Prime Video でオンデマンド配信。Prime Video で見る条件の案内はない",
+      "access": "unknown",
+      "access_note": "12月24日 21:00（太平洋時間）の Twitch での配信は無料。オンデマンドは Amazon Music・Prime Video で、Prime 会員が追加料金なしで見られるかの案内はない",
       "timetable": false,
       "archive": "あり",
       "archive_note": "配信開始後は Amazon Music・Prime Video でオンデマンド（期限の発表なし）",
@@ -1114,7 +1122,7 @@
           "url": "https://www.musictimes.com/articles/113566/20261215/rosalias-miami-concert-film-arrives-christmas-eve-west-coast.htm"
         }
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-26",
       "modes": [
         "再放送",
         "アーカイブ"
@@ -1355,7 +1363,7 @@
           "url": "https://themusicuniverse.com/rauw-alejandro-closes-2026-with-red-bull-chapters-concert/"
         }
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-26",
       "modes": [
         "アーカイブ"
       ]
@@ -1414,7 +1422,7 @@
           "url": "https://themusicuniverse.com/bruce-springsteen-releases-final-land-of-hope-and-dreams-american-tour-ep/"
         }
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-26",
       "modes": [
         "アーカイブ"
       ]
@@ -1465,7 +1473,7 @@
           "url": "https://theconcertchronicles.com/2026/07/23/bst-hyde-park-lewis-capaldi-performs-to-over-65000-at-his-biggest-ever-headline-show/"
         }
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-26",
       "modes": [
         "生配信",
         "アーカイブ"
