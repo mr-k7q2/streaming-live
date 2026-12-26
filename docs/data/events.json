@@ -12,19 +12,84 @@
    "names": 0
   },
   "archive": {
-   "events": 11,
-   "go": 11,
-   "names": 11
+   "events": 12,
+   "go": 12,
+   "names": 12
   }
  },
- "generated_at": "2026-12-26T06:34:18+09:00",
+ "generated_at": "2026-12-27T06:34:11+09:00",
  "counts": {
-  "配信決定": 13,
+  "配信決定": 14,
   "日程のみ判明": 12,
   "未発表": 0
  },
  "festivals": 11,
  "events": [
+  {
+   "id": "imp-magenter-yokohama-prime-2026",
+   "name": "IMP. LIVE TOUR 2026「MAGenter」",
+   "edition": "横浜アリーナ公演（2026年1月）のライブ映像",
+   "kind": "単独公演",
+   "scale": "アリーナ",
+   "archive_until": null,
+   "archive_open": true,
+   "country": "日本",
+   "city": "横浜",
+   "venue": "横浜アリーナ",
+   "tz": "Asia/Tokyo",
+   "start": "2026-05-04",
+   "end": "2026-05-04",
+   "time": "00:00",
+   "status": "配信決定",
+   "watch": [
+    {
+     "label": "Prime Video",
+     "url": "https://www.primevideo.com/detail/0S8MR2IJ4TTAXTGCB1Y0J9434O"
+    }
+   ],
+   "access": "unknown",
+   "access_note": "視聴には会員登録が必要。Prime 会員が追加料金なしで見られるかの案内は確認できていない",
+   "timetable": false,
+   "archive": "あり",
+   "archive_note": "初の全国アリーナツアーの横浜公演（2時間6分）を5月4日から配信中（期限の発表なし）",
+   "artists": [
+    "IMP."
+   ],
+   "sources": [
+    {
+     "label": "Real Sound（1月の横浜アリーナ公演・5月4日0時から配信）",
+     "url": "https://realsound.jp/2026/04/post-2357875.html"
+    },
+    {
+     "label": "Real Sound（5月4日に Prime Video で配信開始）",
+     "url": "https://realsound.jp/2026/05/post-2384060.html"
+    },
+    {
+     "label": "Prime Video（作品ページ）",
+     "url": "https://www.primevideo.com/detail/0S8MR2IJ4TTAXTGCB1Y0J9434O"
+    }
+   ],
+   "checked": "2026-12-27",
+   "official_site": null,
+   "previous": null,
+   "section": "archive",
+   "show_platforms": [
+    "Prime Video"
+   ],
+   "platforms_are_previous": false,
+   "show_access": "unknown",
+   "show_modes": [
+    "再放送",
+    "アーカイブ"
+   ],
+   "free": false,
+   "jst_start": "2026-05-04T00:00+09:00",
+   "jst_end": "2026-05-04T00:00+09:00",
+   "jst_exact": true,
+   "month": "2026-05",
+   "sort": "2026-05-04T00:00:00+09:00",
+   "ended": true
+  },
   {
    "id": "springsteen-philadelphia-freedom-cut-2026",
    "name": "Bruce Springsteen & The E Street Band: Land of Hope and Dreams American Tour",
@@ -141,7 +206,7 @@
      "url": "https://theconcertchronicles.com/2026/07/23/bst-hyde-park-lewis-capaldi-performs-to-over-65000-at-his-biggest-ever-headline-show/"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_site": null,
    "previous": null,
    "section": "archive",
@@ -206,7 +271,7 @@
      "url": "https://themusicuniverse.com/rauw-alejandro-closes-2026-with-red-bull-chapters-concert/"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_site": "https://www.redbull.com/us-en/rauw-alejandro-red-bull-chapters-event-recap",
    "previous": null,
    "section": "archive",
@@ -632,6 +697,10 @@
    "status": "配信決定",
    "watch": [
     {
+     "label": "Prime Video",
+     "url": "https://link.amazon/B0buIOAQD"
+    },
+    {
      "label": "Prime Video の配信案内",
      "url": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026"
     }
@@ -640,7 +709,7 @@
    "access_note": "Prime 会員は見放題（追加料金なし）",
    "timetable": false,
    "archive": "あり",
-   "archive_note": "武道館の最終公演のライブ映像を配信。配信開始後は期限の発表なく見られる",
+   "archive_note": "武道館の最終公演のライブ映像を12月25日から配信中（期限の発表なし）",
    "artists": [
     "HANA"
    ],
@@ -656,9 +725,13 @@
     {
      "label": "ライブあつめ（Prime 会員特典として見放題）",
      "url": "https://stream-calendar.com/events/24361"
+    },
+    {
+     "label": "PHILE WEB（12月25日に独占配信・作品ページ）",
+     "url": "https://www.phileweb.com/news/hobby/202612/25/8818.html"
     }
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-27",
    "official_site": "https://www.aboutamazon.jp/news/entertainment/amazon-prime-video-new-content-december-2026",
    "previous": null,
    "section": "archive",
