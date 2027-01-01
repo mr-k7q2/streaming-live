@@ -165,7 +165,7 @@
     {
       "id": "bmsg-fes-26-prime",
       "name": "BMSG FES'26",
-      "edition": "ライブ映像（2026年10月10〜12日 お台場の公演）",
+      "edition": "最終日メインステージ（2026年10月12日 お台場）のライブ映像",
       "kind": "特番",
       "scale": "大規模",
       "country": "日本",
@@ -205,7 +205,8 @@
         "REIKO",
         "ふみの",
         "TAKARA",
-        "Ayumu Imazu"
+        "Ayumu Imazu",
+        "SALU"
       ],
       "sources": [
         {
@@ -219,6 +220,10 @@
         {
           "label": "マイナビニュース（3日間で延べ10万人超）",
           "url": "https://news.mynavi.jp/article/20261020-5164026/"
+        },
+        {
+          "label": "THE FIRST TIMES（最終日メインステージの映像・出演者）",
+          "url": "https://www.thefirsttimes.jp/news/0000945459/"
         }
       ],
       "checked": "2027-01-01",
@@ -316,7 +321,12 @@
         "Kaskade",
         "Pretty Lights",
         "Romy",
-        "2manydjs"
+        "2manydjs",
+        "Eric Prydz",
+        "Sara Landry",
+        "Miss Monique",
+        "SOFI TUKKER",
+        "James Hype b2b Oliver Heldens"
       ],
       "previous": {
         "year": 2026,
@@ -344,9 +354,13 @@
         {
           "label": "EDM.com：Ultra Miami 2027 第2弾ラインナップ（2026-12-16）",
           "url": "https://edm.com/events/ultra-phase-2-lineup-2027/"
+        },
+        {
+          "label": "DJ Mag（第2弾の出演者、2026-12-17）",
+          "url": "https://djmag.com/news/ultra-music-festival-expands-2027-line-80-new-names"
         }
       ],
-      "checked": "2026-12-19",
+      "checked": "2027-01-01",
       "official_site": "https://ultramusicfestival.com/",
       "modes": []
     },
@@ -837,7 +851,7 @@
     {
       "id": "fujirock-27",
       "name": "FUJI ROCK FESTIVAL",
-      "edition": "'27",
+      "edition": "'27（30周年）",
       "kind": "フェス",
       "scale": "大規模",
       "country": "日本",
@@ -875,11 +889,11 @@
       },
       "sources": [
         {
-          "label": "FUJI ROCK 公式サイト（7月23〜25日・苗場）",
+          "label": "FUJI ROCK FESTIVAL 公式サイト（7月23〜25日・苗場スキー場）",
           "url": "https://www.fujirockfestival.com/"
         },
         {
-          "label": "Mikiki（'27 の開催発表）",
+          "label": "Mikiki（主催者の開催発表・30周年）",
           "url": "https://mikiki.tokyo.jp/articles/-/47152"
         }
       ],
@@ -1088,9 +1102,13 @@
         {
           "label": "AV Watch（12月21日に配信開始・作品ページ）",
           "url": "https://av.watch.impress.co.jp/docs/news/2166451.html"
+        },
+        {
+          "label": "モデルプレス（Prime Video で配信中、2026-12-30）",
+          "url": "https://mdpr.jp/music/detail/4902561"
         }
       ],
-      "checked": "2026-12-26",
+      "checked": "2027-01-01",
       "modes": [
         "再放送",
         "アーカイブ"
@@ -1148,9 +1166,13 @@
         {
           "label": "PHILE WEB（12月25日に独占配信・作品ページ）",
           "url": "https://www.phileweb.com/news/hobby/202612/25/8818.html"
+        },
+        {
+          "label": "モデルプレス（Prime Video で配信中、2026-12-30）",
+          "url": "https://mdpr.jp/music/detail/4902561"
         }
       ],
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "modes": [
         "再放送",
         "アーカイブ"
@@ -1611,7 +1633,7 @@
           "url": "https://www.primevideo.com/detail/0S8MR2IJ4TTAXTGCB1Y0J9434O"
         }
       ],
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "modes": [
         "再放送",
         "アーカイブ"
@@ -1664,6 +1686,153 @@
         }
       ],
       "checked": "2027-01-01",
+      "modes": [
+        "再放送",
+        "アーカイブ"
+      ]
+    },
+    {
+      "kind": "単独公演",
+      "country": "日本",
+      "tz": "Asia/Tokyo",
+      "status": "配信決定",
+      "timetable": false,
+      "checked": "2027-01-01",
+      "id": "snow-man-all-suite-osaka-2027",
+      "name": "Snow Man DOME TOUR 2026-2027 ALL SUITE",
+      "edition": "京セラドーム大阪 最終公演（一部を生配信）",
+      "scale": "スタジアム",
+      "city": "大阪",
+      "venue": "京セラドーム大阪",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "platforms": [
+        "YouTube"
+      ],
+      "watch": [
+        {
+          "label": "YouTube（Snow Man 公式チャンネル）",
+          "url": "https://www.youtube.com/c/J_SNOWMAN"
+        }
+      ],
+      "access": "unknown",
+      "access_note": "Snow Man の YouTube 公式チャンネルで配信。料金の案内はない",
+      "archive": "未発表",
+      "archive_note": "配信は公演の一部。開始時間は後日発表",
+      "artists": [
+        "Snow Man"
+      ],
+      "sources": [
+        {
+          "label": "MENT RECORDING 公式（1月7日の YouTube 生配信）",
+          "url": "https://mentrecording.jp/snowman/news/detail.php?id=1138073"
+        },
+        {
+          "label": "モデルプレス（公演の一部を生配信）",
+          "url": "https://mdpr.jp/music/detail/4901047"
+        }
+      ],
+      "modes": [
+        "生配信"
+      ]
+    },
+    {
+      "kind": "特番",
+      "country": "日本",
+      "tz": "Asia/Tokyo",
+      "status": "配信決定",
+      "timetable": false,
+      "checked": "2027-01-01",
+      "id": "countdown-japan-2627-youtube",
+      "name": "COUNTDOWN JAPAN 26/27 特番",
+      "edition": "3日連続のライブ映像配信（2026年12月の5日間の公演）",
+      "scale": "大規模",
+      "city": "配信のみ",
+      "venue": "",
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "time": "18:30",
+      "platforms": [
+        "YouTube"
+      ],
+      "official_site": "https://countdownjapan.jp/",
+      "watch": [
+        {
+          "label": "YouTube（JフェスOFFICIAL）",
+          "url": "https://www.youtube.com/@rockinon"
+        },
+        {
+          "label": "公式の配信案内",
+          "url": "https://countdownjapan.jp/2627/news/6142/"
+        }
+      ],
+      "access": "free",
+      "access_note": "YouTube で誰でも見られる。5日は18:30、6日と7日は13:00 に開始",
+      "archive": "あり",
+      "archive_note": "各日の配信後から3月23日 18:00 まで",
+      "archive_until": "2027-03-23",
+      "artists": [],
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 公式（特番の日程・アーカイブ期限）",
+          "url": "https://countdownjapan.jp/2627/news/6142/"
+        },
+        {
+          "label": "音楽ナタリー（規模：前回は5日間で20万人を動員予定）",
+          "url": "https://natalie.mu/music/news/631536"
+        }
+      ],
+      "modes": [
+        "再放送",
+        "アーカイブ"
+      ]
+    },
+    {
+      "kind": "単独公演",
+      "country": "日本",
+      "tz": "Asia/Tokyo",
+      "status": "配信決定",
+      "timetable": false,
+      "checked": "2027-01-01",
+      "id": "naniwa-danshi-nd5-yokohama-prime-2026",
+      "name": "なにわ男子 LIVE TOUR 2026「ND⁵」",
+      "edition": "横浜アリーナ公演のライブ映像",
+      "scale": "アリーナ",
+      "city": "横浜",
+      "venue": "横浜アリーナ",
+      "start": "2026-10-29",
+      "end": "2026-10-29",
+      "platforms": [
+        "Prime Video"
+      ],
+      "watch": [
+        {
+          "label": "Prime Video（5th Anniversary LIVE COLLECTION）",
+          "url": "https://www.primevideo.com/-/ja/detail/0U465DFISULQ5YCMEK21ZMVQWQ?tr=jp"
+        }
+      ],
+      "access": "unknown",
+      "access_note": "Prime 会員が追加料金なしで見られるかの案内は確認できていない",
+      "archive": "あり",
+      "archive_note": "「5th Anniversary LIVE COLLECTION」の5本目（2時間18分）として10月29日から配信中（期限の発表なし）",
+      "archive_open": true,
+      "artists": [
+        "なにわ男子"
+      ],
+      "sources": [
+        {
+          "label": "Prime Video 公式 X（10月29日から独占配信）",
+          "url": "https://x.com/PrimeVideo_JP/status/2115367974991217022"
+        },
+        {
+          "label": "Prime Video（作品ページ・横浜アリーナ公演）",
+          "url": "https://www.primevideo.com/-/ja/detail/0U465DFISULQ5YCMEK21ZMVQWQ?tr=jp"
+        },
+        {
+          "label": "モデルプレス（Prime Video で配信中、2026-12-30）",
+          "url": "https://mdpr.jp/music/detail/4902561"
+        }
+      ],
       "modes": [
         "再放送",
         "アーカイブ"
