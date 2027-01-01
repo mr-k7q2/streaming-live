@@ -163,6 +163,70 @@
       ]
     },
     {
+      "id": "bmsg-fes-26-prime",
+      "name": "BMSG FES'26",
+      "edition": "ライブ映像（2026年10月10〜12日 お台場の公演）",
+      "kind": "特番",
+      "scale": "大規模",
+      "country": "日本",
+      "city": "東京・お台場",
+      "venue": "お台場 特設会場",
+      "tz": "Asia/Tokyo",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "status": "配信決定",
+      "platforms": [
+        "Prime Video"
+      ],
+      "official_site": "https://bmsgfes.tokyo/",
+      "watch": [
+        {
+          "label": "Prime Video（トップページ。作品ページは未確認）",
+          "url": "https://www.primevideo.com/"
+        },
+        {
+          "label": "BMSG FES'26 公式サイト",
+          "url": "https://bmsgfes.tokyo/"
+        }
+      ],
+      "access": "prime",
+      "access_note": "Prime 会員特典（追加料金なし）。1月のプライム会員特典対象作品として案内",
+      "timetable": false,
+      "archive": "未発表",
+      "artists": [
+        "SKY-HI",
+        "BE:FIRST",
+        "MAZZEL",
+        "HANA",
+        "STARGLOW",
+        "Novel Core",
+        "Aile The Shota",
+        "edhiii boi",
+        "REIKO",
+        "ふみの",
+        "TAKARA",
+        "Ayumu Imazu"
+      ],
+      "sources": [
+        {
+          "label": "ファミ通（1月のプライム会員特典対象作品・1月15日から独占配信）",
+          "url": "https://famitsu.com/article/202612/98492"
+        },
+        {
+          "label": "PHILE WEB（配信開始日・出演者）",
+          "url": "https://www.phileweb.com/news/hobby/202612/25/8849.html"
+        },
+        {
+          "label": "マイナビニュース（3日間で延べ10万人超）",
+          "url": "https://news.mynavi.jp/article/20261020-5164026/"
+        }
+      ],
+      "checked": "2027-01-01",
+      "modes": [
+        "再放送"
+      ]
+    },
+    {
       "id": "vive-latino-2027",
       "name": "Vive Latino",
       "edition": "2027",
@@ -181,14 +245,14 @@
       "timetable": false,
       "archive": "未発表",
       "artists": [
-        "31 Minutos",
-        "Residente",
-        "Placebo",
-        "Latin Mafia",
-        "Mötley Crüe",
-        "Turnstile",
-        "Kasabian",
-        "Milo J"
+        "31 Minutos（土）",
+        "Residente（日）",
+        "Placebo（日）",
+        "Latin Mafia（土）",
+        "Mötley Crüe（土）",
+        "Turnstile（土）",
+        "Kasabian（日）",
+        "Milo J（日）"
       ],
       "previous": {
         "year": 2026,
@@ -213,9 +277,13 @@
         {
           "label": "Publimetro（2027年の日程・出演者）",
           "url": "https://www.publimetro.com.mx/entretenimiento/2026/11/06/vive-latino-2027-revela-su-cartel-31-minutos-residente-y-latin-mafia-encabezan-el-festival"
+        },
+        {
+          "label": "Crónica（日別の出演者）",
+          "url": "https://www.cronica.com.mx/escenario/2026/12/04/vive-latino-2027-que-artistas-se-presentaran-cada-dia/"
         }
       ],
-      "checked": "2026-12-04",
+      "checked": "2027-01-01",
       "modes": []
     },
     {
@@ -776,9 +844,9 @@
       "city": "新潟・湯沢町",
       "venue": "苗場スキー場",
       "tz": "Asia/Tokyo",
-      "start": null,
-      "end": null,
-      "status": "未発表",
+      "start": "2027-07-23",
+      "end": "2027-07-25",
+      "status": "日程のみ判明",
       "platforms": [],
       "watch": [],
       "access": "unknown",
@@ -805,9 +873,19 @@
           "生配信"
         ]
       },
-      "sources": [],
-      "checked": "2026-12-04",
-      "modes": []
+      "sources": [
+        {
+          "label": "FUJI ROCK 公式サイト（7月23〜25日・苗場）",
+          "url": "https://www.fujirockfestival.com/"
+        },
+        {
+          "label": "Mikiki（'27 の開催発表）",
+          "url": "https://mikiki.tokyo.jp/articles/-/47152"
+        }
+      ],
+      "checked": "2027-01-01",
+      "modes": [],
+      "official_site": "https://www.fujirockfestival.com/"
     },
     {
       "id": "outside-lands-2027",
@@ -1371,7 +1449,7 @@
           "url": "https://themusicuniverse.com/rauw-alejandro-closes-2026-with-red-bull-chapters-concert/"
         }
       ],
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "modes": [
         "アーカイブ"
       ]
@@ -1430,7 +1508,7 @@
           "url": "https://themusicuniverse.com/bruce-springsteen-releases-final-land-of-hope-and-dreams-american-tour-ep/"
         }
       ],
-      "checked": "2026-12-26",
+      "checked": "2027-01-01",
       "modes": [
         "アーカイブ"
       ]
@@ -1481,7 +1559,7 @@
           "url": "https://theconcertchronicles.com/2026/07/23/bst-hyde-park-lewis-capaldi-performs-to-over-65000-at-his-biggest-ever-headline-show/"
         }
       ],
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "modes": [
         "生配信",
         "アーカイブ"
@@ -1534,6 +1612,58 @@
         }
       ],
       "checked": "2026-12-27",
+      "modes": [
+        "再放送",
+        "アーカイブ"
+      ]
+    },
+    {
+      "id": "befirst-stadium-live-prime-2026",
+      "name": "BE:FIRST Stadium Live 2026 We are the \"BE:ST\"",
+      "edition": "味の素スタジアム公演（2026年5月）のライブ映像",
+      "kind": "単独公演",
+      "scale": "スタジアム",
+      "country": "日本",
+      "city": "東京",
+      "venue": "味の素スタジアム",
+      "tz": "Asia/Tokyo",
+      "start": "2026-07-10",
+      "end": "2026-07-10",
+      "time": "00:00",
+      "status": "配信決定",
+      "platforms": [
+        "Prime Video"
+      ],
+      "watch": [
+        {
+          "label": "Prime Video",
+          "url": "https://www.primevideo.com/detail/0KL3KRM5Y3GTW9JA8I03HMIT7O"
+        }
+      ],
+      "access": "prime",
+      "access_note": "Prime 会員特典（追加料金なし）。7月のプライム会員特典対象作品として案内",
+      "timetable": false,
+      "archive": "あり",
+      "archive_note": "初のスタジアム公演（2日間で約10万人）のライブ映像（2時間31分）を7月10日から配信中（期限の発表なし）",
+      "archive_open": true,
+      "artists": [
+        "BE:FIRST"
+      ],
+      "sources": [
+        {
+          "label": "電撃オンライン（7月のプライム会員特典対象作品・7月10日から独占配信）",
+          "url": "https://dengekionline.com/article/202606/79551"
+        },
+        {
+          "label": "THE FIRST TIMES（7月10日0時から・約10万人）",
+          "url": "https://www.thefirsttimes.jp/?p=843718"
+        },
+        {
+          "label": "モデルプレス（2026年12月30日、配信中と案内）",
+          "url": "https://mdpr.jp/music/detail/4902561"
+        }
+      ],
+      "checked": "2027-01-01",
       "modes": [
         "再放送",
         "アーカイブ"
