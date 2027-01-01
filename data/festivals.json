@@ -390,7 +390,11 @@
         "Kelly Clarkson",
         "Pitbull",
         "Willie Nelson & Family",
-        "Shaboozey"
+        "Shaboozey",
+        "Matchbox Twenty",
+        "Flo Rida",
+        "Sean Paul",
+        "Florida Georgia Line"
       ],
       "previous": {
         "year": 2026,
@@ -416,9 +420,13 @@
         {
           "label": "Stereogum（2027年の日程・出演者）",
           "url": "https://stereogum.com/2511324/stagecoach-the-country-festival-at-the-coachella-site-has-journey-kelly-clarkson-pitbull-also-country-music-for-2027/news"
+        },
+        {
+          "label": "FOX 11（ヘッドライナー・出演者）",
+          "url": "https://www.foxla.com/news/stagecoach-festival-2027-headeliners-riley-green-zach-top-garth-brooks"
         }
       ],
-      "checked": "2026-12-04",
+      "checked": "2027-01-02",
       "modes": []
     },
     {
@@ -1212,7 +1220,7 @@
       "access_note": "12月24日 21:00（太平洋時間）の Twitch での配信は無料。オンデマンドは Amazon Music・Prime Video で、Prime 会員が追加料金なしで見られるかの案内はない",
       "timetable": false,
       "archive": "あり",
-      "archive_note": "配信開始後は Amazon Music・Prime Video でオンデマンド（期限の発表なし）",
+      "archive_note": "Amazon Music・Prime Video で世界にオンデマンド配信中（期限の発表なし）",
       "artists": [
         "ROSALÍA"
       ],
@@ -1228,9 +1236,13 @@
         {
           "label": "Music Times（Twitch はアカウント不要）",
           "url": "https://www.musictimes.com/articles/113566/20261215/rosalias-miami-concert-film-arrives-christmas-eve-west-coast.htm"
+        },
+        {
+          "label": "Euronews（公開後・世界でオンデマンド配信）",
+          "url": "https://euronews.com/2026/12/25/rosalia-releases-lux-world-tour-concert-film-just-in-time-for-christmas"
         }
       ],
-      "checked": "2026-12-26",
+      "checked": "2027-01-02",
       "modes": [
         "再放送",
         "アーカイブ"
@@ -1581,7 +1593,7 @@
           "url": "https://theconcertchronicles.com/2026/07/23/bst-hyde-park-lewis-capaldi-performs-to-over-65000-at-his-biggest-ever-headline-show/"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "modes": [
         "生配信",
         "アーカイブ"
@@ -1633,7 +1645,7 @@
           "url": "https://www.primevideo.com/detail/0S8MR2IJ4TTAXTGCB1Y0J9434O"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "modes": [
         "再放送",
         "アーカイブ"
@@ -1685,7 +1697,7 @@
           "url": "https://mdpr.jp/music/detail/4902561"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "modes": [
         "再放送",
         "アーカイブ"
@@ -1697,7 +1709,7 @@
       "tz": "Asia/Tokyo",
       "status": "配信決定",
       "timetable": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "id": "snow-man-all-suite-osaka-2027",
       "name": "Snow Man DOME TOUR 2026-2027 ALL SUITE",
       "edition": "京セラドーム大阪 最終公演（一部を生配信）",
@@ -1718,7 +1730,7 @@
       "access": "unknown",
       "access_note": "Snow Man の YouTube 公式チャンネルで配信。料金の案内はない",
       "archive": "未発表",
-      "archive_note": "配信は公演の一部。開始時間は後日発表",
+      "archive_note": "配信は公演の一部（公演は16:00開演）。配信の開始時間は後日発表",
       "artists": [
         "Snow Man"
       ],
@@ -1730,6 +1742,10 @@
         {
           "label": "モデルプレス（公演の一部を生配信）",
           "url": "https://mdpr.jp/music/detail/4901047"
+        },
+        {
+          "label": "MEDIA DOGS（公演の開演時刻・配信時間は後日発表）",
+          "url": "https://mediadogs.jp/2026/12/27/snow-man-osaka-live-stream-2027/"
         }
       ],
       "modes": [
@@ -1742,7 +1758,7 @@
       "tz": "Asia/Tokyo",
       "status": "配信決定",
       "timetable": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "id": "countdown-japan-2627-youtube",
       "name": "COUNTDOWN JAPAN 26/27 特番",
       "edition": "3日連続のライブ映像配信（2026年12月の5日間の公演）",
@@ -1793,7 +1809,7 @@
       "tz": "Asia/Tokyo",
       "status": "配信決定",
       "timetable": false,
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "id": "naniwa-danshi-nd5-yokohama-prime-2026",
       "name": "なにわ男子 LIVE TOUR 2026「ND⁵」",
       "edition": "横浜アリーナ公演のライブ映像",
